@@ -1,0 +1,16 @@
+# Personal Markdown notes and temporary copies
+*.local.md
+*.scratch.md
+*.md.bak
+*.md~
+
+# Python environments and bytecode
+.venv/
+__pycache__/
+*.pyc
+
+# Vivado local cache and session files
+.Xil/
+*.cache/
+vivado*.jou
+vivado*.log

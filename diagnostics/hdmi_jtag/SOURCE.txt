@@ -1,0 +1,2 @@
+Downloaded HDMI_RTL from https://github.com/embedded-explorer/Zynq7000-Video-Interfacing/tree/a1671d5f8ab6a0bef5bc762afe46f8c4f9519cf5/HDMI_RTL
+Original five Verilog files and pin constraints. The supplied top generates 1366x768 colour bars.
