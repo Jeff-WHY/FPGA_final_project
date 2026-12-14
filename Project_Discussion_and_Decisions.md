@@ -1,6 +1,6 @@
 # ELEC4320 final project: discussion notes and decisions
 
-For the 4 December 2026 audit, Vivado part number and outstanding deliverables, see the [current project checklist](Project_TODO.md). The Group 25 proposal records the individual workload, RGB baseline, numerical targets and extension order.
+For the 14 December 2026 routed design, see the [implementation evidence](evidence/prebit/README.md), [register map](tracker_optimization/vivado/README.md) and [current checklist](Project_TODO.md). Earlier alternatives below are retained as planning history. The Group 25 proposal records the individual workload, RGB baseline, numerical targets and extension order.
 
 These are internal planning and learning notes from our discussion, not a submission-ready proposal or final report. They distinguish user decisions from suggested implementation details and unverified targets.
 

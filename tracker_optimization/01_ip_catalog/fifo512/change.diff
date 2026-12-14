@@ -1,0 +1,11 @@
+--- /home/j3ff/UST/FPGA_final_project/tracker_optimization/vivado/build.tcl	2026-12-14 01:04:48.232084263 +0800
++++ vivado/build.tcl	2026-12-14 02:32:18.135011924 +0800
+@@ -21,7 +21,7 @@
+ ip ctrl axi_interconnect CONFIG.NUM_MI 2 CONFIG.NUM_SI 1
+ ip mem axi_interconnect CONFIG.NUM_MI 1 CONFIG.NUM_SI 1
+ ip dma axi_dma CONFIG.c_include_sg 0 CONFIG.c_include_s2mm 0 CONFIG.c_sg_length_width 23 CONFIG.c_m_axi_mm2s_data_width 32 CONFIG.c_m_axis_mm2s_tdata_width 32
+-ip fifo axis_data_fifo CONFIG.FIFO_DEPTH 1024 CONFIG.FIFO_MEMORY_TYPE block CONFIG.HAS_TLAST 1
++ip fifo axis_data_fifo CONFIG.FIFO_DEPTH 512 CONFIG.FIFO_MEMORY_TYPE block CONFIG.HAS_TLAST 1
+ create_bd_cell -type module -reference tracker_axi tracker_0
+ puts "Tracker interfaces [get_bd_intf_pins tracker_0/*]"
+ link ps/M_AXI_GP0 ctrl/S00_AXI

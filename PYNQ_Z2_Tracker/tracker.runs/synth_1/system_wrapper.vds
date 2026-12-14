@@ -1,0 +1,1065 @@
+#-----------------------------------------------------------
+# Vivado v2025.2 (64-bit)
+# SW Build 6299465 on Fri Nov 14 12:34:56 MST 2025
+# IP Build 6300035 on Fri Nov 14 10:48:45 MST 2025
+# SharedData Build 6298862 on Thu Nov 13 04:50:51 MST 2025
+# Start of session at: Mon Dec 14 19:07:42 2026
+# Process ID         : 49383
+# Current directory  : /home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.runs/synth_1
+# Command line       : vivado -log system_wrapper.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source system_wrapper.tcl
+# Log file           : /home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.runs/synth_1/system_wrapper.vds
+# Journal file       : /home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.runs/synth_1/vivado.jou
+# Running On         : j3ff-IdeaPad-Flex-5-14ALC7
+# Platform           : Ubuntu
+# Operating System   : Ubuntu 24.04.5 LTS
+# Processor Detail   : AMD Ryzen 5 5500U with Radeon Graphics
+# CPU Frequency      : 4041.113 MHz
+# CPU Physical cores : 6
+# CPU Logical cores  : 12
+# Host memory        : 16063 MB
+# Swap memory        : 4294 MB
+# Total Virtual      : 20358 MB
+# Available Virtual  : 14269 MB
+#-----------------------------------------------------------
+source system_wrapper.tcl -notrace
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1704] No user IP repositories specified
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository '/home/j3ff/AMD_FPGA/2025.2/data/ip'.
+Command: read_checkpoint -auto_incremental -incremental /home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.srcs/utils_1/imports/synth_1/system_wrapper.dcp
+INFO: [Vivado 12-5825] Read reference checkpoint from /home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.srcs/utils_1/imports/synth_1/system_wrapper.dcp for incremental synthesis
+INFO: [Vivado 12-7989] Please ensure there are no constraint changes
+Command: synth_design -top system_wrapper -part xc7z020clg400-1
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xc7z020'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7z020'
+INFO: [Device 21-403] Loading part xc7z020clg400-1
+INFO: [Designutils 20-5440] No compile time benefit to using incremental synthesis; A full resynthesis will be run
+INFO: [Designutils 20-4379] Flow is switching to default flow due to incremental criteria not met. If you would like to alter this behaviour and have the flow terminate instead, please set the following parameter config_implementation {autoIncr.Synth.RejectBehavior Terminate}
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 7 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 49866
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:06 ; elapsed = 00:00:07 . Memory (MB): peak = 2273.055 ; gain = 491.156 ; free physical = 1954 ; free virtual = 12292
+---------------------------------------------------------------------------------
+INFO: [Synth 8-6157] synthesizing module 'system_wrapper' [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/hdl/system_wrapper.v:13]
+INFO: [Synth 8-6157] synthesizing module 'system' [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/synth/system.v:676]
+INFO: [Synth 8-6157] synthesizing module 'system_ctrl_0' [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/synth/system.v:1171]
+INFO: [Synth 8-6157] synthesizing module 'm00_couplers_imp_AMW7YN' [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/synth/system.v:13]
+INFO: [Synth 8-6155] done synthesizing module 'm00_couplers_imp_AMW7YN' (0#1) [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/synth/system.v:13]
+INFO: [Synth 8-6157] synthesizing module 'm01_couplers_imp_11SVILA' [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/synth/system.v:122]
+INFO: [Synth 8-6155] done synthesizing module 'm01_couplers_imp_11SVILA' (0#1) [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/synth/system.v:122]
+INFO: [Synth 8-6157] synthesizing module 's00_couplers_imp_4YD90E' [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/synth/system.v:430]
+INFO: [Synth 8-6157] synthesizing module 'system_ctrl_imp_auto_pc_0' [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ip/system_ctrl_imp_auto_pc_0/synth/system_ctrl_imp_auto_pc_0.v:53]
+INFO: [Synth 8-6157] synthesizing module 'axi_protocol_converter_v2_1_37_axi_protocol_converter' [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/d98a/hdl/axi_protocol_converter_v2_1_vl_rfs.v:5285]
+INFO: [Synth 8-6157] synthesizing module 'axi_protocol_converter_v2_1_37_b2s' [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/d98a/hdl/axi_protocol_converter_v2_1_vl_rfs.v:4704]
+INFO: [Synth 8-6157] synthesizing module 'axi_protocol_converter_v2_1_37_b2s_aw_channel' [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/d98a/hdl/axi_protocol_converter_v2_1_vl_rfs.v:4360]
+INFO: [Synth 8-6157] synthesizing module 'axi_protocol_converter_v2_1_37_b2s_cmd_translator' [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/d98a/hdl/axi_protocol_converter_v2_1_vl_rfs.v:3720]
+INFO: [Synth 8-6157] synthesizing module 'axi_protocol_converter_v2_1_37_b2s_incr_cmd' [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/d98a/hdl/axi_protocol_converter_v2_1_vl_rfs.v:3216]
+INFO: [Synth 8-6155] done synthesizing module 'axi_protocol_converter_v2_1_37_b2s_incr_cmd' (0#1) [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/d98a/hdl/axi_protocol_converter_v2_1_vl_rfs.v:3216]
+INFO: [Synth 8-6157] synthesizing module 'axi_protocol_converter_v2_1_37_b2s_wrap_cmd' [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/d98a/hdl/axi_protocol_converter_v2_1_vl_rfs.v:2982]
+INFO: [Synth 8-6155] done synthesizing module 'axi_protocol_converter_v2_1_37_b2s_wrap_cmd' (0#1) [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/d98a/hdl/axi_protocol_converter_v2_1_vl_rfs.v:2982]
+INFO: [Synth 8-6155] done synthesizing module 'axi_protocol_converter_v2_1_37_b2s_cmd_translator' (0#1) [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/d98a/hdl/axi_protocol_converter_v2_1_vl_rfs.v:3720]
+INFO: [Synth 8-6157] synthesizing module 'axi_protocol_converter_v2_1_37_b2s_wr_cmd_fsm' [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/d98a/hdl/axi_protocol_converter_v2_1_vl_rfs.v:3392]
+INFO: [Synth 8-226] default block is never used [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/d98a/hdl/axi_protocol_converter_v2_1_vl_rfs.v:3446]
+INFO: [Synth 8-6155] done synthesizing module 'axi_protocol_converter_v2_1_37_b2s_wr_cmd_fsm' (0#1) [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/d98a/hdl/axi_protocol_converter_v2_1_vl_rfs.v:3392]
+INFO: [Synth 8-6155] done synthesizing module 'axi_protocol_converter_v2_1_37_b2s_aw_channel' (0#1) [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/d98a/hdl/axi_protocol_converter_v2_1_vl_rfs.v:4360]
+INFO: [Synth 8-6157] synthesizing module 'axi_protocol_converter_v2_1_37_b2s_b_channel' [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/d98a/hdl/axi_protocol_converter_v2_1_vl_rfs.v:3906]
+INFO: [Synth 8-6157] synthesizing module 'axi_protocol_converter_v2_1_37_b2s_simple_fifo' [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/d98a/hdl/axi_protocol_converter_v2_1_vl_rfs.v:2852]
+INFO: [Synth 8-6155] done synthesizing module 'axi_protocol_converter_v2_1_37_b2s_simple_fifo' (0#1) [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/d98a/hdl/axi_protocol_converter_v2_1_vl_rfs.v:2852]
+INFO: [Synth 8-6157] synthesizing module 'axi_protocol_converter_v2_1_37_b2s_simple_fifo__parameterized0' [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/d98a/hdl/axi_protocol_converter_v2_1_vl_rfs.v:2852]
+INFO: [Synth 8-6155] done synthesizing module 'axi_protocol_converter_v2_1_37_b2s_simple_fifo__parameterized0' (0#1) [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/d98a/hdl/axi_protocol_converter_v2_1_vl_rfs.v:2852]
+INFO: [Synth 8-6155] done synthesizing module 'axi_protocol_converter_v2_1_37_b2s_b_channel' (0#1) [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/d98a/hdl/axi_protocol_converter_v2_1_vl_rfs.v:3906]
+INFO: [Synth 8-6157] synthesizing module 'axi_protocol_converter_v2_1_37_b2s_ar_channel' [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/d98a/hdl/axi_protocol_converter_v2_1_vl_rfs.v:4516]
+INFO: [Synth 8-6157] synthesizing module 'axi_protocol_converter_v2_1_37_b2s_rd_cmd_fsm' [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/d98a/hdl/axi_protocol_converter_v2_1_vl_rfs.v:3546]
+INFO: [Synth 8-226] default block is never used [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/d98a/hdl/axi_protocol_converter_v2_1_vl_rfs.v:3608]
+INFO: [Synth 8-6155] done synthesizing module 'axi_protocol_converter_v2_1_37_b2s_rd_cmd_fsm' (0#1) [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/d98a/hdl/axi_protocol_converter_v2_1_vl_rfs.v:3546]
+INFO: [Synth 8-6155] done synthesizing module 'axi_protocol_converter_v2_1_37_b2s_ar_channel' (0#1) [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/d98a/hdl/axi_protocol_converter_v2_1_vl_rfs.v:4516]
+INFO: [Synth 8-6157] synthesizing module 'axi_protocol_converter_v2_1_37_b2s_r_channel' [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/d98a/hdl/axi_protocol_converter_v2_1_vl_rfs.v:4155]
+INFO: [Synth 8-6157] synthesizing module 'axi_protocol_converter_v2_1_37_b2s_simple_fifo__parameterized1' [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/d98a/hdl/axi_protocol_converter_v2_1_vl_rfs.v:2852]
+INFO: [Synth 8-6155] done synthesizing module 'axi_protocol_converter_v2_1_37_b2s_simple_fifo__parameterized1' (0#1) [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/d98a/hdl/axi_protocol_converter_v2_1_vl_rfs.v:2852]
+INFO: [Synth 8-6157] synthesizing module 'axi_protocol_converter_v2_1_37_b2s_simple_fifo__parameterized2' [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/d98a/hdl/axi_protocol_converter_v2_1_vl_rfs.v:2852]
+INFO: [Synth 8-6155] done synthesizing module 'axi_protocol_converter_v2_1_37_b2s_simple_fifo__parameterized2' (0#1) [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/d98a/hdl/axi_protocol_converter_v2_1_vl_rfs.v:2852]
+INFO: [Synth 8-6155] done synthesizing module 'axi_protocol_converter_v2_1_37_b2s_r_channel' (0#1) [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/d98a/hdl/axi_protocol_converter_v2_1_vl_rfs.v:4155]
+INFO: [Synth 8-6157] synthesizing module 'axi_register_slice_v2_1_36_axi_register_slice' [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/bc4b/hdl/axi_register_slice_v2_1_vl_rfs.v:3721]
+INFO: [Synth 8-6157] synthesizing module 'axi_infrastructure_v1_1_0_axi2vector' [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/ec67/hdl/axi_infrastructure_v1_1_vl_rfs.v:59]
+INFO: [Synth 8-6155] done synthesizing module 'axi_infrastructure_v1_1_0_axi2vector' (0#1) [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/ec67/hdl/axi_infrastructure_v1_1_vl_rfs.v:59]
+INFO: [Synth 8-6157] synthesizing module 'axi_infrastructure_v1_1_0_vector2axi' [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/ec67/hdl/axi_infrastructure_v1_1_vl_rfs.v:473]
+INFO: [Synth 8-6155] done synthesizing module 'axi_infrastructure_v1_1_0_vector2axi' (0#1) [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/ec67/hdl/axi_infrastructure_v1_1_vl_rfs.v:473]
+INFO: [Synth 8-6157] synthesizing module 'axi_register_slice_v2_1_36_axic_register_slice' [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/bc4b/hdl/axi_register_slice_v2_1_vl_rfs.v:1492]
+INFO: [Synth 8-6155] done synthesizing module 'axi_register_slice_v2_1_36_axic_register_slice' (0#1) [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/bc4b/hdl/axi_register_slice_v2_1_vl_rfs.v:1492]
+INFO: [Synth 8-6157] synthesizing module 'axi_register_slice_v2_1_36_axic_register_slice__parameterized0' [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/bc4b/hdl/axi_register_slice_v2_1_vl_rfs.v:1492]
+INFO: [Synth 8-6155] done synthesizing module 'axi_register_slice_v2_1_36_axic_register_slice__parameterized0' (0#1) [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/bc4b/hdl/axi_register_slice_v2_1_vl_rfs.v:1492]
+INFO: [Synth 8-6157] synthesizing module 'axi_register_slice_v2_1_36_axic_register_slice__parameterized1' [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/bc4b/hdl/axi_register_slice_v2_1_vl_rfs.v:1492]
+INFO: [Synth 8-6155] done synthesizing module 'axi_register_slice_v2_1_36_axic_register_slice__parameterized1' (0#1) [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/bc4b/hdl/axi_register_slice_v2_1_vl_rfs.v:1492]
+INFO: [Synth 8-6157] synthesizing module 'axi_register_slice_v2_1_36_axic_register_slice__parameterized2' [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/bc4b/hdl/axi_register_slice_v2_1_vl_rfs.v:1492]
+INFO: [Synth 8-6155] done synthesizing module 'axi_register_slice_v2_1_36_axic_register_slice__parameterized2' (0#1) [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/bc4b/hdl/axi_register_slice_v2_1_vl_rfs.v:1492]
+INFO: [Synth 8-6155] done synthesizing module 'axi_register_slice_v2_1_36_axi_register_slice' (0#1) [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/bc4b/hdl/axi_register_slice_v2_1_vl_rfs.v:3721]
+INFO: [Synth 8-7071] port 'aclk2x' of module 'axi_register_slice_v2_1_36_axi_register_slice' is unconnected for instance 'SI_REG' [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/d98a/hdl/axi_protocol_converter_v2_1_vl_rfs.v:4871]
+INFO: [Synth 8-7023] instance 'SI_REG' of module 'axi_register_slice_v2_1_36_axi_register_slice' has 93 connections declared, but only 92 given [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/d98a/hdl/axi_protocol_converter_v2_1_vl_rfs.v:4871]
+INFO: [Synth 8-6157] synthesizing module 'axi_register_slice_v2_1_36_axi_register_slice__parameterized0' [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/bc4b/hdl/axi_register_slice_v2_1_vl_rfs.v:3721]
+INFO: [Synth 8-6157] synthesizing module 'axi_infrastructure_v1_1_0_axi2vector__parameterized0' [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/ec67/hdl/axi_infrastructure_v1_1_vl_rfs.v:59]
+INFO: [Synth 8-6155] done synthesizing module 'axi_infrastructure_v1_1_0_axi2vector__parameterized0' (0#1) [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/ec67/hdl/axi_infrastructure_v1_1_vl_rfs.v:59]
+INFO: [Synth 8-6157] synthesizing module 'axi_infrastructure_v1_1_0_vector2axi__parameterized0' [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/ec67/hdl/axi_infrastructure_v1_1_vl_rfs.v:473]
+INFO: [Synth 8-6155] done synthesizing module 'axi_infrastructure_v1_1_0_vector2axi__parameterized0' (0#1) [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/ec67/hdl/axi_infrastructure_v1_1_vl_rfs.v:473]
+INFO: [Synth 8-6157] synthesizing module 'axi_register_slice_v2_1_36_axic_register_slice__parameterized3' [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/bc4b/hdl/axi_register_slice_v2_1_vl_rfs.v:1492]
+INFO: [Synth 8-6155] done synthesizing module 'axi_register_slice_v2_1_36_axic_register_slice__parameterized3' (0#1) [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/bc4b/hdl/axi_register_slice_v2_1_vl_rfs.v:1492]
+INFO: [Synth 8-6157] synthesizing module 'axi_register_slice_v2_1_36_axic_register_slice__parameterized4' [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/bc4b/hdl/axi_register_slice_v2_1_vl_rfs.v:1492]
+INFO: [Synth 8-6155] done synthesizing module 'axi_register_slice_v2_1_36_axic_register_slice__parameterized4' (0#1) [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/bc4b/hdl/axi_register_slice_v2_1_vl_rfs.v:1492]
+INFO: [Synth 8-6157] synthesizing module 'axi_register_slice_v2_1_36_axic_register_slice__parameterized5' [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/bc4b/hdl/axi_register_slice_v2_1_vl_rfs.v:1492]
+INFO: [Synth 8-6155] done synthesizing module 'axi_register_slice_v2_1_36_axic_register_slice__parameterized5' (0#1) [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/bc4b/hdl/axi_register_slice_v2_1_vl_rfs.v:1492]
+INFO: [Synth 8-6157] synthesizing module 'axi_register_slice_v2_1_36_axic_register_slice__parameterized6' [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/bc4b/hdl/axi_register_slice_v2_1_vl_rfs.v:1492]
+INFO: [Synth 8-6155] done synthesizing module 'axi_register_slice_v2_1_36_axic_register_slice__parameterized6' (0#1) [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/bc4b/hdl/axi_register_slice_v2_1_vl_rfs.v:1492]
+INFO: [Synth 8-6155] done synthesizing module 'axi_register_slice_v2_1_36_axi_register_slice__parameterized0' (0#1) [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/bc4b/hdl/axi_register_slice_v2_1_vl_rfs.v:3721]
+INFO: [Synth 8-7071] port 'aclk2x' of module 'axi_register_slice_v2_1_36_axi_register_slice' is unconnected for instance 'MI_REG' [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/d98a/hdl/axi_protocol_converter_v2_1_vl_rfs.v:5126]
+INFO: [Synth 8-7023] instance 'MI_REG' of module 'axi_register_slice_v2_1_36_axi_register_slice' has 93 connections declared, but only 92 given [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/d98a/hdl/axi_protocol_converter_v2_1_vl_rfs.v:5126]
+INFO: [Synth 8-6155] done synthesizing module 'axi_protocol_converter_v2_1_37_b2s' (0#1) [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/d98a/hdl/axi_protocol_converter_v2_1_vl_rfs.v:4704]
+INFO: [Synth 8-6155] done synthesizing module 'axi_protocol_converter_v2_1_37_axi_protocol_converter' (0#1) [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/d98a/hdl/axi_protocol_converter_v2_1_vl_rfs.v:5285]
+INFO: [Synth 8-6155] done synthesizing module 'system_ctrl_imp_auto_pc_0' (0#1) [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ip/system_ctrl_imp_auto_pc_0/synth/system_ctrl_imp_auto_pc_0.v:53]
+INFO: [Synth 8-6155] done synthesizing module 's00_couplers_imp_4YD90E' (0#1) [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/synth/system.v:430]
+INFO: [Synth 8-6157] synthesizing module 'system_ctrl_imp_xbar_0' [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ip/system_ctrl_imp_xbar_0/synth/system_ctrl_imp_xbar_0.v:53]
+INFO: [Synth 8-6157] synthesizing module 'axi_crossbar_v2_1_38_axi_crossbar' [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/f084/hdl/axi_crossbar_v2_1_vl_rfs.v:4871]
+INFO: [Synth 8-6157] synthesizing module 'axi_crossbar_v2_1_38_crossbar_sasd' [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/f084/hdl/axi_crossbar_v2_1_vl_rfs.v:1234]
+INFO: [Synth 8-6157] synthesizing module 'axi_crossbar_v2_1_38_addr_decoder' [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/f084/hdl/axi_crossbar_v2_1_vl_rfs.v:790]
+INFO: [Synth 8-6157] synthesizing module 'generic_baseblocks_v2_1_2_comparator_static' [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/0c28/hdl/generic_baseblocks_v2_1_vl_rfs.v:2119]
+INFO: [Synth 8-6157] synthesizing module 'generic_baseblocks_v2_1_2_carry_and' [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/0c28/hdl/generic_baseblocks_v2_1_vl_rfs.v:60]
+INFO: [Synth 8-6155] done synthesizing module 'generic_baseblocks_v2_1_2_carry_and' (0#1) [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/0c28/hdl/generic_baseblocks_v2_1_vl_rfs.v:60]
+INFO: [Synth 8-6155] done synthesizing module 'generic_baseblocks_v2_1_2_comparator_static' (0#1) [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/0c28/hdl/generic_baseblocks_v2_1_vl_rfs.v:2119]
+INFO: [Synth 8-6157] synthesizing module 'generic_baseblocks_v2_1_2_comparator_static__parameterized0' [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/0c28/hdl/generic_baseblocks_v2_1_vl_rfs.v:2119]
+INFO: [Synth 8-6155] done synthesizing module 'generic_baseblocks_v2_1_2_comparator_static__parameterized0' (0#1) [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/0c28/hdl/generic_baseblocks_v2_1_vl_rfs.v:2119]
+INFO: [Synth 8-6155] done synthesizing module 'axi_crossbar_v2_1_38_addr_decoder' (0#1) [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/f084/hdl/axi_crossbar_v2_1_vl_rfs.v:790]
+INFO: [Synth 8-6157] synthesizing module 'axi_crossbar_v2_1_38_decerr_slave' [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/f084/hdl/axi_crossbar_v2_1_vl_rfs.v:3493]
+INFO: [Synth 8-6155] done synthesizing module 'axi_crossbar_v2_1_38_decerr_slave' (0#1) [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/f084/hdl/axi_crossbar_v2_1_vl_rfs.v:3493]
+INFO: [Synth 8-6157] synthesizing module 'axi_crossbar_v2_1_38_addr_arbiter_sasd' [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/f084/hdl/axi_crossbar_v2_1_vl_rfs.v:63]
+INFO: [Synth 8-6155] done synthesizing module 'axi_crossbar_v2_1_38_addr_arbiter_sasd' (0#1) [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/f084/hdl/axi_crossbar_v2_1_vl_rfs.v:63]
+INFO: [Synth 8-6157] synthesizing module 'axi_crossbar_v2_1_38_splitter' [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/f084/hdl/axi_crossbar_v2_1_vl_rfs.v:4451]
+INFO: [Synth 8-6155] done synthesizing module 'axi_crossbar_v2_1_38_splitter' (0#1) [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/f084/hdl/axi_crossbar_v2_1_vl_rfs.v:4451]
+INFO: [Synth 8-6157] synthesizing module 'axi_crossbar_v2_1_38_splitter__parameterized0' [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/f084/hdl/axi_crossbar_v2_1_vl_rfs.v:4451]
+INFO: [Synth 8-6155] done synthesizing module 'axi_crossbar_v2_1_38_splitter__parameterized0' (0#1) [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/f084/hdl/axi_crossbar_v2_1_vl_rfs.v:4451]
+INFO: [Synth 8-6157] synthesizing module 'generic_baseblocks_v2_1_2_mux_enc' [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/0c28/hdl/generic_baseblocks_v2_1_vl_rfs.v:2436]
+INFO: [Synth 8-6155] done synthesizing module 'generic_baseblocks_v2_1_2_mux_enc' (0#1) [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/0c28/hdl/generic_baseblocks_v2_1_vl_rfs.v:2436]
+INFO: [Synth 8-6157] synthesizing module 'generic_baseblocks_v2_1_2_mux_enc__parameterized0' [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/0c28/hdl/generic_baseblocks_v2_1_vl_rfs.v:2436]
+INFO: [Synth 8-6155] done synthesizing module 'generic_baseblocks_v2_1_2_mux_enc__parameterized0' (0#1) [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/0c28/hdl/generic_baseblocks_v2_1_vl_rfs.v:2436]
+INFO: [Synth 8-6157] synthesizing module 'generic_baseblocks_v2_1_2_mux_enc__parameterized1' [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/0c28/hdl/generic_baseblocks_v2_1_vl_rfs.v:2436]
+INFO: [Synth 8-6155] done synthesizing module 'generic_baseblocks_v2_1_2_mux_enc__parameterized1' (0#1) [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/0c28/hdl/generic_baseblocks_v2_1_vl_rfs.v:2436]
+INFO: [Synth 8-6157] synthesizing module 'axi_register_slice_v2_1_36_axic_register_slice__parameterized7' [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/bc4b/hdl/axi_register_slice_v2_1_vl_rfs.v:1492]
+INFO: [Synth 8-6155] done synthesizing module 'axi_register_slice_v2_1_36_axic_register_slice__parameterized7' (0#1) [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/bc4b/hdl/axi_register_slice_v2_1_vl_rfs.v:1492]
+INFO: [Synth 8-6157] synthesizing module 'generic_baseblocks_v2_1_2_mux_enc__parameterized2' [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/0c28/hdl/generic_baseblocks_v2_1_vl_rfs.v:2436]
+INFO: [Synth 8-6155] done synthesizing module 'generic_baseblocks_v2_1_2_mux_enc__parameterized2' (0#1) [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/0c28/hdl/generic_baseblocks_v2_1_vl_rfs.v:2436]
+INFO: [Synth 8-6155] done synthesizing module 'axi_crossbar_v2_1_38_crossbar_sasd' (0#1) [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/f084/hdl/axi_crossbar_v2_1_vl_rfs.v:1234]
+INFO: [Synth 8-6155] done synthesizing module 'axi_crossbar_v2_1_38_axi_crossbar' (0#1) [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/f084/hdl/axi_crossbar_v2_1_vl_rfs.v:4871]
+INFO: [Synth 8-6155] done synthesizing module 'system_ctrl_imp_xbar_0' (0#1) [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ip/system_ctrl_imp_xbar_0/synth/system_ctrl_imp_xbar_0.v:53]
+INFO: [Synth 8-6155] done synthesizing module 'system_ctrl_0' (0#1) [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/synth/system.v:1171]
+INFO: [Synth 8-638] synthesizing module 'system_dma_0' [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ip/system_dma_0/synth/system_dma_0.vhd:104]
+	Parameter C_S_AXI_LITE_ADDR_WIDTH bound to: 10 - type: integer 
+	Parameter C_S_AXI_LITE_DATA_WIDTH bound to: 32 - type: integer 
+	Parameter C_DLYTMR_RESOLUTION bound to: 125 - type: integer 
+	Parameter C_PRMRY_IS_ACLK_ASYNC bound to: 0 - type: integer 
+	Parameter C_ENABLE_MULTI_CHANNEL bound to: 0 - type: integer 
+	Parameter C_NUM_MM2S_CHANNELS bound to: 1 - type: integer 
+	Parameter C_NUM_S2MM_CHANNELS bound to: 1 - type: integer 
+	Parameter C_INCLUDE_SG bound to: 0 - type: integer 
+	Parameter C_SG_INCLUDE_STSCNTRL_STRM bound to: 0 - type: integer 
+	Parameter C_SG_USE_STSAPP_LENGTH bound to: 0 - type: integer 
+	Parameter C_SG_LENGTH_WIDTH bound to: 23 - type: integer 
+	Parameter C_M_AXI_SG_ADDR_WIDTH bound to: 32 - type: integer 
+	Parameter C_M_AXI_SG_DATA_WIDTH bound to: 32 - type: integer 
+	Parameter C_M_AXIS_MM2S_CNTRL_TDATA_WIDTH bound to: 32 - type: integer 
+	Parameter C_S_AXIS_S2MM_STS_TDATA_WIDTH bound to: 32 - type: integer 
+	Parameter C_MICRO_DMA bound to: 0 - type: integer 
+	Parameter C_INCLUDE_MM2S bound to: 1 - type: integer 
+	Parameter C_INCLUDE_MM2S_SF bound to: 1 - type: integer 
+	Parameter C_MM2S_BURST_SIZE bound to: 16 - type: integer 
+	Parameter C_M_AXI_MM2S_ADDR_WIDTH bound to: 32 - type: integer 
+	Parameter C_M_AXI_MM2S_DATA_WIDTH bound to: 32 - type: integer 
+	Parameter C_M_AXIS_MM2S_TDATA_WIDTH bound to: 32 - type: integer 
+	Parameter C_INCLUDE_MM2S_DRE bound to: 0 - type: integer 
+	Parameter C_INCLUDE_S2MM bound to: 0 - type: integer 
+	Parameter C_INCLUDE_S2MM_SF bound to: 1 - type: integer 
+	Parameter C_S2MM_BURST_SIZE bound to: 16 - type: integer 
+	Parameter C_M_AXI_S2MM_ADDR_WIDTH bound to: 32 - type: integer 
+	Parameter C_M_AXI_S2MM_DATA_WIDTH bound to: 32 - type: integer 
+	Parameter C_S_AXIS_S2MM_TDATA_WIDTH bound to: 32 - type: integer 
+	Parameter C_INCLUDE_S2MM_DRE bound to: 0 - type: integer 
+	Parameter C_INCREASE_THROUGHPUT bound to: 0 - type: integer 
+	Parameter C_FAMILY bound to: zynq - type: string 
+INFO: [Synth 8-3491] module 'axi_dma' declared at '/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/7f6a/hdl/axi_dma_v7_1_vh_rfs.vhd:21634' bound to instance 'U0' of component 'axi_dma' [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ip/system_dma_0/synth/system_dma_0.vhd:329]
+INFO: [Synth 8-638] synthesizing module 'axi_dma' [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/7f6a/hdl/axi_dma_v7_1_vh_rfs.vhd:21979]
+INFO: [Synth 8-638] synthesizing module 'axi_dma_rst_module' [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/7f6a/hdl/axi_dma_v7_1_vh_rfs.vhd:1589]
+	Parameter DEST_SYNC_FF bound to: 4 - type: integer 
+	Parameter INIT bound to: 32'sb00000000000000000000000000000000 
+	Parameter INIT_SYNC_FF bound to: 0 - type: integer 
+	Parameter SIM_ASSERT_CHK bound to: 0 - type: integer 
+INFO: [Synth 8-3491] module 'xpm_cdc_sync_rst' declared at '/home/j3ff/AMD_FPGA/2025.2/data/ip/xpm/xpm_cdc/hdl/xpm_cdc.sv:1059' bound to instance 'REG_HRD_RST' of component 'xpm_cdc_sync_rst' [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/7f6a/hdl/axi_dma_v7_1_vh_rfs.vhd:1642]
+INFO: [Synth 8-6157] synthesizing module 'xpm_cdc_sync_rst' [/home/j3ff/AMD_FPGA/2025.2/data/ip/xpm/xpm_cdc/hdl/xpm_cdc.sv:1059]
+INFO: [Synth 8-6155] done synthesizing module 'xpm_cdc_sync_rst' (0#1) [/home/j3ff/AMD_FPGA/2025.2/data/ip/xpm/xpm_cdc/hdl/xpm_cdc.sv:1059]
+	Parameter DEST_SYNC_FF bound to: 4 - type: integer 
+	Parameter INIT bound to: 32'sb00000000000000000000000000000000 
+	Parameter INIT_SYNC_FF bound to: 0 - type: integer 
+	Parameter SIM_ASSERT_CHK bound to: 0 - type: integer 
+INFO: [Synth 8-3491] module 'xpm_cdc_sync_rst' declared at '/home/j3ff/AMD_FPGA/2025.2/data/ip/xpm/xpm_cdc/hdl/xpm_cdc.sv:1059' bound to instance 'REG_HRD_RST_OUT' of component 'xpm_cdc_sync_rst' [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/7f6a/hdl/axi_dma_v7_1_vh_rfs.vhd:1667]
+INFO: [Synth 8-638] synthesizing module 'axi_dma_reset' [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/7f6a/hdl/axi_dma_v7_1_vh_rfs.vhd:641]
+INFO: [Synth 8-256] done synthesizing module 'axi_dma_reset' (0#1) [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/7f6a/hdl/axi_dma_v7_1_vh_rfs.vhd:641]
+INFO: [Synth 8-256] done synthesizing module 'axi_dma_rst_module' (0#1) [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/7f6a/hdl/axi_dma_v7_1_vh_rfs.vhd:1589]
+INFO: [Synth 8-638] synthesizing module 'axi_dma_reg_module' [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/7f6a/hdl/axi_dma_v7_1_vh_rfs.vhd:8360]
+INFO: [Synth 8-638] synthesizing module 'axi_dma_lite_if' [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/7f6a/hdl/axi_dma_v7_1_vh_rfs.vhd:2039]
+INFO: [Synth 8-256] done synthesizing module 'axi_dma_lite_if' (0#1) [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/7f6a/hdl/axi_dma_v7_1_vh_rfs.vhd:2039]
+INFO: [Synth 8-638] synthesizing module 'axi_dma_register' [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/7f6a/hdl/axi_dma_v7_1_vh_rfs.vhd:3531]
+INFO: [Synth 8-256] done synthesizing module 'axi_dma_register' (0#1) [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/7f6a/hdl/axi_dma_v7_1_vh_rfs.vhd:3531]
+INFO: [Synth 8-256] done synthesizing module 'axi_dma_reg_module' (0#1) [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/7f6a/hdl/axi_dma_v7_1_vh_rfs.vhd:8360]
+INFO: [Synth 8-638] synthesizing module 'axi_dma_mm2s_mngr' [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/7f6a/hdl/axi_dma_v7_1_vh_rfs.vhd:15036]
+INFO: [Synth 8-638] synthesizing module 'axi_dma_smple_sm' [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/7f6a/hdl/axi_dma_v7_1_vh_rfs.vhd:11850]
+INFO: [Synth 8-256] done synthesizing module 'axi_dma_smple_sm' (0#1) [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/7f6a/hdl/axi_dma_v7_1_vh_rfs.vhd:11850]
+INFO: [Synth 8-638] synthesizing module 'axi_dma_mm2s_cmdsts_if' [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/7f6a/hdl/axi_dma_v7_1_vh_rfs.vhd:13832]
+INFO: [Synth 8-256] done synthesizing module 'axi_dma_mm2s_cmdsts_if' (0#1) [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/7f6a/hdl/axi_dma_v7_1_vh_rfs.vhd:13832]
+INFO: [Synth 8-638] synthesizing module 'axi_dma_mm2s_sts_mngr' [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/7f6a/hdl/axi_dma_v7_1_vh_rfs.vhd:14148]
+INFO: [Synth 8-256] done synthesizing module 'axi_dma_mm2s_sts_mngr' (0#1) [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/7f6a/hdl/axi_dma_v7_1_vh_rfs.vhd:14148]
+INFO: [Synth 8-256] done synthesizing module 'axi_dma_mm2s_mngr' (0#1) [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/7f6a/hdl/axi_dma_v7_1_vh_rfs.vhd:15036]
+INFO: [Synth 8-638] synthesizing module 'axi_dma_sofeof_gen' [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/7f6a/hdl/axi_dma_v7_1_vh_rfs.vhd:11341]
+INFO: [Synth 8-256] done synthesizing module 'axi_dma_sofeof_gen' (0#1) [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/7f6a/hdl/axi_dma_v7_1_vh_rfs.vhd:11341]
+INFO: [Synth 8-638] synthesizing module 'axi_datamover' [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/d44a/hdl/axi_datamover_v5_1_vh_rfs.vhd:55430]
+INFO: [Synth 8-638] synthesizing module 'axi_datamover_mm2s_full_wrap' [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/d44a/hdl/axi_datamover_v5_1_vh_rfs.vhd:53569]
+INFO: [Synth 8-638] synthesizing module 'axi_datamover_reset' [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/d44a/hdl/axi_datamover_v5_1_vh_rfs.vhd:259]
+INFO: [Synth 8-256] done synthesizing module 'axi_datamover_reset' (0#1) [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/d44a/hdl/axi_datamover_v5_1_vh_rfs.vhd:259]
+INFO: [Synth 8-638] synthesizing module 'axi_datamover_cmd_status' [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/d44a/hdl/axi_datamover_v5_1_vh_rfs.vhd:2913]
+INFO: [Synth 8-638] synthesizing module 'axi_datamover_fifo' [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/d44a/hdl/axi_datamover_v5_1_vh_rfs.vhd:2109]
+INFO: [Synth 8-256] done synthesizing module 'axi_datamover_fifo' (0#1) [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/d44a/hdl/axi_datamover_v5_1_vh_rfs.vhd:2109]
+INFO: [Synth 8-638] synthesizing module 'axi_datamover_fifo__parameterized0' [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/d44a/hdl/axi_datamover_v5_1_vh_rfs.vhd:2109]
+INFO: [Synth 8-256] done synthesizing module 'axi_datamover_fifo__parameterized0' (0#1) [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/d44a/hdl/axi_datamover_v5_1_vh_rfs.vhd:2109]
+INFO: [Synth 8-256] done synthesizing module 'axi_datamover_cmd_status' (0#1) [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/d44a/hdl/axi_datamover_v5_1_vh_rfs.vhd:2913]
+INFO: [Synth 8-638] synthesizing module 'axi_datamover_rd_status_cntl' [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/d44a/hdl/axi_datamover_v5_1_vh_rfs.vhd:13919]
+INFO: [Synth 8-256] done synthesizing module 'axi_datamover_rd_status_cntl' (0#1) [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/d44a/hdl/axi_datamover_v5_1_vh_rfs.vhd:13919]
+INFO: [Synth 8-638] synthesizing module 'axi_datamover_pcc' [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/d44a/hdl/axi_datamover_v5_1_vh_rfs.vhd:7613]
+INFO: [Synth 8-638] synthesizing module 'axi_datamover_strb_gen2' [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/d44a/hdl/axi_datamover_v5_1_vh_rfs.vhd:4545]
+INFO: [Synth 8-256] done synthesizing module 'axi_datamover_strb_gen2' (0#1) [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/d44a/hdl/axi_datamover_v5_1_vh_rfs.vhd:4545]
+INFO: [Synth 8-638] synthesizing module 'axi_datamover_strb_gen2__parameterized0' [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/d44a/hdl/axi_datamover_v5_1_vh_rfs.vhd:4545]
+INFO: [Synth 8-256] done synthesizing module 'axi_datamover_strb_gen2__parameterized0' (0#1) [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/d44a/hdl/axi_datamover_v5_1_vh_rfs.vhd:4545]
+INFO: [Synth 8-226] default block is never used [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/d44a/hdl/axi_datamover_v5_1_vh_rfs.vhd:9687]
+INFO: [Synth 8-256] done synthesizing module 'axi_datamover_pcc' (0#1) [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/d44a/hdl/axi_datamover_v5_1_vh_rfs.vhd:7613]
+INFO: [Synth 8-638] synthesizing module 'axi_datamover_addr_cntl' [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/d44a/hdl/axi_datamover_v5_1_vh_rfs.vhd:10191]
+INFO: [Synth 8-638] synthesizing module 'axi_datamover_fifo__parameterized1' [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/d44a/hdl/axi_datamover_v5_1_vh_rfs.vhd:2109]
+INFO: [Synth 8-638] synthesizing module 'axi_datamover_v5_1_37_srl_fifo' [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/d44a/hdl/axi_datamover_v5_1_vh_rfs.vhd:1881]
+INFO: [Synth 8-256] done synthesizing module 'axi_datamover_v5_1_37_srl_fifo' (0#1) [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/d44a/hdl/axi_datamover_v5_1_vh_rfs.vhd:1881]
+INFO: [Synth 8-256] done synthesizing module 'axi_datamover_fifo__parameterized1' (0#1) [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/d44a/hdl/axi_datamover_v5_1_vh_rfs.vhd:2109]
+INFO: [Synth 8-256] done synthesizing module 'axi_datamover_addr_cntl' (0#1) [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/d44a/hdl/axi_datamover_v5_1_vh_rfs.vhd:10191]
+INFO: [Synth 8-638] synthesizing module 'axi_datamover_rddata_cntl' [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/d44a/hdl/axi_datamover_v5_1_vh_rfs.vhd:12364]
+INFO: [Synth 8-638] synthesizing module 'axi_datamover_rdmux' [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/d44a/hdl/axi_datamover_v5_1_vh_rfs.vhd:10866]
+INFO: [Synth 8-256] done synthesizing module 'axi_datamover_rdmux' (0#1) [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/d44a/hdl/axi_datamover_v5_1_vh_rfs.vhd:10866]
+INFO: [Synth 8-638] synthesizing module 'axi_datamover_fifo__parameterized2' [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/d44a/hdl/axi_datamover_v5_1_vh_rfs.vhd:2109]
+INFO: [Synth 8-638] synthesizing module 'axi_datamover_v5_1_37_srl_fifo__parameterized0' [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/d44a/hdl/axi_datamover_v5_1_vh_rfs.vhd:1881]
+INFO: [Synth 8-256] done synthesizing module 'axi_datamover_v5_1_37_srl_fifo__parameterized0' (0#1) [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/d44a/hdl/axi_datamover_v5_1_vh_rfs.vhd:1881]
+INFO: [Synth 8-256] done synthesizing module 'axi_datamover_fifo__parameterized2' (0#1) [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/d44a/hdl/axi_datamover_v5_1_vh_rfs.vhd:2109]
+INFO: [Synth 8-256] done synthesizing module 'axi_datamover_rddata_cntl' (0#1) [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/d44a/hdl/axi_datamover_v5_1_vh_rfs.vhd:12364]
+INFO: [Synth 8-638] synthesizing module 'axi_datamover_rd_sf' [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/d44a/hdl/axi_datamover_v5_1_vh_rfs.vhd:20342]
+INFO: [Synth 8-638] synthesizing module 'axi_datamover_fifo__parameterized3' [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/d44a/hdl/axi_datamover_v5_1_vh_rfs.vhd:2109]
+INFO: [Synth 8-638] synthesizing module 'axi_datamover_v5_1_37_srl_fifo__parameterized1' [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/d44a/hdl/axi_datamover_v5_1_vh_rfs.vhd:1881]
+INFO: [Synth 8-256] done synthesizing module 'axi_datamover_v5_1_37_srl_fifo__parameterized1' (0#1) [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/d44a/hdl/axi_datamover_v5_1_vh_rfs.vhd:1881]
+INFO: [Synth 8-256] done synthesizing module 'axi_datamover_fifo__parameterized3' (0#1) [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/d44a/hdl/axi_datamover_v5_1_vh_rfs.vhd:2109]
+INFO: [Synth 8-638] synthesizing module 'axi_datamover_sfifo_autord' [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/d44a/hdl/axi_datamover_v5_1_vh_rfs.vhd:1372]
+	Parameter FIFO_MEMORY_TYPE bound to: block - type: string 
+	Parameter FIFO_WRITE_DEPTH bound to: 128 - type: integer 
+	Parameter WRITE_DATA_WIDTH bound to: 39 - type: integer 
+	Parameter READ_MODE bound to: fwft - type: string 
+	Parameter FIFO_READ_LATENCY bound to: 0 - type: integer 
+	Parameter FULL_RESET_VALUE bound to: 1 - type: integer 
+	Parameter USE_ADV_FEATURES bound to: 1F1F - type: string 
+	Parameter READ_DATA_WIDTH bound to: 39 - type: integer 
+	Parameter WR_DATA_COUNT_WIDTH bound to: 8 - type: integer 
+	Parameter PROG_FULL_THRESH bound to: 10 - type: integer 
+	Parameter RD_DATA_COUNT_WIDTH bound to: 8 - type: integer 
+	Parameter PROG_EMPTY_THRESH bound to: 10 - type: integer 
+	Parameter DOUT_RESET_VALUE bound to: 0 - type: string 
+	Parameter ECC_MODE bound to: no_ecc - type: string 
+	Parameter WAKEUP_TIME bound to: 0 - type: integer 
+INFO: [Synth 8-3491] module 'xpm_fifo_sync' declared at '/home/j3ff/AMD_FPGA/2025.2/data/ip/xpm/xpm_fifo/hdl/xpm_fifo.sv:1975' bound to instance 'I_SYNC_FIFOGEN_FIFO' of component 'xpm_fifo_sync' [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/d44a/hdl/axi_datamover_v5_1_vh_rfs.vhd:1498]
+INFO: [Synth 8-6157] synthesizing module 'xpm_fifo_sync' [/home/j3ff/AMD_FPGA/2025.2/data/ip/xpm/xpm_fifo/hdl/xpm_fifo.sv:1975]
+INFO: [Synth 8-6157] synthesizing module 'xpm_fifo_base' [/home/j3ff/AMD_FPGA/2025.2/data/ip/xpm/xpm_fifo/hdl/xpm_fifo.sv:53]
+INFO: [Synth 8-6157] synthesizing module 'xpm_counter_updn' [/home/j3ff/AMD_FPGA/2025.2/data/ip/xpm/xpm_fifo/hdl/xpm_fifo.sv:1879]
+INFO: [Synth 8-6155] done synthesizing module 'xpm_counter_updn' (0#1) [/home/j3ff/AMD_FPGA/2025.2/data/ip/xpm/xpm_fifo/hdl/xpm_fifo.sv:1879]
+INFO: [Synth 8-6157] synthesizing module 'xpm_counter_updn__parameterized0' [/home/j3ff/AMD_FPGA/2025.2/data/ip/xpm/xpm_fifo/hdl/xpm_fifo.sv:1879]
+INFO: [Synth 8-6155] done synthesizing module 'xpm_counter_updn__parameterized0' (0#1) [/home/j3ff/AMD_FPGA/2025.2/data/ip/xpm/xpm_fifo/hdl/xpm_fifo.sv:1879]
+INFO: [Synth 8-6157] synthesizing module 'xpm_memory_base' [/home/j3ff/AMD_FPGA/2025.2/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
+INFO: [Synth 8-6155] done synthesizing module 'xpm_memory_base' (0#1) [/home/j3ff/AMD_FPGA/2025.2/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
+INFO: [Synth 8-226] default block is never used [/home/j3ff/AMD_FPGA/2025.2/data/ip/xpm/xpm_fifo/hdl/xpm_fifo.sv:1220]
+INFO: [Synth 8-226] default block is never used [/home/j3ff/AMD_FPGA/2025.2/data/ip/xpm/xpm_fifo/hdl/xpm_fifo.sv:1287]
+INFO: [Synth 8-226] default block is never used [/home/j3ff/AMD_FPGA/2025.2/data/ip/xpm/xpm_fifo/hdl/xpm_fifo.sv:1309]
+INFO: [Synth 8-6157] synthesizing module 'xpm_fifo_reg_bit' [/home/j3ff/AMD_FPGA/2025.2/data/ip/xpm/xpm_fifo/hdl/xpm_fifo.sv:1927]
+INFO: [Synth 8-6155] done synthesizing module 'xpm_fifo_reg_bit' (0#1) [/home/j3ff/AMD_FPGA/2025.2/data/ip/xpm/xpm_fifo/hdl/xpm_fifo.sv:1927]
+INFO: [Synth 8-6157] synthesizing module 'xpm_counter_updn__parameterized1' [/home/j3ff/AMD_FPGA/2025.2/data/ip/xpm/xpm_fifo/hdl/xpm_fifo.sv:1879]
+INFO: [Synth 8-6155] done synthesizing module 'xpm_counter_updn__parameterized1' (0#1) [/home/j3ff/AMD_FPGA/2025.2/data/ip/xpm/xpm_fifo/hdl/xpm_fifo.sv:1879]
+INFO: [Synth 8-6157] synthesizing module 'xpm_fifo_rst' [/home/j3ff/AMD_FPGA/2025.2/data/ip/xpm/xpm_fifo/hdl/xpm_fifo.sv:1639]
+INFO: [Synth 8-6155] done synthesizing module 'xpm_fifo_rst' (0#1) [/home/j3ff/AMD_FPGA/2025.2/data/ip/xpm/xpm_fifo/hdl/xpm_fifo.sv:1639]
+INFO: [Synth 8-6157] synthesizing module 'xpm_counter_updn__parameterized2' [/home/j3ff/AMD_FPGA/2025.2/data/ip/xpm/xpm_fifo/hdl/xpm_fifo.sv:1879]
+INFO: [Synth 8-6155] done synthesizing module 'xpm_counter_updn__parameterized2' (0#1) [/home/j3ff/AMD_FPGA/2025.2/data/ip/xpm/xpm_fifo/hdl/xpm_fifo.sv:1879]
+INFO: [Synth 8-6157] synthesizing module 'xpm_counter_updn__parameterized3' [/home/j3ff/AMD_FPGA/2025.2/data/ip/xpm/xpm_fifo/hdl/xpm_fifo.sv:1879]
+INFO: [Synth 8-6155] done synthesizing module 'xpm_counter_updn__parameterized3' (0#1) [/home/j3ff/AMD_FPGA/2025.2/data/ip/xpm/xpm_fifo/hdl/xpm_fifo.sv:1879]
+INFO: [Synth 8-6155] done synthesizing module 'xpm_fifo_base' (0#1) [/home/j3ff/AMD_FPGA/2025.2/data/ip/xpm/xpm_fifo/hdl/xpm_fifo.sv:53]
+INFO: [Synth 8-6155] done synthesizing module 'xpm_fifo_sync' (0#1) [/home/j3ff/AMD_FPGA/2025.2/data/ip/xpm/xpm_fifo/hdl/xpm_fifo.sv:1975]
+INFO: [Synth 8-256] done synthesizing module 'axi_datamover_sfifo_autord' (0#1) [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/d44a/hdl/axi_datamover_v5_1_vh_rfs.vhd:1372]
+INFO: [Synth 8-256] done synthesizing module 'axi_datamover_rd_sf' (0#1) [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/d44a/hdl/axi_datamover_v5_1_vh_rfs.vhd:20342]
+INFO: [Synth 8-638] synthesizing module 'axi_datamover_skid_buf' [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/d44a/hdl/axi_datamover_v5_1_vh_rfs.vhd:19643]
+INFO: [Synth 8-256] done synthesizing module 'axi_datamover_skid_buf' (0#1) [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/d44a/hdl/axi_datamover_v5_1_vh_rfs.vhd:19643]
+INFO: [Synth 8-256] done synthesizing module 'axi_datamover_mm2s_full_wrap' (0#1) [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/d44a/hdl/axi_datamover_v5_1_vh_rfs.vhd:53569]
+INFO: [Synth 8-638] synthesizing module 'axi_datamover_s2mm_omit_wrap' [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/d44a/hdl/axi_datamover_v5_1_vh_rfs.vhd:49625]
+INFO: [Synth 8-256] done synthesizing module 'axi_datamover_s2mm_omit_wrap' (0#1) [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/d44a/hdl/axi_datamover_v5_1_vh_rfs.vhd:49625]
+INFO: [Synth 8-256] done synthesizing module 'axi_datamover' (0#1) [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/d44a/hdl/axi_datamover_v5_1_vh_rfs.vhd:55430]
+INFO: [Synth 8-256] done synthesizing module 'axi_dma' (0#1) [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/7f6a/hdl/axi_dma_v7_1_vh_rfs.vhd:21979]
+INFO: [Synth 8-256] done synthesizing module 'system_dma_0' (0#1) [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ip/system_dma_0/synth/system_dma_0.vhd:104]
+WARNING: [Synth 8-7071] port 'mm2s_prmry_reset_out_n' of module 'system_dma_0' is unconnected for instance 'dma' [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/synth/system.v:948]
+WARNING: [Synth 8-7071] port 'mm2s_introut' of module 'system_dma_0' is unconnected for instance 'dma' [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/synth/system.v:948]
+WARNING: [Synth 8-7071] port 'axi_dma_tstvec' of module 'system_dma_0' is unconnected for instance 'dma' [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/synth/system.v:948]
+WARNING: [Synth 8-7023] instance 'dma' of module 'system_dma_0' has 40 connections declared, but only 37 given [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/synth/system.v:948]
+INFO: [Synth 8-6157] synthesizing module 'system_fifo_0' [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ip/system_fifo_0/synth/system_fifo_0.v:53]
+INFO: [Synth 8-6157] synthesizing module 'axis_data_fifo_v2_0_17_top' [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/e1e3/hdl/axis_data_fifo_v2_0_vl_rfs.v:53]
+INFO: [Synth 8-6157] synthesizing module 'axis_infrastructure_v1_1_1_util_aclken_converter_wrapper' [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/434f/hdl/axis_infrastructure_v1_1_vl_rfs.v:596]
+INFO: [Synth 8-6157] synthesizing module 'axis_infrastructure_v1_1_1_util_axis2vector' [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/434f/hdl/axis_infrastructure_v1_1_vl_rfs.v:805]
+INFO: [Synth 8-6155] done synthesizing module 'axis_infrastructure_v1_1_1_util_axis2vector' (0#1) [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/434f/hdl/axis_infrastructure_v1_1_vl_rfs.v:805]
+INFO: [Synth 8-6157] synthesizing module 'axis_infrastructure_v1_1_1_util_vector2axis' [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/434f/hdl/axis_infrastructure_v1_1_vl_rfs.v:986]
+INFO: [Synth 8-6155] done synthesizing module 'axis_infrastructure_v1_1_1_util_vector2axis' (0#1) [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/434f/hdl/axis_infrastructure_v1_1_vl_rfs.v:986]
+INFO: [Synth 8-6155] done synthesizing module 'axis_infrastructure_v1_1_1_util_aclken_converter_wrapper' (0#1) [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/434f/hdl/axis_infrastructure_v1_1_vl_rfs.v:596]
+INFO: [Synth 8-6157] synthesizing module 'xpm_fifo_axis' [/home/j3ff/AMD_FPGA/2025.2/data/ip/xpm/xpm_fifo/hdl/xpm_fifo.sv:2530]
+INFO: [Synth 8-6157] synthesizing module 'xpm_cdc_sync_rst__parameterized1' [/home/j3ff/AMD_FPGA/2025.2/data/ip/xpm/xpm_cdc/hdl/xpm_cdc.sv:1059]
+INFO: [Synth 8-6155] done synthesizing module 'xpm_cdc_sync_rst__parameterized1' (0#1) [/home/j3ff/AMD_FPGA/2025.2/data/ip/xpm/xpm_cdc/hdl/xpm_cdc.sv:1059]
+INFO: [Synth 8-6157] synthesizing module 'xpm_fifo_base__parameterized0' [/home/j3ff/AMD_FPGA/2025.2/data/ip/xpm/xpm_fifo/hdl/xpm_fifo.sv:53]
+INFO: [Synth 8-6157] synthesizing module 'xpm_memory_base__parameterized0' [/home/j3ff/AMD_FPGA/2025.2/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
+INFO: [Synth 8-6155] done synthesizing module 'xpm_memory_base__parameterized0' (0#1) [/home/j3ff/AMD_FPGA/2025.2/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
+INFO: [Synth 8-226] default block is never used [/home/j3ff/AMD_FPGA/2025.2/data/ip/xpm/xpm_fifo/hdl/xpm_fifo.sv:1220]
+INFO: [Synth 8-226] default block is never used [/home/j3ff/AMD_FPGA/2025.2/data/ip/xpm/xpm_fifo/hdl/xpm_fifo.sv:1287]
+INFO: [Synth 8-226] default block is never used [/home/j3ff/AMD_FPGA/2025.2/data/ip/xpm/xpm_fifo/hdl/xpm_fifo.sv:1309]
+INFO: [Synth 8-6157] synthesizing module 'xpm_fifo_rst__parameterized0' [/home/j3ff/AMD_FPGA/2025.2/data/ip/xpm/xpm_fifo/hdl/xpm_fifo.sv:1639]
+INFO: [Synth 8-6155] done synthesizing module 'xpm_fifo_rst__parameterized0' (0#1) [/home/j3ff/AMD_FPGA/2025.2/data/ip/xpm/xpm_fifo/hdl/xpm_fifo.sv:1639]
+INFO: [Synth 8-6157] synthesizing module 'xpm_counter_updn__parameterized4' [/home/j3ff/AMD_FPGA/2025.2/data/ip/xpm/xpm_fifo/hdl/xpm_fifo.sv:1879]
+INFO: [Synth 8-6155] done synthesizing module 'xpm_counter_updn__parameterized4' (0#1) [/home/j3ff/AMD_FPGA/2025.2/data/ip/xpm/xpm_fifo/hdl/xpm_fifo.sv:1879]
+INFO: [Synth 8-6157] synthesizing module 'xpm_counter_updn__parameterized5' [/home/j3ff/AMD_FPGA/2025.2/data/ip/xpm/xpm_fifo/hdl/xpm_fifo.sv:1879]
+INFO: [Synth 8-6155] done synthesizing module 'xpm_counter_updn__parameterized5' (0#1) [/home/j3ff/AMD_FPGA/2025.2/data/ip/xpm/xpm_fifo/hdl/xpm_fifo.sv:1879]
+INFO: [Synth 8-6157] synthesizing module 'xpm_counter_updn__parameterized6' [/home/j3ff/AMD_FPGA/2025.2/data/ip/xpm/xpm_fifo/hdl/xpm_fifo.sv:1879]
+INFO: [Synth 8-6155] done synthesizing module 'xpm_counter_updn__parameterized6' (0#1) [/home/j3ff/AMD_FPGA/2025.2/data/ip/xpm/xpm_fifo/hdl/xpm_fifo.sv:1879]
+INFO: [Synth 8-6155] done synthesizing module 'xpm_fifo_base__parameterized0' (0#1) [/home/j3ff/AMD_FPGA/2025.2/data/ip/xpm/xpm_fifo/hdl/xpm_fifo.sv:53]
+INFO: [Synth 8-6155] done synthesizing module 'xpm_fifo_axis' (0#1) [/home/j3ff/AMD_FPGA/2025.2/data/ip/xpm/xpm_fifo/hdl/xpm_fifo.sv:2530]
+INFO: [Synth 8-6155] done synthesizing module 'axis_data_fifo_v2_0_17_top' (0#1) [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/e1e3/hdl/axis_data_fifo_v2_0_vl_rfs.v:53]
+INFO: [Synth 8-6155] done synthesizing module 'system_fifo_0' (0#1) [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ip/system_fifo_0/synth/system_fifo_0.v:53]
+WARNING: [Synth 8-7071] port 'm_axis_tkeep' of module 'system_fifo_0' is unconnected for instance 'fifo' [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/synth/system.v:986]
+WARNING: [Synth 8-7023] instance 'fifo' of module 'system_fifo_0' has 12 connections declared, but only 11 given [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/synth/system.v:986]
+INFO: [Synth 8-6157] synthesizing module 'system_mem_0' [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/synth/system.v:1659]
+INFO: [Synth 8-6157] synthesizing module 's00_couplers_imp_16D2WVZ' [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/synth/system.v:249]
+INFO: [Synth 8-6157] synthesizing module 'system_mem_imp_auto_pc_0' [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ip/system_mem_imp_auto_pc_0/synth/system_mem_imp_auto_pc_0.v:53]
+INFO: [Synth 8-6157] synthesizing module 'axi_protocol_converter_v2_1_37_axi_protocol_converter__parameterized0' [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/d98a/hdl/axi_protocol_converter_v2_1_vl_rfs.v:5285]
+INFO: [Synth 8-6157] synthesizing module 'axi_protocol_converter_v2_1_37_axi3_conv' [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/d98a/hdl/axi_protocol_converter_v2_1_vl_rfs.v:951]
+INFO: [Synth 8-6157] synthesizing module 'axi_protocol_converter_v2_1_37_a_axi3_conv' [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/d98a/hdl/axi_protocol_converter_v2_1_vl_rfs.v:60]
+INFO: [Synth 8-6157] synthesizing module 'axi_data_fifo_v2_1_36_axic_fifo' [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/fb46/hdl/axi_data_fifo_v2_1_vl_rfs.v:62]
+INFO: [Synth 8-6157] synthesizing module 'axi_data_fifo_v2_1_36_fifo_gen' [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/fb46/hdl/axi_data_fifo_v2_1_vl_rfs.v:165]
+INFO: [Synth 8-6157] synthesizing module 'xpm_cdc_async_rst' [/home/j3ff/AMD_FPGA/2025.2/data/ip/xpm/xpm_cdc/hdl/xpm_cdc.sv:1175]
+INFO: [Synth 8-6155] done synthesizing module 'xpm_cdc_async_rst' (0#1) [/home/j3ff/AMD_FPGA/2025.2/data/ip/xpm/xpm_cdc/hdl/xpm_cdc.sv:1175]
+INFO: [Synth 8-6155] done synthesizing module 'axi_data_fifo_v2_1_36_fifo_gen' (0#1) [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/fb46/hdl/axi_data_fifo_v2_1_vl_rfs.v:165]
+INFO: [Synth 8-6155] done synthesizing module 'axi_data_fifo_v2_1_36_axic_fifo' (0#1) [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/fb46/hdl/axi_data_fifo_v2_1_vl_rfs.v:62]
+INFO: [Synth 8-6155] done synthesizing module 'axi_protocol_converter_v2_1_37_a_axi3_conv' (0#1) [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/d98a/hdl/axi_protocol_converter_v2_1_vl_rfs.v:60]
+INFO: [Synth 8-6157] synthesizing module 'axi_protocol_converter_v2_1_37_r_axi3_conv' [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/d98a/hdl/axi_protocol_converter_v2_1_vl_rfs.v:1784]
+INFO: [Synth 8-6155] done synthesizing module 'axi_protocol_converter_v2_1_37_r_axi3_conv' (0#1) [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/d98a/hdl/axi_protocol_converter_v2_1_vl_rfs.v:1784]
+INFO: [Synth 8-6155] done synthesizing module 'axi_protocol_converter_v2_1_37_axi3_conv' (0#1) [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/d98a/hdl/axi_protocol_converter_v2_1_vl_rfs.v:951]
+INFO: [Synth 8-6155] done synthesizing module 'axi_protocol_converter_v2_1_37_axi_protocol_converter__parameterized0' (0#1) [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/d98a/hdl/axi_protocol_converter_v2_1_vl_rfs.v:5285]
+INFO: [Synth 8-6155] done synthesizing module 'system_mem_imp_auto_pc_0' (0#1) [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ip/system_mem_imp_auto_pc_0/synth/system_mem_imp_auto_pc_0.v:53]
+INFO: [Synth 8-6157] synthesizing module 'system_mem_imp_auto_us_0' [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ip/system_mem_imp_auto_us_0/synth/system_mem_imp_auto_us_0.v:53]
+INFO: [Synth 8-6157] synthesizing module 'axi_dwidth_converter_v2_1_37_top' [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/21f8/hdl/axi_dwidth_converter_v2_1_vlsyn_rfs.v:14527]
+INFO: [Synth 8-6157] synthesizing module 'axi_dwidth_converter_v2_1_37_axi_upsizer' [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/21f8/hdl/axi_dwidth_converter_v2_1_vlsyn_rfs.v:7025]
+INFO: [Synth 8-6157] synthesizing module 'axi_dwidth_converter_v2_1_37_r_upsizer' [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/21f8/hdl/axi_dwidth_converter_v2_1_vlsyn_rfs.v:4643]
+INFO: [Synth 8-6155] done synthesizing module 'axi_dwidth_converter_v2_1_37_r_upsizer' (0#1) [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/21f8/hdl/axi_dwidth_converter_v2_1_vlsyn_rfs.v:4643]
+INFO: [Synth 8-6157] synthesizing module 'axi_register_slice_v2_1_36_axi_register_slice__parameterized1' [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/bc4b/hdl/axi_register_slice_v2_1_vl_rfs.v:3721]
+INFO: [Synth 8-6157] synthesizing module 'axi_infrastructure_v1_1_0_axi2vector__parameterized1' [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/ec67/hdl/axi_infrastructure_v1_1_vl_rfs.v:59]
+INFO: [Synth 8-6155] done synthesizing module 'axi_infrastructure_v1_1_0_axi2vector__parameterized1' (0#1) [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/ec67/hdl/axi_infrastructure_v1_1_vl_rfs.v:59]
+INFO: [Synth 8-6157] synthesizing module 'axi_infrastructure_v1_1_0_vector2axi__parameterized1' [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/ec67/hdl/axi_infrastructure_v1_1_vl_rfs.v:473]
+INFO: [Synth 8-6155] done synthesizing module 'axi_infrastructure_v1_1_0_vector2axi__parameterized1' (0#1) [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/ec67/hdl/axi_infrastructure_v1_1_vl_rfs.v:473]
+INFO: [Synth 8-6157] synthesizing module 'axi_register_slice_v2_1_36_axic_register_slice__parameterized8' [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/bc4b/hdl/axi_register_slice_v2_1_vl_rfs.v:1492]
+INFO: [Synth 8-6155] done synthesizing module 'axi_register_slice_v2_1_36_axic_register_slice__parameterized8' (0#1) [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/bc4b/hdl/axi_register_slice_v2_1_vl_rfs.v:1492]
+INFO: [Synth 8-6157] synthesizing module 'axi_register_slice_v2_1_36_axic_register_slice__parameterized9' [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/bc4b/hdl/axi_register_slice_v2_1_vl_rfs.v:1492]
+INFO: [Synth 8-6155] done synthesizing module 'axi_register_slice_v2_1_36_axic_register_slice__parameterized9' (0#1) [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/bc4b/hdl/axi_register_slice_v2_1_vl_rfs.v:1492]
+INFO: [Synth 8-6157] synthesizing module 'axi_register_slice_v2_1_36_axic_register_slice__parameterized10' [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/bc4b/hdl/axi_register_slice_v2_1_vl_rfs.v:1492]
+INFO: [Synth 8-6155] done synthesizing module 'axi_register_slice_v2_1_36_axic_register_slice__parameterized10' (0#1) [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/bc4b/hdl/axi_register_slice_v2_1_vl_rfs.v:1492]
+INFO: [Synth 8-6157] synthesizing module 'axi_register_slice_v2_1_36_axic_register_slice__parameterized11' [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/bc4b/hdl/axi_register_slice_v2_1_vl_rfs.v:1492]
+INFO: [Synth 8-6155] done synthesizing module 'axi_register_slice_v2_1_36_axic_register_slice__parameterized11' (0#1) [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/bc4b/hdl/axi_register_slice_v2_1_vl_rfs.v:1492]
+INFO: [Synth 8-6155] done synthesizing module 'axi_register_slice_v2_1_36_axi_register_slice__parameterized1' (0#1) [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/bc4b/hdl/axi_register_slice_v2_1_vl_rfs.v:3721]
+INFO: [Synth 8-7071] port 'aclk2x' of module 'axi_register_slice_v2_1_36_axi_register_slice' is unconnected for instance 'mi_register_slice_inst' [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/21f8/hdl/axi_dwidth_converter_v2_1_vlsyn_rfs.v:8463]
+INFO: [Synth 8-7023] instance 'mi_register_slice_inst' of module 'axi_register_slice_v2_1_36_axi_register_slice' has 93 connections declared, but only 92 given [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/21f8/hdl/axi_dwidth_converter_v2_1_vlsyn_rfs.v:8463]
+INFO: [Synth 8-6157] synthesizing module 'axi_dwidth_converter_v2_1_37_a_upsizer' [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/21f8/hdl/axi_dwidth_converter_v2_1_vlsyn_rfs.v:3594]
+INFO: [Synth 8-6157] synthesizing module 'generic_baseblocks_v2_1_2_command_fifo' [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/0c28/hdl/generic_baseblocks_v2_1_vl_rfs.v:648]
+INFO: [Synth 8-6155] done synthesizing module 'generic_baseblocks_v2_1_2_command_fifo' (0#1) [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/0c28/hdl/generic_baseblocks_v2_1_vl_rfs.v:648]
+INFO: [Synth 8-6155] done synthesizing module 'axi_dwidth_converter_v2_1_37_a_upsizer' (0#1) [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/21f8/hdl/axi_dwidth_converter_v2_1_vlsyn_rfs.v:3594]
+INFO: [Synth 8-6157] synthesizing module 'axi_register_slice_v2_1_36_axi_register_slice__parameterized2' [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/bc4b/hdl/axi_register_slice_v2_1_vl_rfs.v:3721]
+INFO: [Common 17-14] Message 'Synth 8-6157' appears 100 times and further instances of the messages will be disabled. Use the Tcl command set_msg_config to change the current settings.
+INFO: [Synth 8-6155] done synthesizing module 'axi_infrastructure_v1_1_0_axi2vector__parameterized2' (0#1) [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/ec67/hdl/axi_infrastructure_v1_1_vl_rfs.v:59]
+INFO: [Synth 8-6155] done synthesizing module 'axi_infrastructure_v1_1_0_vector2axi__parameterized2' (0#1) [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/ec67/hdl/axi_infrastructure_v1_1_vl_rfs.v:473]
+INFO: [Synth 8-6155] done synthesizing module 'axi_register_slice_v2_1_36_axic_register_slice__parameterized12' (0#1) [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/bc4b/hdl/axi_register_slice_v2_1_vl_rfs.v:1492]
+INFO: [Synth 8-6155] done synthesizing module 'axi_register_slice_v2_1_36_axic_register_slice__parameterized13' (0#1) [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/bc4b/hdl/axi_register_slice_v2_1_vl_rfs.v:1492]
+INFO: [Synth 8-6155] done synthesizing module 'axi_register_slice_v2_1_36_axic_register_slice__parameterized14' (0#1) [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/bc4b/hdl/axi_register_slice_v2_1_vl_rfs.v:1492]
+INFO: [Synth 8-6155] done synthesizing module 'axi_register_slice_v2_1_36_axi_register_slice__parameterized2' (0#1) [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/bc4b/hdl/axi_register_slice_v2_1_vl_rfs.v:3721]
+INFO: [Synth 8-7071] port 'aclk2x' of module 'axi_register_slice_v2_1_36_axi_register_slice' is unconnected for instance 'si_register_slice_inst' [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/21f8/hdl/axi_dwidth_converter_v2_1_vlsyn_rfs.v:7367]
+INFO: [Synth 8-7023] instance 'si_register_slice_inst' of module 'axi_register_slice_v2_1_36_axi_register_slice' has 93 connections declared, but only 92 given [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/21f8/hdl/axi_dwidth_converter_v2_1_vlsyn_rfs.v:7367]
+INFO: [Synth 8-6155] done synthesizing module 'axi_dwidth_converter_v2_1_37_axi_upsizer' (0#1) [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/21f8/hdl/axi_dwidth_converter_v2_1_vlsyn_rfs.v:7025]
+INFO: [Synth 8-6155] done synthesizing module 'axi_dwidth_converter_v2_1_37_top' (0#1) [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/21f8/hdl/axi_dwidth_converter_v2_1_vlsyn_rfs.v:14527]
+INFO: [Common 17-14] Message 'Synth 8-6155' appears 100 times and further instances of the messages will be disabled. Use the Tcl command set_msg_config to change the current settings.
+INFO: [Synth 8-7071] port 'M_AXI_GP0_ARESETN' of module 'processing_system7_v5_5_processing_system7' is unconnected for instance 'inst' [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ip/system_ps_0/synth/system_ps_0.v:471]
+INFO: [Synth 8-7071] port 'M_AXI_GP1_ARESETN' of module 'processing_system7_v5_5_processing_system7' is unconnected for instance 'inst' [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ip/system_ps_0/synth/system_ps_0.v:471]
+INFO: [Synth 8-7071] port 'S_AXI_GP0_ARESETN' of module 'processing_system7_v5_5_processing_system7' is unconnected for instance 'inst' [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ip/system_ps_0/synth/system_ps_0.v:471]
+INFO: [Synth 8-7071] port 'S_AXI_GP1_ARESETN' of module 'processing_system7_v5_5_processing_system7' is unconnected for instance 'inst' [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ip/system_ps_0/synth/system_ps_0.v:471]
+INFO: [Synth 8-7071] port 'S_AXI_ACP_ARESETN' of module 'processing_system7_v5_5_processing_system7' is unconnected for instance 'inst' [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ip/system_ps_0/synth/system_ps_0.v:471]
+INFO: [Synth 8-7071] port 'S_AXI_HP0_ARESETN' of module 'processing_system7_v5_5_processing_system7' is unconnected for instance 'inst' [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ip/system_ps_0/synth/system_ps_0.v:471]
+INFO: [Synth 8-7071] port 'S_AXI_HP1_ARESETN' of module 'processing_system7_v5_5_processing_system7' is unconnected for instance 'inst' [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ip/system_ps_0/synth/system_ps_0.v:471]
+INFO: [Synth 8-7071] port 'S_AXI_HP2_ARESETN' of module 'processing_system7_v5_5_processing_system7' is unconnected for instance 'inst' [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ip/system_ps_0/synth/system_ps_0.v:471]
+INFO: [Synth 8-7071] port 'S_AXI_HP3_ARESETN' of module 'processing_system7_v5_5_processing_system7' is unconnected for instance 'inst' [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ip/system_ps_0/synth/system_ps_0.v:471]
+INFO: [Synth 8-7071] port 'DMA0_RSTN' of module 'processing_system7_v5_5_processing_system7' is unconnected for instance 'inst' [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ip/system_ps_0/synth/system_ps_0.v:471]
+INFO: [Synth 8-7071] port 'DMA1_RSTN' of module 'processing_system7_v5_5_processing_system7' is unconnected for instance 'inst' [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ip/system_ps_0/synth/system_ps_0.v:471]
+INFO: [Synth 8-7071] port 'DMA2_RSTN' of module 'processing_system7_v5_5_processing_system7' is unconnected for instance 'inst' [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ip/system_ps_0/synth/system_ps_0.v:471]
+INFO: [Synth 8-7071] port 'DMA3_RSTN' of module 'processing_system7_v5_5_processing_system7' is unconnected for instance 'inst' [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ip/system_ps_0/synth/system_ps_0.v:471]
+INFO: [Synth 8-7023] instance 'inst' of module 'processing_system7_v5_5_processing_system7' has 685 connections declared, but only 672 given [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ip/system_ps_0/synth/system_ps_0.v:471]
+WARNING: [Synth 8-7071] port 'USB0_PORT_INDCTL' of module 'system_ps_0' is unconnected for instance 'ps' [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/synth/system.v:1033]
+WARNING: [Synth 8-7071] port 'USB0_VBUS_PWRSELECT' of module 'system_ps_0' is unconnected for instance 'ps' [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/synth/system.v:1033]
+WARNING: [Synth 8-7071] port 'S_AXI_HP0_AWREADY' of module 'system_ps_0' is unconnected for instance 'ps' [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/synth/system.v:1033]
+WARNING: [Synth 8-7071] port 'S_AXI_HP0_BVALID' of module 'system_ps_0' is unconnected for instance 'ps' [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/synth/system.v:1033]
+WARNING: [Synth 8-7071] port 'S_AXI_HP0_WREADY' of module 'system_ps_0' is unconnected for instance 'ps' [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/synth/system.v:1033]
+WARNING: [Synth 8-7071] port 'S_AXI_HP0_BRESP' of module 'system_ps_0' is unconnected for instance 'ps' [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/synth/system.v:1033]
+WARNING: [Synth 8-7071] port 'S_AXI_HP0_BID' of module 'system_ps_0' is unconnected for instance 'ps' [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/synth/system.v:1033]
+WARNING: [Synth 8-7071] port 'S_AXI_HP0_RID' of module 'system_ps_0' is unconnected for instance 'ps' [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/synth/system.v:1033]
+WARNING: [Synth 8-7071] port 'S_AXI_HP0_RCOUNT' of module 'system_ps_0' is unconnected for instance 'ps' [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/synth/system.v:1033]
+WARNING: [Synth 8-7071] port 'S_AXI_HP0_WCOUNT' of module 'system_ps_0' is unconnected for instance 'ps' [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/synth/system.v:1033]
+WARNING: [Synth 8-7071] port 'S_AXI_HP0_RACOUNT' of module 'system_ps_0' is unconnected for instance 'ps' [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/synth/system.v:1033]
+WARNING: [Synth 8-7071] port 'S_AXI_HP0_WACOUNT' of module 'system_ps_0' is unconnected for instance 'ps' [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/synth/system.v:1033]
+WARNING: [Synth 8-7023] instance 'ps' of module 'system_ps_0' has 110 connections declared, but only 98 given [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/synth/system.v:1033]
+INFO: [Synth 8-638] synthesizing module 'system_rst_0' [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ip/system_rst_0/synth/system_rst_0.vhd:74]
+	Parameter C_FAMILY bound to: zynq - type: string 
+	Parameter C_EXT_RST_WIDTH bound to: 4 - type: integer 
+	Parameter C_AUX_RST_WIDTH bound to: 4 - type: integer 
+	Parameter C_EXT_RESET_HIGH bound to: 1'b0 
+	Parameter C_AUX_RESET_HIGH bound to: 1'b0 
+	Parameter C_NUM_BUS_RST bound to: 1 - type: integer 
+	Parameter C_NUM_PERP_RST bound to: 1 - type: integer 
+	Parameter C_NUM_INTERCONNECT_ARESETN bound to: 1 - type: integer 
+	Parameter C_NUM_PERP_ARESETN bound to: 1 - type: integer 
+INFO: [Synth 8-3491] module 'proc_sys_reset' declared at '/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/9438/hdl/proc_sys_reset_v5_0_vh_rfs.vhd:1243' bound to instance 'U0' of component 'proc_sys_reset' [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ip/system_rst_0/synth/system_rst_0.vhd:139]
+INFO: [Synth 8-638] synthesizing module 'proc_sys_reset' [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/9438/hdl/proc_sys_reset_v5_0_vh_rfs.vhd:1302]
+	Parameter INIT bound to: 1'b1 
+INFO: [Synth 8-113] binding component instance 'FDRE_inst' to cell 'FDRE' [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/9438/hdl/proc_sys_reset_v5_0_vh_rfs.vhd:1371]
+	Parameter INIT bound to: 1'b1 
+INFO: [Synth 8-113] binding component instance 'FDRE_BSR' to cell 'FDRE' [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/9438/hdl/proc_sys_reset_v5_0_vh_rfs.vhd:1387]
+	Parameter INIT bound to: 1'b0 
+INFO: [Synth 8-113] binding component instance 'FDRE_BSR_N' to cell 'FDRE' [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/9438/hdl/proc_sys_reset_v5_0_vh_rfs.vhd:1413]
+	Parameter INIT bound to: 1'b1 
+INFO: [Synth 8-113] binding component instance 'FDRE_PER' to cell 'FDRE' [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/9438/hdl/proc_sys_reset_v5_0_vh_rfs.vhd:1436]
+	Parameter INIT bound to: 1'b0 
+INFO: [Synth 8-113] binding component instance 'FDRE_PER_N' to cell 'FDRE' [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/9438/hdl/proc_sys_reset_v5_0_vh_rfs.vhd:1460]
+INFO: [Synth 8-638] synthesizing module 'lpf' [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/9438/hdl/proc_sys_reset_v5_0_vh_rfs.vhd:821]
+INFO: [Synth 8-3491] module 'SRL16' declared at '/home/j3ff/AMD_FPGA/2025.2/Vivado/scripts/rt/data/unisim_comp.v:165318' bound to instance 'POR_SRL_I' of component 'SRL16' [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/9438/hdl/proc_sys_reset_v5_0_vh_rfs.vhd:873]
+	Parameter DEST_SYNC_FF bound to: 4 - type: integer 
+	Parameter INIT_SYNC_FF bound to: 0 - type: integer 
+	Parameter SIM_ASSERT_CHK bound to: 0 - type: integer 
+	Parameter SRC_INPUT_REG bound to: 0 - type: integer 
+INFO: [Synth 8-3491] module 'xpm_cdc_single' declared at '/home/j3ff/AMD_FPGA/2025.2/data/ip/xpm/xpm_cdc/hdl/xpm_cdc.sv:152' bound to instance 'ACT_LO_EXT' of component 'xpm_cdc_single' [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/9438/hdl/proc_sys_reset_v5_0_vh_rfs.vhd:968]
+	Parameter DEST_SYNC_FF bound to: 4 - type: integer 
+	Parameter INIT_SYNC_FF bound to: 0 - type: integer 
+	Parameter SIM_ASSERT_CHK bound to: 0 - type: integer 
+	Parameter SRC_INPUT_REG bound to: 0 - type: integer 
+INFO: [Synth 8-3491] module 'xpm_cdc_single' declared at '/home/j3ff/AMD_FPGA/2025.2/data/ip/xpm/xpm_cdc/hdl/xpm_cdc.sv:152' bound to instance 'ACT_LO_AUX' of component 'xpm_cdc_single' [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/9438/hdl/proc_sys_reset_v5_0_vh_rfs.vhd:1015]
+INFO: [Synth 8-256] done synthesizing module 'lpf' (0#1) [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/9438/hdl/proc_sys_reset_v5_0_vh_rfs.vhd:821]
+INFO: [Synth 8-638] synthesizing module 'sequence_psr' [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/9438/hdl/proc_sys_reset_v5_0_vh_rfs.vhd:304]
+INFO: [Synth 8-638] synthesizing module 'upcnt_n' [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/9438/hdl/proc_sys_reset_v5_0_vh_rfs.vhd:126]
+INFO: [Synth 8-256] done synthesizing module 'upcnt_n' (0#1) [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/9438/hdl/proc_sys_reset_v5_0_vh_rfs.vhd:126]
+INFO: [Synth 8-256] done synthesizing module 'sequence_psr' (0#1) [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/9438/hdl/proc_sys_reset_v5_0_vh_rfs.vhd:304]
+INFO: [Synth 8-256] done synthesizing module 'proc_sys_reset' (0#1) [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/9438/hdl/proc_sys_reset_v5_0_vh_rfs.vhd:1302]
+INFO: [Synth 8-256] done synthesizing module 'system_rst_0' (0#1) [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ip/system_rst_0/synth/system_rst_0.vhd:74]
+WARNING: [Synth 8-7071] port 'mb_reset' of module 'system_rst_0' is unconnected for instance 'rst' [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/synth/system.v:1132]
+WARNING: [Synth 8-7071] port 'bus_struct_reset' of module 'system_rst_0' is unconnected for instance 'rst' [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/synth/system.v:1132]
+WARNING: [Synth 8-7071] port 'peripheral_reset' of module 'system_rst_0' is unconnected for instance 'rst' [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/synth/system.v:1132]
+WARNING: [Synth 8-7023] instance 'rst' of module 'system_rst_0' has 10 connections declared, but only 7 given [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/synth/system.v:1132]
+	Parameter DEBOUNCE_BITS bound to: 20 - type: integer 
+INFO: [Synth 8-226] default block is never used [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/rtl/tracker.v:123]
+INFO: [Synth 8-6014] Unused sequential element state_r1_reg was removed.  [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/d98a/hdl/axi_protocol_converter_v2_1_vl_rfs.v:3596]
+INFO: [Synth 8-6014] Unused sequential element s_arlen_r_reg was removed.  [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/d98a/hdl/axi_protocol_converter_v2_1_vl_rfs.v:3597]
+INFO: [Synth 8-6014] Unused sequential element gen_debug_trans_seq.debug_aw_trans_seq_i_reg was removed.  [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/f084/hdl/axi_crossbar_v2_1_vl_rfs.v:2051]
+INFO: [Synth 8-6014] Unused sequential element gen_debug_trans_seq.debug_ar_trans_seq_i_reg was removed.  [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/f084/hdl/axi_crossbar_v2_1_vl_rfs.v:2062]
+INFO: [Synth 8-6014] Unused sequential element gen_debug_trans_seq.debug_w_beat_cnt_i_reg was removed.  [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/f084/hdl/axi_crossbar_v2_1_vl_rfs.v:2073]
+INFO: [Synth 8-6014] Unused sequential element gen_debug_trans_seq.debug_r_beat_cnt_i_reg was removed.  [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/f084/hdl/axi_crossbar_v2_1_vl_rfs.v:2086]
+INFO: [Synth 8-6014] Unused sequential element awaddr_reg was removed.  [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/7f6a/hdl/axi_dma_v7_1_vh_rfs.vhd:2133]
+INFO: [Synth 8-6014] Unused sequential element wdata_reg was removed.  [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/7f6a/hdl/axi_dma_v7_1_vh_rfs.vhd:2135]
+INFO: [Synth 8-6014] Unused sequential element GEN_SYNC_WRITE.axi2ip_wrdata_i_reg was removed.  [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/7f6a/hdl/axi_dma_v7_1_vh_rfs.vhd:2288]
+INFO: [Synth 8-6014] Unused sequential element GEN_SYNC_WRITE.awready_i_reg was removed.  [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/7f6a/hdl/axi_dma_v7_1_vh_rfs.vhd:2120]
+INFO: [Synth 8-6014] Unused sequential element GEN_SYNC_WRITE.rdy1_reg was removed.  [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/7f6a/hdl/axi_dma_v7_1_vh_rfs.vhd:2249]
+INFO: [Synth 8-6014] Unused sequential element GEN_SYNC_READ.arvalid_re_d1_reg was removed.  [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/7f6a/hdl/axi_dma_v7_1_vh_rfs.vhd:2997]
+INFO: [Synth 8-6014] Unused sequential element sg_ftch_error_reg was removed.  [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/7f6a/hdl/axi_dma_v7_1_vh_rfs.vhd:3919]
+INFO: [Synth 8-6014] Unused sequential element sg_updt_error_reg was removed.  [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/7f6a/hdl/axi_dma_v7_1_vh_rfs.vhd:3920]
+INFO: [Synth 8-3848] Net mm2s_desc_flush in module/entity axi_dma_mm2s_mngr does not have driver. [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/7f6a/hdl/axi_dma_v7_1_vh_rfs.vhd:14953]
+INFO: [Synth 8-6014] Unused sequential element sig_inhibit_rdy_n_reg was removed.  [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/d44a/hdl/axi_datamover_v5_1_vh_rfs.vhd:2237]
+INFO: [Synth 8-6014] Unused sequential element sig_inhibit_rdy_n_reg was removed.  [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/d44a/hdl/axi_datamover_v5_1_vh_rfs.vhd:2237]
+INFO: [Synth 8-6014] Unused sequential element sig_input_reg_full_reg was removed.  [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/d44a/hdl/axi_datamover_v5_1_vh_rfs.vhd:8245]
+INFO: [Synth 8-6014] Unused sequential element sig_xfer_reg_full_reg was removed.  [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/d44a/hdl/axi_datamover_v5_1_vh_rfs.vhd:8556]
+INFO: [Synth 8-6014] Unused sequential element sig_next_tag_reg_reg was removed.  [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/d44a/hdl/axi_datamover_v5_1_vh_rfs.vhd:10601]
+INFO: [Synth 8-6014] Unused sequential element sig_next_cmd_cmplt_reg_reg was removed.  [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/d44a/hdl/axi_datamover_v5_1_vh_rfs.vhd:10608]
+INFO: [Synth 8-6014] Unused sequential element sig_next_dre_src_align_reg_reg was removed.  [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/d44a/hdl/axi_datamover_v5_1_vh_rfs.vhd:13065]
+INFO: [Synth 8-6014] Unused sequential element sig_next_dre_dest_align_reg_reg was removed.  [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/d44a/hdl/axi_datamover_v5_1_vh_rfs.vhd:13066]
+INFO: [Synth 8-6014] Unused sequential element sig_coelsc_reg_empty_reg was removed.  [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/d44a/hdl/axi_datamover_v5_1_vh_rfs.vhd:13404]
+WARNING: [Synth 8-6014] Unused sequential element gen_rd_b.gen_doutb_pipe.enb_pipe_reg[0] was removed.  [/home/j3ff/AMD_FPGA/2025.2/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:3087]
+WARNING: [Synth 8-6014] Unused sequential element gdvld.data_valid_std_reg was removed.  [/home/j3ff/AMD_FPGA/2025.2/data/ip/xpm/xpm_fifo/hdl/xpm_fifo.sv:550]
+WARNING: [Synth 8-6014] Unused sequential element gen_pntr_flags_cc.gae_cc_std.ram_aempty_i_reg was removed.  [/home/j3ff/AMD_FPGA/2025.2/data/ip/xpm/xpm_fifo/hdl/xpm_fifo.sv:982]
+WARNING: [Synth 8-6014] Unused sequential element gen_fwft.empty_fwft_fb_reg was removed.  [/home/j3ff/AMD_FPGA/2025.2/data/ip/xpm/xpm_fifo/hdl/xpm_fifo.sv:1404]
+INFO: [Synth 8-6014] Unused sequential element hold_ff_q_reg was removed.  [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/d44a/hdl/axi_datamover_v5_1_vh_rfs.vhd:1586]
+INFO: [Synth 8-3848] Net m_axi_sg_awuser in module/entity axi_dma does not have driver. [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/7f6a/hdl/axi_dma_v7_1_vh_rfs.vhd:21824]
+INFO: [Synth 8-3848] Net m_axi_sg_aruser in module/entity axi_dma does not have driver. [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/7f6a/hdl/axi_dma_v7_1_vh_rfs.vhd:21850]
+INFO: [Synth 8-3848] Net s_axis_s2mm_sts_tready in module/entity axi_dma does not have driver. [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/7f6a/hdl/axi_dma_v7_1_vh_rfs.vhd:21959]
+INFO: [Synth 8-3848] Net tdest_out_int in module/entity axi_dma does not have driver. [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/7f6a/hdl/axi_dma_v7_1_vh_rfs.vhd:22507]
+INFO: [Synth 8-3848] Net same_tdest in module/entity axi_dma does not have driver. [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/7f6a/hdl/axi_dma_v7_1_vh_rfs.vhd:22508]
+INFO: [Synth 8-3848] Net strm_valid in module/entity axi_dma does not have driver. [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/7f6a/hdl/axi_dma_v7_1_vh_rfs.vhd:22540]
+INFO: [Synth 8-3848] Net bd_eq in module/entity axi_dma does not have driver. [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/7f6a/hdl/axi_dma_v7_1_vh_rfs.vhd:22533]
+INFO: [Synth 8-3848] Net m_axis_ftch1_desc_available in module/entity axi_dma does not have driver. [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/7f6a/hdl/axi_dma_v7_1_vh_rfs.vhd:22442]
+WARNING: [Synth 8-6014] Unused sequential element gen_rd_b.gen_doutb_pipe.enb_pipe_reg[0] was removed.  [/home/j3ff/AMD_FPGA/2025.2/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:3087]
+WARNING: [Synth 8-6014] Unused sequential element gdvld.data_valid_std_reg was removed.  [/home/j3ff/AMD_FPGA/2025.2/data/ip/xpm/xpm_fifo/hdl/xpm_fifo.sv:550]
+WARNING: [Synth 8-6014] Unused sequential element gen_fwft.empty_fwft_fb_reg was removed.  [/home/j3ff/AMD_FPGA/2025.2/data/ip/xpm/xpm_fifo/hdl/xpm_fifo.sv:1404]
+INFO: [Synth 8-6014] Unused sequential element NO_B_CHANNEL.cmd_b_depth_reg was removed.  [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/d98a/hdl/axi_protocol_converter_v2_1_vl_rfs.v:852]
+INFO: [Synth 8-6014] Unused sequential element S_AXI_AUSER_Q_reg was removed.  [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/d98a/hdl/axi_protocol_converter_v2_1_vl_rfs.v:280]
+INFO: [Synth 8-6014] Unused sequential element cmd_b_push_block_reg was removed.  [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/d98a/hdl/axi_protocol_converter_v2_1_vl_rfs.v:636]
+INFO: [Synth 8-3848] Net M_AXI_WID in module/entity axi_protocol_converter_v2_1_37_axi3_conv does not have driver. [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/d98a/hdl/axi_protocol_converter_v2_1_vl_rfs.v:1054]
+WARNING: [Synth 8-7129] Port s_axis_tdata[31] in module tracker is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s_axis_tdata[30] in module tracker is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s_axis_tdata[29] in module tracker is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s_axis_tdata[28] in module tracker is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s_axis_tdata[27] in module tracker is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s_axis_tdata[26] in module tracker is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s_axis_tdata[25] in module tracker is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s_axis_tdata[24] in module tracker is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s_axi_awprot[2] in module tracker_axi is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s_axi_awprot[1] in module tracker_axi is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s_axi_awprot[0] in module tracker_axi is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s_axi_arprot[2] in module tracker_axi is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s_axi_arprot[1] in module tracker_axi is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s_axi_arprot[0] in module tracker_axi is either unconnected or has no load
+WARNING: [Synth 8-7129] Port src_clk in module xpm_cdc_single is either unconnected or has no load
+WARNING: [Synth 8-7129] Port ENET0_GMII_COL in module processing_system7_v5_5_processing_system7 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port ENET0_GMII_CRS in module processing_system7_v5_5_processing_system7 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port ENET0_GMII_RX_DV in module processing_system7_v5_5_processing_system7 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port ENET0_GMII_RX_ER in module processing_system7_v5_5_processing_system7 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port ENET0_GMII_RXD[7] in module processing_system7_v5_5_processing_system7 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port ENET0_GMII_RXD[6] in module processing_system7_v5_5_processing_system7 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port ENET0_GMII_RXD[5] in module processing_system7_v5_5_processing_system7 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port ENET0_GMII_RXD[4] in module processing_system7_v5_5_processing_system7 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port ENET0_GMII_RXD[3] in module processing_system7_v5_5_processing_system7 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port ENET0_GMII_RXD[2] in module processing_system7_v5_5_processing_system7 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port ENET0_GMII_RXD[1] in module processing_system7_v5_5_processing_system7 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port ENET0_GMII_RXD[0] in module processing_system7_v5_5_processing_system7 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port ENET1_GMII_COL in module processing_system7_v5_5_processing_system7 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port ENET1_GMII_CRS in module processing_system7_v5_5_processing_system7 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port ENET1_GMII_RX_DV in module processing_system7_v5_5_processing_system7 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port ENET1_GMII_RX_ER in module processing_system7_v5_5_processing_system7 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port ENET1_GMII_RXD[7] in module processing_system7_v5_5_processing_system7 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port ENET1_GMII_RXD[6] in module processing_system7_v5_5_processing_system7 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port ENET1_GMII_RXD[5] in module processing_system7_v5_5_processing_system7 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port ENET1_GMII_RXD[4] in module processing_system7_v5_5_processing_system7 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port ENET1_GMII_RXD[3] in module processing_system7_v5_5_processing_system7 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port ENET1_GMII_RXD[2] in module processing_system7_v5_5_processing_system7 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port ENET1_GMII_RXD[1] in module processing_system7_v5_5_processing_system7 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port ENET1_GMII_RXD[0] in module processing_system7_v5_5_processing_system7 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_AXI_GP0_ARSIZE[2] in module processing_system7_v5_5_processing_system7 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_AXI_GP0_AWSIZE[2] in module processing_system7_v5_5_processing_system7 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_AXI_GP1_ARSIZE[2] in module processing_system7_v5_5_processing_system7 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_AXI_GP1_AWSIZE[2] in module processing_system7_v5_5_processing_system7 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_AXI_ACP_ARSIZE[2] in module processing_system7_v5_5_processing_system7 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_AXI_ACP_AWSIZE[2] in module processing_system7_v5_5_processing_system7 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_AXI_HP0_ARSIZE[2] in module processing_system7_v5_5_processing_system7 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_AXI_HP0_AWSIZE[2] in module processing_system7_v5_5_processing_system7 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_AXI_HP1_ARSIZE[2] in module processing_system7_v5_5_processing_system7 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_AXI_HP1_AWSIZE[2] in module processing_system7_v5_5_processing_system7 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_AXI_HP2_ARSIZE[2] in module processing_system7_v5_5_processing_system7 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_AXI_HP2_AWSIZE[2] in module processing_system7_v5_5_processing_system7 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_AXI_HP3_ARSIZE[2] in module processing_system7_v5_5_processing_system7 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_AXI_HP3_AWSIZE[2] in module processing_system7_v5_5_processing_system7 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port FCLK_CLKTRIG3_N in module processing_system7_v5_5_processing_system7 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port FCLK_CLKTRIG2_N in module processing_system7_v5_5_processing_system7 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port FCLK_CLKTRIG1_N in module processing_system7_v5_5_processing_system7 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port FCLK_CLKTRIG0_N in module processing_system7_v5_5_processing_system7 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port FTMD_TRACEIN_DATA[31] in module processing_system7_v5_5_processing_system7 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port FTMD_TRACEIN_DATA[30] in module processing_system7_v5_5_processing_system7 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port FTMD_TRACEIN_DATA[29] in module processing_system7_v5_5_processing_system7 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port FTMD_TRACEIN_DATA[28] in module processing_system7_v5_5_processing_system7 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port FTMD_TRACEIN_DATA[27] in module processing_system7_v5_5_processing_system7 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port FTMD_TRACEIN_DATA[26] in module processing_system7_v5_5_processing_system7 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port FTMD_TRACEIN_DATA[25] in module processing_system7_v5_5_processing_system7 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port FTMD_TRACEIN_DATA[24] in module processing_system7_v5_5_processing_system7 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port FTMD_TRACEIN_DATA[23] in module processing_system7_v5_5_processing_system7 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port FTMD_TRACEIN_DATA[22] in module processing_system7_v5_5_processing_system7 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port FTMD_TRACEIN_DATA[21] in module processing_system7_v5_5_processing_system7 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port FTMD_TRACEIN_DATA[20] in module processing_system7_v5_5_processing_system7 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port FTMD_TRACEIN_DATA[19] in module processing_system7_v5_5_processing_system7 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port FTMD_TRACEIN_DATA[18] in module processing_system7_v5_5_processing_system7 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port FTMD_TRACEIN_DATA[17] in module processing_system7_v5_5_processing_system7 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port FTMD_TRACEIN_DATA[16] in module processing_system7_v5_5_processing_system7 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port FTMD_TRACEIN_DATA[15] in module processing_system7_v5_5_processing_system7 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port FTMD_TRACEIN_DATA[14] in module processing_system7_v5_5_processing_system7 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port FTMD_TRACEIN_DATA[13] in module processing_system7_v5_5_processing_system7 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port FTMD_TRACEIN_DATA[12] in module processing_system7_v5_5_processing_system7 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port FTMD_TRACEIN_DATA[11] in module processing_system7_v5_5_processing_system7 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port FTMD_TRACEIN_DATA[10] in module processing_system7_v5_5_processing_system7 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port FTMD_TRACEIN_DATA[9] in module processing_system7_v5_5_processing_system7 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port FTMD_TRACEIN_DATA[8] in module processing_system7_v5_5_processing_system7 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port FTMD_TRACEIN_DATA[7] in module processing_system7_v5_5_processing_system7 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port FTMD_TRACEIN_DATA[6] in module processing_system7_v5_5_processing_system7 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port FTMD_TRACEIN_DATA[5] in module processing_system7_v5_5_processing_system7 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port FTMD_TRACEIN_DATA[4] in module processing_system7_v5_5_processing_system7 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port FTMD_TRACEIN_DATA[3] in module processing_system7_v5_5_processing_system7 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port FTMD_TRACEIN_DATA[2] in module processing_system7_v5_5_processing_system7 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port FTMD_TRACEIN_DATA[1] in module processing_system7_v5_5_processing_system7 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port FTMD_TRACEIN_DATA[0] in module processing_system7_v5_5_processing_system7 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port FTMD_TRACEIN_VALID in module processing_system7_v5_5_processing_system7 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port FTMD_TRACEIN_ATID[3] in module processing_system7_v5_5_processing_system7 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port FTMD_TRACEIN_ATID[2] in module processing_system7_v5_5_processing_system7 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port FTMD_TRACEIN_ATID[1] in module processing_system7_v5_5_processing_system7 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port FTMD_TRACEIN_ATID[0] in module processing_system7_v5_5_processing_system7 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port ACLK in module axi_register_slice_v2_1_36_axic_register_slice__parameterized12 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port ARESET in module axi_register_slice_v2_1_36_axic_register_slice__parameterized12 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port m_axi_buser[0] in module axi_infrastructure_v1_1_0_vector2axi__parameterized2 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port m_axi_ruser[0] in module axi_infrastructure_v1_1_0_vector2axi__parameterized2 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s_axi_awregion[3] in module axi_infrastructure_v1_1_0_axi2vector__parameterized2 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s_axi_awregion[2] in module axi_infrastructure_v1_1_0_axi2vector__parameterized2 is either unconnected or has no load
+INFO: [Common 17-14] Message 'Synth 8-7129' appears 100 times and further instances of the messages will be disabled. Use the Tcl command set_msg_config to change the current settings.
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:14 ; elapsed = 00:00:17 . Memory (MB): peak = 2579.562 ; gain = 797.664 ; free physical = 1607 ; free virtual = 11948
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:15 ; elapsed = 00:00:17 . Memory (MB): peak = 2579.562 ; gain = 797.664 ; free physical = 1621 ; free virtual = 11963
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:15 ; elapsed = 00:00:17 . Memory (MB): peak = 2579.562 ; gain = 797.664 ; free physical = 1621 ; free virtual = 11963
+---------------------------------------------------------------------------------
+Netlist sorting complete. Time (s): cpu = 00:00:00.18 ; elapsed = 00:00:00.18 . Memory (MB): peak = 2579.562 ; gain = 0.000 ; free physical = 1633 ; free virtual = 11975
+INFO: [Netlist 29-17] Analyzing 1 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Parsing XDC File [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ip/system_ps_0/system_ps_0.xdc] for cell 'system_i/ps/inst'
+Finished Parsing XDC File [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ip/system_ps_0/system_ps_0.xdc] for cell 'system_i/ps/inst'
+INFO: [Project 1-236] Implementation specific constraints were found while reading constraint file [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ip/system_ps_0/system_ps_0.xdc]. These constraints will be ignored for synthesis but will be used in implementation. Impacted constraints are listed in the file [.Xil/system_wrapper_propImpl.xdc].
+Resolution: To avoid this warning, move constraints listed in [.Xil/system_wrapper_propImpl.xdc] to another XDC file and exclude this new file from synthesis with the used_in_synthesis property (File Properties dialog in GUI) and re-run elaboration/synthesis.
+Parsing XDC File [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ip/system_rst_0/system_rst_0_board.xdc] for cell 'system_i/rst/U0'
+Finished Parsing XDC File [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ip/system_rst_0/system_rst_0_board.xdc] for cell 'system_i/rst/U0'
+Parsing XDC File [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ip/system_dma_0/system_dma_0.xdc] for cell 'system_i/dma/U0'
+Finished Parsing XDC File [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ip/system_dma_0/system_dma_0.xdc] for cell 'system_i/dma/U0'
+Parsing XDC File [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/constraints/pynq.xdc]
+Finished Parsing XDC File [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/constraints/pynq.xdc]
+INFO: [Project 1-236] Implementation specific constraints were found while reading constraint file [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/constraints/pynq.xdc]. These constraints will be ignored for synthesis but will be used in implementation. Impacted constraints are listed in the file [.Xil/system_wrapper_propImpl.xdc].
+Resolution: To avoid this warning, move constraints listed in [.Xil/system_wrapper_propImpl.xdc] to another XDC file and exclude this new file from synthesis with the used_in_synthesis property (File Properties dialog in GUI) and re-run elaboration/synthesis.
+Parsing XDC File [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.runs/synth_1/dont_touch.xdc]
+Finished Parsing XDC File [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.runs/synth_1/dont_touch.xdc]
+INFO: [Project 1-236] Implementation specific constraints were found while reading constraint file [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.runs/synth_1/dont_touch.xdc]. These constraints will be ignored for synthesis but will be used in implementation. Impacted constraints are listed in the file [.Xil/system_wrapper_propImpl.xdc].
+Resolution: To avoid this warning, move constraints listed in [.Xil/system_wrapper_propImpl.xdc] to another XDC file and exclude this new file from synthesis with the used_in_synthesis property (File Properties dialog in GUI) and re-run elaboration/synthesis.
+Parsing XDC File [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ip/system_dma_0/system_dma_0_clocks.xdc] for cell 'system_i/dma/U0'
+Finished Parsing XDC File [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ip/system_dma_0/system_dma_0_clocks.xdc] for cell 'system_i/dma/U0'
+INFO: [Project 1-236] Implementation specific constraints were found while reading constraint file [/home/j3ff/AMD_FPGA/2025.2/data/ip/xpm/xpm_cdc/tcl/xpm_cdc_single.tcl]. These constraints will be ignored for synthesis but will be used in implementation. Impacted constraints are listed in the file [.Xil/system_wrapper_propImpl.xdc].
+Resolution: To avoid this warning, move constraints listed in [.Xil/system_wrapper_propImpl.xdc] to another XDC file and exclude this new file from synthesis with the used_in_synthesis property (File Properties dialog in GUI) and re-run elaboration/synthesis.
+INFO: [Project 1-236] Implementation specific constraints were found while reading constraint file [/home/j3ff/AMD_FPGA/2025.2/data/ip/xpm/xpm_fifo/tcl/xpm_fifo_rst_axis.tcl]. These constraints will be ignored for synthesis but will be used in implementation. Impacted constraints are listed in the file [.Xil/system_wrapper_propImpl.xdc].
+Resolution: To avoid this warning, move constraints listed in [.Xil/system_wrapper_propImpl.xdc] to another XDC file and exclude this new file from synthesis with the used_in_synthesis property (File Properties dialog in GUI) and re-run elaboration/synthesis.
+INFO: [Project 1-236] Implementation specific constraints were found while reading constraint file [/home/j3ff/AMD_FPGA/2025.2/data/ip/xpm/xpm_fifo/tcl/xpm_fifo_rst.tcl]. These constraints will be ignored for synthesis but will be used in implementation. Impacted constraints are listed in the file [.Xil/system_wrapper_propImpl.xdc].
+Resolution: To avoid this warning, move constraints listed in [.Xil/system_wrapper_propImpl.xdc] to another XDC file and exclude this new file from synthesis with the used_in_synthesis property (File Properties dialog in GUI) and re-run elaboration/synthesis.
+INFO: [Project 1-1714] 8 XPM XDC files have been applied to the design.
+Completed Processing XDC Constraints
+
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2619.582 ; gain = 0.000 ; free physical = 1668 ; free virtual = 12010
+INFO: [Project 1-111] Unisim Transformation Summary:
+  A total of 1 instances were transformed.
+  SRL16 => SRL16E: 1 instance 
+
+Constraint Validation Runtime : Time (s): cpu = 00:00:00.06 ; elapsed = 00:00:00.05 . Memory (MB): peak = 2619.617 ; gain = 0.000 ; free physical = 1668 ; free virtual = 12010
+INFO: [Designutils 20-5440] No compile time benefit to using incremental synthesis; A full resynthesis will be run
+INFO: [Designutils 20-4379] Flow is switching to default flow due to incremental criteria not met. If you would like to alter this behaviour and have the flow terminate instead, please set the following parameter config_implementation {autoIncr.Synth.RejectBehavior Terminate}
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:25 ; elapsed = 00:00:27 . Memory (MB): peak = 2619.617 ; gain = 837.719 ; free physical = 1710 ; free virtual = 12052
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7z020clg400-1
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:25 ; elapsed = 00:00:27 . Memory (MB): peak = 2627.586 ; gain = 845.688 ; free physical = 1710 ; free virtual = 12052
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying 'set_property' XDC Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:25 ; elapsed = 00:00:28 . Memory (MB): peak = 2627.586 ; gain = 845.688 ; free physical = 1691 ; free virtual = 12033
+---------------------------------------------------------------------------------
+INFO: [Synth 8-802] inferred FSM for state register 'state_reg' in module 'axi_protocol_converter_v2_1_37_b2s_wr_cmd_fsm'
+INFO: [Synth 8-802] inferred FSM for state register 'state_reg' in module 'axi_protocol_converter_v2_1_37_b2s_rd_cmd_fsm'
+INFO: [Synth 8-802] inferred FSM for state register 'smpl_cs_reg' in module 'axi_dma_smple_sm'
+INFO: [Synth 8-802] inferred FSM for state register 'sig_pcc_sm_state_reg' in module 'axi_datamover_pcc'
+INFO: [Synth 8-802] inferred FSM for state register 'gen_fwft.curr_fwft_state_reg' in module 'xpm_fifo_base'
+INFO: [Synth 8-802] inferred FSM for state register 'gen_fwft.curr_fwft_state_reg' in module 'xpm_fifo_base__parameterized0'
+INFO: [Synth 8-802] inferred FSM for state register 'gpregsm1.curr_fwft_state_reg' in module 'rd_fwft'
+INFO: [Synth 8-802] inferred FSM for state register 'state_reg' in module 'tracker'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                 SM_IDLE |                               01 |                               00
+               SM_CMD_EN |                               11 |                               01
+         SM_CMD_ACCEPTED |                               10 |                               10
+            SM_DONE_WAIT |                               00 |                               11
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'state_reg' using encoding 'sequential' in module 'axi_protocol_converter_v2_1_37_b2s_wr_cmd_fsm'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                 SM_IDLE |                               01 |                               00
+               SM_CMD_EN |                               11 |                               01
+         SM_CMD_ACCEPTED |                               10 |                               10
+                 SM_DONE |                               00 |                               11
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'state_reg' using encoding 'sequential' in module 'axi_protocol_converter_v2_1_37_b2s_rd_cmd_fsm'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                    idle |                               00 |                               00
+            execute_xfer |                               01 |                               01
+             wait_status |                               10 |                               10
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'smpl_cs_reg' using encoding 'sequential' in module 'axi_dma_smple_sm'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                    init |                         00000001 |                              000
+            wait_for_cmd |                         00000010 |                              001
+                  calc_1 |                         00000100 |                              010
+                  calc_2 |                         00001000 |                              011
+                  calc_3 |                         00010000 |                              100
+       wait_on_xfer_push |                         00100000 |                              101
+             chk_if_done |                         01000000 |                              110
+              error_trap |                         10000000 |                              111
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'sig_pcc_sm_state_reg' using encoding 'one-hot' in module 'axi_datamover_pcc'
+INFO: [Synth 8-5775] Found 'rw_addr_collision' attribute set to 'no' on SDP RAM gen_wr_a.gen_word_narrow.mem_reg. Setting write mode to NO_CHANGE 
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                 invalid |                               00 |                               00
+            stage1_valid |                               01 |                               10
+       both_stages_valid |                               10 |                               11
+            stage2_valid |                               11 |                               01
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'gen_fwft.curr_fwft_state_reg' using encoding 'sequential' in module 'xpm_fifo_base'
+INFO: [Synth 8-5775] Found 'rw_addr_collision' attribute set to 'no' on SDP RAM gen_wr_a.gen_word_narrow.mem_reg. Setting write mode to NO_CHANGE 
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                 invalid |                               00 |                               00
+            stage1_valid |                               01 |                               10
+       both_stages_valid |                               10 |                               11
+            stage2_valid |                               11 |                               01
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'gen_fwft.curr_fwft_state_reg' using encoding 'sequential' in module 'xpm_fifo_base__parameterized0'
+INFO: [Synth 8-6159] Found Keep on FSM register 'gpregsm1.curr_fwft_state_reg' in module 'rd_fwft', re-encoding will not be performed
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                 invalid |                               00 |                               00
+            stage1_valid |                               10 |                               10
+       both_stages_valid |                               11 |                               11
+            stage2_valid |                               01 |                               01
+---------------------------------------------------------------------------------------------------
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                    IDLE |                              001 |                              000
+                    SCAN |                              111 |                              001
+                    DROP |                              101 |                              110
+                   DRAIN |                              110 |                              111
+                   CHECK |                              100 |                              010
+                   DIV_X |                              011 |                              011
+                   DIV_Y |                              010 |                              100
+                 PUBLISH |                              000 |                              101
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'state_reg' using encoding 'sequential' in module 'tracker'
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:29 ; elapsed = 00:00:31 . Memory (MB): peak = 2627.586 ; gain = 845.688 ; free physical = 1669 ; free virtual = 12013
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 220 (col length:60)
+BRAMs: 280 (col length: RAMB18 60 RAMB36 30)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+INFO: [Synth 8-3936] Found unconnected internal register 'inst/gen_axilite.gen_b2s_conv.axilite_b2s/SI_REG/aw.aw_pipe/m_payload_i_reg' and it is trimmed from '66' to '62' bits. [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/bc4b/hdl/axi_register_slice_v2_1_vl_rfs.v:1726]
+INFO: [Synth 8-3936] Found unconnected internal register 'inst/gen_axilite.gen_b2s_conv.axilite_b2s/SI_REG/ar.ar_pipe/m_payload_i_reg' and it is trimmed from '66' to '62' bits. [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/bc4b/hdl/axi_register_slice_v2_1_vl_rfs.v:1726]
+INFO: [Synth 8-3936] Found unconnected internal register 'inst/gen_sasd.crossbar_sasd_0/reg_slice_r/m_payload_i_reg' and it is trimmed from '36' to '35' bits. [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/bc4b/hdl/axi_register_slice_v2_1_vl_rfs.v:1726]
+INFO: [Synth 8-3936] Found unconnected internal register 'INCLUDE_MM2S_SOF_EOF_GENERATOR.I_MM2S_DMA_MNGR/GEN_MM2S_DMA_CONTROL.GEN_SIMPLE_DMA_MODE.I_MM2S_SMPL_SM/GEN_CMD_BTT_LESS_23.cmnd_data_reg' and it is trimmed from '153' to '71' bits. [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/7f6a/hdl/axi_dma_v7_1_vh_rfs.vhd:12014]
+INFO: [Synth 8-3936] Found unconnected internal register 'gen_upsizer.gen_full_upsizer.axi_upsizer_inst/USE_READ.gen_non_fifo_r_upsizer.mi_register_slice_inst/r.r_pipe/m_payload_i_reg' and it is trimmed from '68' to '67' bits. [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/bc4b/hdl/axi_register_slice_v2_1_vl_rfs.v:1726]
+INFO: [Synth 8-5775] Found 'rw_addr_collision' attribute set to 'no' on SDP RAM gen_wr_a.gen_word_narrow.mem_reg. Setting write mode to NO_CHANGE 
+INFO: [Synth 8-5775] Found 'rw_addr_collision' attribute set to 'no' on SDP RAM gen_wr_a.gen_word_narrow.mem_reg. Setting write mode to NO_CHANGE 
+INFO: [Synth 8-5775] Found 'rw_addr_collision' attribute set to 'no' on SDP RAM gen_wr_a.gen_word_narrow.mem_reg. Setting write mode to NO_CHANGE 
+INFO: [Synth 8-5775] Found 'rw_addr_collision' attribute set to 'no' on SDP RAM gen_wr_a.gen_word_narrow.mem_reg. Setting write mode to NO_CHANGE 
+INFO: [Synth 8-5784] Optimized 1 bits of RAM "gen_wr_a.gen_word_narrow.mem_reg" due to constant propagation. Old ram width 39 bits, new ram width 38 bits.
+INFO: [Synth 8-5775] Found 'rw_addr_collision' attribute set to 'no' on SDP RAM gen_wr_a.gen_word_narrow.mem_reg. Setting write mode to NO_CHANGE 
+INFO: [Synth 8-5775] Found 'rw_addr_collision' attribute set to 'no' on SDP RAM gen_wr_a.gen_word_narrow.mem_reg. Setting write mode to NO_CHANGE 
+INFO: [Synth 8-5775] Found 'rw_addr_collision' attribute set to 'no' on SDP RAM gen_wr_a.gen_word_narrow.mem_reg. Setting write mode to NO_CHANGE 
+INFO: [Synth 8-5775] Found 'rw_addr_collision' attribute set to 'no' on SDP RAM gen_wr_a.gen_word_narrow.mem_reg. Setting write mode to NO_CHANGE 
+INFO: [Synth 8-5775] Found 'rw_addr_collision' attribute set to 'no' on SDP RAM gen_wr_a.gen_word_narrow.mem_reg. Setting write mode to NO_CHANGE 
+INFO: [Synth 8-5775] Found 'rw_addr_collision' attribute set to 'no' on SDP RAM gen_wr_a.gen_word_narrow.mem_reg. Setting write mode to NO_CHANGE 
+INFO: [Synth 8-5784] Optimized 7 bits of RAM "gen_wr_a.gen_word_narrow.mem_reg" due to constant propagation. Old ram width 44 bits, new ram width 37 bits.
+INFO: [Synth 8-5775] Found 'rw_addr_collision' attribute set to 'no' on SDP RAM gen_wr_a.gen_word_narrow.mem_reg. Setting write mode to NO_CHANGE 
+INFO: [Synth 8-5775] Found 'rw_addr_collision' attribute set to 'no' on SDP RAM gen_wr_a.gen_word_narrow.mem_reg. Setting write mode to NO_CHANGE 
+INFO: [Synth 8-5775] Found 'rw_addr_collision' attribute set to 'no' on SDP RAM gen_wr_a.gen_word_narrow.mem_reg. Setting write mode to NO_CHANGE 
+INFO: [Synth 8-5775] Found 'rw_addr_collision' attribute set to 'no' on SDP RAM gen_wr_a.gen_word_narrow.mem_reg. Setting write mode to NO_CHANGE 
+INFO: [Synth 8-5775] Found 'rw_addr_collision' attribute set to 'no' on SDP RAM gen_wr_a.gen_word_narrow.mem_reg. Setting write mode to NO_CHANGE 
+INFO: [Synth 8-5775] Found 'rw_addr_collision' attribute set to 'no' on SDP RAM gen_wr_a.gen_word_narrow.mem_reg. Setting write mode to NO_CHANGE 
+WARNING: [Synth 8-3332] Sequential element (FDRE_inst) is unused and will be removed from module proc_sys_reset.
+WARNING: [Synth 8-3332] Sequential element (BSR_OUT_DFF[0].FDRE_BSR) is unused and will be removed from module proc_sys_reset.
+WARNING: [Synth 8-3332] Sequential element (PR_OUT_DFF[0].FDRE_PER) is unused and will be removed from module proc_sys_reset.
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:45 ; elapsed = 00:00:48 . Memory (MB): peak = 2627.586 ; gain = 845.688 ; free physical = 1652 ; free virtual = 12011
+---------------------------------------------------------------------------------
+INFO: [Synth 8-5775] Found 'rw_addr_collision' attribute set to 'no' on SDP RAM gen_wr_a.gen_word_narrow.mem_reg. Setting write mode to NO_CHANGE 
+INFO: [Synth 8-5775] Found 'rw_addr_collision' attribute set to 'no' on SDP RAM gen_wr_a.gen_word_narrow.mem_reg. Setting write mode to NO_CHANGE 
+INFO: [Synth 8-5775] Found 'rw_addr_collision' attribute set to 'no' on SDP RAM gen_wr_a.gen_word_narrow.mem_reg. Setting write mode to NO_CHANGE 
+INFO: [Synth 8-5775] Found 'rw_addr_collision' attribute set to 'no' on SDP RAM gen_wr_a.gen_word_narrow.mem_reg. Setting write mode to NO_CHANGE 
+---------------------------------------------------------------------------------
+Start Applying XDC Timing Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:50 ; elapsed = 00:00:54 . Memory (MB): peak = 2771.586 ; gain = 989.688 ; free physical = 1541 ; free virtual = 11898
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+INFO: [Synth 8-5775] Found 'rw_addr_collision' attribute set to 'no' on SDP RAM gen_wr_a.gen_word_narrow.mem_reg. Setting write mode to NO_CHANGE 
+INFO: [Synth 8-5775] Found 'rw_addr_collision' attribute set to 'no' on SDP RAM gen_wr_a.gen_word_narrow.mem_reg. Setting write mode to NO_CHANGE 
+INFO: [Synth 8-5775] Found 'rw_addr_collision' attribute set to 'no' on SDP RAM gen_wr_a.gen_word_narrow.mem_reg. Setting write mode to NO_CHANGE 
+INFO: [Synth 8-5775] Found 'rw_addr_collision' attribute set to 'no' on SDP RAM gen_wr_a.gen_word_narrow.mem_reg. Setting write mode to NO_CHANGE 
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:00:57 ; elapsed = 00:01:01 . Memory (MB): peak = 2854.633 ; gain = 1072.734 ; free physical = 1446 ; free virtual = 11804
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:00:59 ; elapsed = 00:01:04 . Memory (MB): peak = 2854.633 ; gain = 1072.734 ; free physical = 1459 ; free virtual = 11817
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+WARNING: [Synth 8-5396] Clock pin C has keep related attribute (keep/mark_debug/dont_touch) which could create extra logic on its net [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/21f8/hdl/axi_dwidth_converter_v2_1_vlsyn_rfs.v:5153]
+WARNING: [Synth 8-5396] Clock pin C has keep related attribute (keep/mark_debug/dont_touch) which could create extra logic on its net [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/21f8/hdl/axi_dwidth_converter_v2_1_vlsyn_rfs.v:5153]
+WARNING: [Synth 8-5396] Clock pin C has keep related attribute (keep/mark_debug/dont_touch) which could create extra logic on its net [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/21f8/hdl/axi_dwidth_converter_v2_1_vlsyn_rfs.v:5153]
+WARNING: [Synth 8-5396] Clock pin C has keep related attribute (keep/mark_debug/dont_touch) which could create extra logic on its net [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/21f8/hdl/axi_dwidth_converter_v2_1_vlsyn_rfs.v:5153]
+WARNING: [Synth 8-5396] Clock pin C has keep related attribute (keep/mark_debug/dont_touch) which could create extra logic on its net [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/21f8/hdl/axi_dwidth_converter_v2_1_vlsyn_rfs.v:5153]
+WARNING: [Synth 8-5396] Clock pin C has keep related attribute (keep/mark_debug/dont_touch) which could create extra logic on its net [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/21f8/hdl/axi_dwidth_converter_v2_1_vlsyn_rfs.v:5153]
+WARNING: [Synth 8-5396] Clock pin C has keep related attribute (keep/mark_debug/dont_touch) which could create extra logic on its net [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/21f8/hdl/axi_dwidth_converter_v2_1_vlsyn_rfs.v:5153]
+WARNING: [Synth 8-5396] Clock pin C has keep related attribute (keep/mark_debug/dont_touch) which could create extra logic on its net [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/21f8/hdl/axi_dwidth_converter_v2_1_vlsyn_rfs.v:5153]
+WARNING: [Synth 8-5396] Clock pin C has keep related attribute (keep/mark_debug/dont_touch) which could create extra logic on its net [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/bc4b/hdl/axi_register_slice_v2_1_vl_rfs.v:1751]
+WARNING: [Synth 8-5396] Clock pin C has keep related attribute (keep/mark_debug/dont_touch) which could create extra logic on its net [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/bc4b/hdl/axi_register_slice_v2_1_vl_rfs.v:1751]
+WARNING: [Synth 8-5396] Clock pin C has keep related attribute (keep/mark_debug/dont_touch) which could create extra logic on its net [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/bc4b/hdl/axi_register_slice_v2_1_vl_rfs.v:1751]
+WARNING: [Synth 8-5396] Clock pin C has keep related attribute (keep/mark_debug/dont_touch) which could create extra logic on its net [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/bc4b/hdl/axi_register_slice_v2_1_vl_rfs.v:1751]
+WARNING: [Synth 8-5396] Clock pin C has keep related attribute (keep/mark_debug/dont_touch) which could create extra logic on its net [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/bc4b/hdl/axi_register_slice_v2_1_vl_rfs.v:1751]
+WARNING: [Synth 8-5396] Clock pin C has keep related attribute (keep/mark_debug/dont_touch) which could create extra logic on its net [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/bc4b/hdl/axi_register_slice_v2_1_vl_rfs.v:1751]
+WARNING: [Synth 8-5396] Clock pin C has keep related attribute (keep/mark_debug/dont_touch) which could create extra logic on its net [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/bc4b/hdl/axi_register_slice_v2_1_vl_rfs.v:1751]
+WARNING: [Synth 8-5396] Clock pin C has keep related attribute (keep/mark_debug/dont_touch) which could create extra logic on its net [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/bc4b/hdl/axi_register_slice_v2_1_vl_rfs.v:1751]
+WARNING: [Synth 8-5396] Clock pin C has keep related attribute (keep/mark_debug/dont_touch) which could create extra logic on its net [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/bc4b/hdl/axi_register_slice_v2_1_vl_rfs.v:1751]
+WARNING: [Synth 8-5396] Clock pin C has keep related attribute (keep/mark_debug/dont_touch) which could create extra logic on its net [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/bc4b/hdl/axi_register_slice_v2_1_vl_rfs.v:1751]
+WARNING: [Synth 8-5396] Clock pin C has keep related attribute (keep/mark_debug/dont_touch) which could create extra logic on its net [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/bc4b/hdl/axi_register_slice_v2_1_vl_rfs.v:1751]
+WARNING: [Synth 8-5396] Clock pin C has keep related attribute (keep/mark_debug/dont_touch) which could create extra logic on its net [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/bc4b/hdl/axi_register_slice_v2_1_vl_rfs.v:1751]
+WARNING: [Synth 8-5396] Clock pin C has keep related attribute (keep/mark_debug/dont_touch) which could create extra logic on its net [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/bc4b/hdl/axi_register_slice_v2_1_vl_rfs.v:1751]
+WARNING: [Synth 8-5396] Clock pin C has keep related attribute (keep/mark_debug/dont_touch) which could create extra logic on its net [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/bc4b/hdl/axi_register_slice_v2_1_vl_rfs.v:1751]
+WARNING: [Synth 8-5396] Clock pin C has keep related attribute (keep/mark_debug/dont_touch) which could create extra logic on its net [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/bc4b/hdl/axi_register_slice_v2_1_vl_rfs.v:1751]
+WARNING: [Synth 8-5396] Clock pin C has keep related attribute (keep/mark_debug/dont_touch) which could create extra logic on its net [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/bc4b/hdl/axi_register_slice_v2_1_vl_rfs.v:1751]
+WARNING: [Synth 8-5396] Clock pin C has keep related attribute (keep/mark_debug/dont_touch) which could create extra logic on its net [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/bc4b/hdl/axi_register_slice_v2_1_vl_rfs.v:1751]
+WARNING: [Synth 8-5396] Clock pin C has keep related attribute (keep/mark_debug/dont_touch) which could create extra logic on its net [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/bc4b/hdl/axi_register_slice_v2_1_vl_rfs.v:1751]
+WARNING: [Synth 8-5396] Clock pin C has keep related attribute (keep/mark_debug/dont_touch) which could create extra logic on its net [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/bc4b/hdl/axi_register_slice_v2_1_vl_rfs.v:1751]
+WARNING: [Synth 8-5396] Clock pin C has keep related attribute (keep/mark_debug/dont_touch) which could create extra logic on its net [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/bc4b/hdl/axi_register_slice_v2_1_vl_rfs.v:1751]
+WARNING: [Synth 8-5396] Clock pin C has keep related attribute (keep/mark_debug/dont_touch) which could create extra logic on its net [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/bc4b/hdl/axi_register_slice_v2_1_vl_rfs.v:1751]
+WARNING: [Synth 8-5396] Clock pin C has keep related attribute (keep/mark_debug/dont_touch) which could create extra logic on its net [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/bc4b/hdl/axi_register_slice_v2_1_vl_rfs.v:1751]
+WARNING: [Synth 8-5396] Clock pin C has keep related attribute (keep/mark_debug/dont_touch) which could create extra logic on its net [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/bc4b/hdl/axi_register_slice_v2_1_vl_rfs.v:1751]
+WARNING: [Synth 8-5396] Clock pin C has keep related attribute (keep/mark_debug/dont_touch) which could create extra logic on its net [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/bc4b/hdl/axi_register_slice_v2_1_vl_rfs.v:1751]
+WARNING: [Synth 8-5396] Clock pin C has keep related attribute (keep/mark_debug/dont_touch) which could create extra logic on its net [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/bc4b/hdl/axi_register_slice_v2_1_vl_rfs.v:1751]
+WARNING: [Synth 8-5396] Clock pin C has keep related attribute (keep/mark_debug/dont_touch) which could create extra logic on its net [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/bc4b/hdl/axi_register_slice_v2_1_vl_rfs.v:1751]
+WARNING: [Synth 8-5396] Clock pin C has keep related attribute (keep/mark_debug/dont_touch) which could create extra logic on its net [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/bc4b/hdl/axi_register_slice_v2_1_vl_rfs.v:1751]
+WARNING: [Synth 8-5396] Clock pin C has keep related attribute (keep/mark_debug/dont_touch) which could create extra logic on its net [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/bc4b/hdl/axi_register_slice_v2_1_vl_rfs.v:1751]
+WARNING: [Synth 8-5396] Clock pin C has keep related attribute (keep/mark_debug/dont_touch) which could create extra logic on its net [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/bc4b/hdl/axi_register_slice_v2_1_vl_rfs.v:1751]
+WARNING: [Synth 8-5396] Clock pin C has keep related attribute (keep/mark_debug/dont_touch) which could create extra logic on its net [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/bc4b/hdl/axi_register_slice_v2_1_vl_rfs.v:1751]
+WARNING: [Synth 8-5396] Clock pin C has keep related attribute (keep/mark_debug/dont_touch) which could create extra logic on its net [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/bc4b/hdl/axi_register_slice_v2_1_vl_rfs.v:1751]
+WARNING: [Synth 8-5396] Clock pin C has keep related attribute (keep/mark_debug/dont_touch) which could create extra logic on its net [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/bc4b/hdl/axi_register_slice_v2_1_vl_rfs.v:1751]
+WARNING: [Synth 8-5396] Clock pin C has keep related attribute (keep/mark_debug/dont_touch) which could create extra logic on its net [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/bc4b/hdl/axi_register_slice_v2_1_vl_rfs.v:1751]
+WARNING: [Synth 8-5396] Clock pin C has keep related attribute (keep/mark_debug/dont_touch) which could create extra logic on its net [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/bc4b/hdl/axi_register_slice_v2_1_vl_rfs.v:1751]
+WARNING: [Synth 8-5396] Clock pin C has keep related attribute (keep/mark_debug/dont_touch) which could create extra logic on its net [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/bc4b/hdl/axi_register_slice_v2_1_vl_rfs.v:1751]
+WARNING: [Synth 8-5396] Clock pin C has keep related attribute (keep/mark_debug/dont_touch) which could create extra logic on its net [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/bc4b/hdl/axi_register_slice_v2_1_vl_rfs.v:1751]
+WARNING: [Synth 8-5396] Clock pin C has keep related attribute (keep/mark_debug/dont_touch) which could create extra logic on its net [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/bc4b/hdl/axi_register_slice_v2_1_vl_rfs.v:1751]
+WARNING: [Synth 8-5396] Clock pin C has keep related attribute (keep/mark_debug/dont_touch) which could create extra logic on its net [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/bc4b/hdl/axi_register_slice_v2_1_vl_rfs.v:1751]
+WARNING: [Synth 8-5396] Clock pin C has keep related attribute (keep/mark_debug/dont_touch) which could create extra logic on its net [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/bc4b/hdl/axi_register_slice_v2_1_vl_rfs.v:1751]
+WARNING: [Synth 8-5396] Clock pin C has keep related attribute (keep/mark_debug/dont_touch) which could create extra logic on its net [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/bc4b/hdl/axi_register_slice_v2_1_vl_rfs.v:1751]
+WARNING: [Synth 8-5396] Clock pin C has keep related attribute (keep/mark_debug/dont_touch) which could create extra logic on its net [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/bc4b/hdl/axi_register_slice_v2_1_vl_rfs.v:1751]
+WARNING: [Synth 8-5396] Clock pin C has keep related attribute (keep/mark_debug/dont_touch) which could create extra logic on its net [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/bc4b/hdl/axi_register_slice_v2_1_vl_rfs.v:1751]
+WARNING: [Synth 8-5396] Clock pin C has keep related attribute (keep/mark_debug/dont_touch) which could create extra logic on its net [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/bc4b/hdl/axi_register_slice_v2_1_vl_rfs.v:1751]
+WARNING: [Synth 8-5396] Clock pin C has keep related attribute (keep/mark_debug/dont_touch) which could create extra logic on its net [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/bc4b/hdl/axi_register_slice_v2_1_vl_rfs.v:1751]
+WARNING: [Synth 8-5396] Clock pin C has keep related attribute (keep/mark_debug/dont_touch) which could create extra logic on its net [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/bc4b/hdl/axi_register_slice_v2_1_vl_rfs.v:1751]
+WARNING: [Synth 8-5396] Clock pin C has keep related attribute (keep/mark_debug/dont_touch) which could create extra logic on its net [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/bc4b/hdl/axi_register_slice_v2_1_vl_rfs.v:1751]
+WARNING: [Synth 8-5396] Clock pin C has keep related attribute (keep/mark_debug/dont_touch) which could create extra logic on its net [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/bc4b/hdl/axi_register_slice_v2_1_vl_rfs.v:1751]
+WARNING: [Synth 8-5396] Clock pin C has keep related attribute (keep/mark_debug/dont_touch) which could create extra logic on its net [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/bc4b/hdl/axi_register_slice_v2_1_vl_rfs.v:1751]
+WARNING: [Synth 8-5396] Clock pin C has keep related attribute (keep/mark_debug/dont_touch) which could create extra logic on its net [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/bc4b/hdl/axi_register_slice_v2_1_vl_rfs.v:1751]
+WARNING: [Synth 8-5396] Clock pin C has keep related attribute (keep/mark_debug/dont_touch) which could create extra logic on its net [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/bc4b/hdl/axi_register_slice_v2_1_vl_rfs.v:1751]
+WARNING: [Synth 8-5396] Clock pin C has keep related attribute (keep/mark_debug/dont_touch) which could create extra logic on its net [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/bc4b/hdl/axi_register_slice_v2_1_vl_rfs.v:1751]
+WARNING: [Synth 8-5396] Clock pin C has keep related attribute (keep/mark_debug/dont_touch) which could create extra logic on its net [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/bc4b/hdl/axi_register_slice_v2_1_vl_rfs.v:1751]
+WARNING: [Synth 8-5396] Clock pin C has keep related attribute (keep/mark_debug/dont_touch) which could create extra logic on its net [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/bc4b/hdl/axi_register_slice_v2_1_vl_rfs.v:1751]
+WARNING: [Synth 8-5396] Clock pin C has keep related attribute (keep/mark_debug/dont_touch) which could create extra logic on its net [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/bc4b/hdl/axi_register_slice_v2_1_vl_rfs.v:1751]
+WARNING: [Synth 8-5396] Clock pin C has keep related attribute (keep/mark_debug/dont_touch) which could create extra logic on its net [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/bc4b/hdl/axi_register_slice_v2_1_vl_rfs.v:1751]
+WARNING: [Synth 8-5396] Clock pin C has keep related attribute (keep/mark_debug/dont_touch) which could create extra logic on its net [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/bc4b/hdl/axi_register_slice_v2_1_vl_rfs.v:1751]
+WARNING: [Synth 8-5396] Clock pin C has keep related attribute (keep/mark_debug/dont_touch) which could create extra logic on its net [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/bc4b/hdl/axi_register_slice_v2_1_vl_rfs.v:1751]
+WARNING: [Synth 8-5396] Clock pin C has keep related attribute (keep/mark_debug/dont_touch) which could create extra logic on its net [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/bc4b/hdl/axi_register_slice_v2_1_vl_rfs.v:1751]
+WARNING: [Synth 8-5396] Clock pin C has keep related attribute (keep/mark_debug/dont_touch) which could create extra logic on its net [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/bc4b/hdl/axi_register_slice_v2_1_vl_rfs.v:1751]
+WARNING: [Synth 8-5396] Clock pin C has keep related attribute (keep/mark_debug/dont_touch) which could create extra logic on its net [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/bc4b/hdl/axi_register_slice_v2_1_vl_rfs.v:1751]
+WARNING: [Synth 8-5396] Clock pin C has keep related attribute (keep/mark_debug/dont_touch) which could create extra logic on its net [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/bc4b/hdl/axi_register_slice_v2_1_vl_rfs.v:1751]
+WARNING: [Synth 8-5396] Clock pin C has keep related attribute (keep/mark_debug/dont_touch) which could create extra logic on its net [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/bc4b/hdl/axi_register_slice_v2_1_vl_rfs.v:1751]
+WARNING: [Synth 8-5396] Clock pin C has keep related attribute (keep/mark_debug/dont_touch) which could create extra logic on its net [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/bc4b/hdl/axi_register_slice_v2_1_vl_rfs.v:1751]
+WARNING: [Synth 8-5396] Clock pin C has keep related attribute (keep/mark_debug/dont_touch) which could create extra logic on its net [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/bc4b/hdl/axi_register_slice_v2_1_vl_rfs.v:1751]
+WARNING: [Synth 8-5396] Clock pin C has keep related attribute (keep/mark_debug/dont_touch) which could create extra logic on its net [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/bc4b/hdl/axi_register_slice_v2_1_vl_rfs.v:1751]
+WARNING: [Synth 8-5396] Clock pin C has keep related attribute (keep/mark_debug/dont_touch) which could create extra logic on its net [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/bc4b/hdl/axi_register_slice_v2_1_vl_rfs.v:1751]
+WARNING: [Synth 8-5396] Clock pin C has keep related attribute (keep/mark_debug/dont_touch) which could create extra logic on its net [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/bc4b/hdl/axi_register_slice_v2_1_vl_rfs.v:1751]
+WARNING: [Synth 8-5396] Clock pin CLK has keep related attribute (keep/mark_debug/dont_touch) which could create extra logic on its net [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/0c28/hdl/generic_baseblocks_v2_1_vl_rfs.v:927]
+WARNING: [Synth 8-5396] Clock pin CLK has keep related attribute (keep/mark_debug/dont_touch) which could create extra logic on its net [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/0c28/hdl/generic_baseblocks_v2_1_vl_rfs.v:927]
+WARNING: [Synth 8-5396] Clock pin CLK has keep related attribute (keep/mark_debug/dont_touch) which could create extra logic on its net [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/0c28/hdl/generic_baseblocks_v2_1_vl_rfs.v:927]
+WARNING: [Synth 8-5396] Clock pin CLK has keep related attribute (keep/mark_debug/dont_touch) which could create extra logic on its net [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/0c28/hdl/generic_baseblocks_v2_1_vl_rfs.v:927]
+WARNING: [Synth 8-5396] Clock pin CLK has keep related attribute (keep/mark_debug/dont_touch) which could create extra logic on its net [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/0c28/hdl/generic_baseblocks_v2_1_vl_rfs.v:927]
+WARNING: [Synth 8-5396] Clock pin CLK has keep related attribute (keep/mark_debug/dont_touch) which could create extra logic on its net [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/0c28/hdl/generic_baseblocks_v2_1_vl_rfs.v:927]
+WARNING: [Synth 8-5396] Clock pin CLK has keep related attribute (keep/mark_debug/dont_touch) which could create extra logic on its net [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/0c28/hdl/generic_baseblocks_v2_1_vl_rfs.v:927]
+WARNING: [Synth 8-5396] Clock pin CLK has keep related attribute (keep/mark_debug/dont_touch) which could create extra logic on its net [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/0c28/hdl/generic_baseblocks_v2_1_vl_rfs.v:927]
+WARNING: [Synth 8-5396] Clock pin CLK has keep related attribute (keep/mark_debug/dont_touch) which could create extra logic on its net [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/0c28/hdl/generic_baseblocks_v2_1_vl_rfs.v:927]
+WARNING: [Synth 8-5396] Clock pin CLK has keep related attribute (keep/mark_debug/dont_touch) which could create extra logic on its net [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/0c28/hdl/generic_baseblocks_v2_1_vl_rfs.v:927]
+WARNING: [Synth 8-5396] Clock pin CLK has keep related attribute (keep/mark_debug/dont_touch) which could create extra logic on its net [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/0c28/hdl/generic_baseblocks_v2_1_vl_rfs.v:927]
+WARNING: [Synth 8-5396] Clock pin CLK has keep related attribute (keep/mark_debug/dont_touch) which could create extra logic on its net [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/0c28/hdl/generic_baseblocks_v2_1_vl_rfs.v:927]
+WARNING: [Synth 8-5396] Clock pin CLK has keep related attribute (keep/mark_debug/dont_touch) which could create extra logic on its net [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/0c28/hdl/generic_baseblocks_v2_1_vl_rfs.v:927]
+WARNING: [Synth 8-5396] Clock pin CLK has keep related attribute (keep/mark_debug/dont_touch) which could create extra logic on its net [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/0c28/hdl/generic_baseblocks_v2_1_vl_rfs.v:927]
+WARNING: [Synth 8-5396] Clock pin CLK has keep related attribute (keep/mark_debug/dont_touch) which could create extra logic on its net [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/0c28/hdl/generic_baseblocks_v2_1_vl_rfs.v:927]
+WARNING: [Synth 8-5396] Clock pin CLK has keep related attribute (keep/mark_debug/dont_touch) which could create extra logic on its net [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/0c28/hdl/generic_baseblocks_v2_1_vl_rfs.v:927]
+WARNING: [Synth 8-5396] Clock pin CLK has keep related attribute (keep/mark_debug/dont_touch) which could create extra logic on its net [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/0c28/hdl/generic_baseblocks_v2_1_vl_rfs.v:927]
+WARNING: [Synth 8-5396] Clock pin CLK has keep related attribute (keep/mark_debug/dont_touch) which could create extra logic on its net [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/0c28/hdl/generic_baseblocks_v2_1_vl_rfs.v:927]
+WARNING: [Synth 8-5396] Clock pin CLK has keep related attribute (keep/mark_debug/dont_touch) which could create extra logic on its net [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/0c28/hdl/generic_baseblocks_v2_1_vl_rfs.v:927]
+WARNING: [Synth 8-5396] Clock pin CLK has keep related attribute (keep/mark_debug/dont_touch) which could create extra logic on its net [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/0c28/hdl/generic_baseblocks_v2_1_vl_rfs.v:927]
+WARNING: [Synth 8-5396] Clock pin C has keep related attribute (keep/mark_debug/dont_touch) which could create extra logic on its net [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/bc4b/hdl/axi_register_slice_v2_1_vl_rfs.v:2093]
+WARNING: [Synth 8-5396] Clock pin C has keep related attribute (keep/mark_debug/dont_touch) which could create extra logic on its net [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/bc4b/hdl/axi_register_slice_v2_1_vl_rfs.v:2094]
+WARNING: [Synth 8-5396] Clock pin C has keep related attribute (keep/mark_debug/dont_touch) which could create extra logic on its net [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/21f8/hdl/axi_dwidth_converter_v2_1_vlsyn_rfs.v:4390]
+WARNING: [Synth 8-5396] Clock pin C has keep related attribute (keep/mark_debug/dont_touch) which could create extra logic on its net [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/0c28/hdl/generic_baseblocks_v2_1_vl_rfs.v:746]
+WARNING: [Synth 8-5396] Clock pin C has keep related attribute (keep/mark_debug/dont_touch) which could create extra logic on its net [/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.gen/sources_1/bd/system/ipshared/bc4b/hdl/axi_register_slice_v2_1_vl_rfs.v:1725]
+INFO: [Common 17-14] Message 'Synth 8-5396' appears 100 times and further instances of the messages will be disabled. Use the Tcl command set_msg_config to change the current settings.
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:01:04 ; elapsed = 00:01:08 . Memory (MB): peak = 3003.445 ; gain = 1221.547 ; free physical = 1349 ; free virtual = 11707
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:01:04 ; elapsed = 00:01:08 . Memory (MB): peak = 3003.445 ; gain = 1221.547 ; free physical = 1349 ; free virtual = 11707
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:01:04 ; elapsed = 00:01:08 . Memory (MB): peak = 3003.445 ; gain = 1221.547 ; free physical = 1341 ; free virtual = 11699
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:01:04 ; elapsed = 00:01:08 . Memory (MB): peak = 3003.445 ; gain = 1221.547 ; free physical = 1339 ; free virtual = 11696
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:01:04 ; elapsed = 00:01:09 . Memory (MB): peak = 3007.414 ; gain = 1225.516 ; free physical = 1338 ; free virtual = 11696
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:01:04 ; elapsed = 00:01:09 . Memory (MB): peak = 3007.414 ; gain = 1225.516 ; free physical = 1338 ; free virtual = 11696
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++-+--------------+----------+
+| |BlackBox name |Instances |
++-+--------------+----------+
++-+--------------+----------+
+
+Report Cell Usage: 
++------+---------+------+
+|      |Cell     |Count |
++------+---------+------+
+|1     |BIBUF    |   130|
+|2     |BUFG     |     1|
+|3     |CARRY4   |   138|
+|4     |LUT1     |    77|
+|5     |LUT2     |   268|
+|6     |LUT3     |   589|
+|7     |LUT4     |   436|
+|8     |LUT5     |   314|
+|9     |LUT6     |   796|
+|10    |MUXF7    |    18|
+|11    |PS7      |     1|
+|12    |RAMB18E1 |     1|
+|13    |RAMB36E1 |     2|
+|15    |SRL16    |     1|
+|16    |SRL16E   |    73|
+|17    |SRLC32E  |    77|
+|18    |FDCE     |    23|
+|19    |FDPE     |    11|
+|20    |FDRE     |  2636|
+|21    |FDSE     |   134|
+|22    |IBUF     |     3|
+|23    |OBUF     |     4|
++------+---------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:01:04 ; elapsed = 00:01:09 . Memory (MB): peak = 3007.414 ; gain = 1225.516 ; free physical = 1338 ; free virtual = 11696
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 1281 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:01:00 ; elapsed = 00:01:04 . Memory (MB): peak = 3007.414 ; gain = 1185.461 ; free physical = 1339 ; free virtual = 11696
+Synthesis Optimization Complete : Time (s): cpu = 00:01:04 ; elapsed = 00:01:09 . Memory (MB): peak = 3007.422 ; gain = 1225.516 ; free physical = 1339 ; free virtual = 11696
+INFO: [Project 1-571] Translating synthesized netlist
+Netlist sorting complete. Time (s): cpu = 00:00:00.08 ; elapsed = 00:00:00.09 . Memory (MB): peak = 3007.422 ; gain = 0.000 ; free physical = 1505 ; free virtual = 11862
+INFO: [Netlist 29-17] Analyzing 160 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 3063.441 ; gain = 0.000 ; free physical = 1497 ; free virtual = 11855
+INFO: [Project 1-111] Unisim Transformation Summary:
+  A total of 1 instances were transformed.
+  SRL16 => SRL16E: 1 instance 
+
+Synth Design complete | Checksum: 6a4fd7d0
+INFO: [Common 17-83] Releasing license: Synthesis
+447 Infos, 233 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:01:16 ; elapsed = 00:01:18 . Memory (MB): peak = 3063.477 ; gain = 1453.344 ; free physical = 1497 ; free virtual = 11855
+INFO: [Common 17-2834] synth_design peak Physical Memory [PSS] (MB): overall = 2238.750; main = 2155.416; forked = 280.366
+INFO: [Common 17-2834] synth_design peak Virtual Memory [VSS] (MB): overall = 3848.984; main = 3063.445; forked = 994.348
+Write ShapeDB Complete: Time (s): cpu = 00:00:00.04 ; elapsed = 00:00:00.02 . Memory (MB): peak = 3087.453 ; gain = 0.000 ; free physical = 1501 ; free virtual = 11860
+INFO: [Common 17-1381] The checkpoint '/home/j3ff/UST/FPGA_final_project/PYNQ_Z2_Tracker/tracker.runs/synth_1/system_wrapper.dcp' has been generated.
+INFO: [Vivado 12-24828] Executing command : report_utilization -file system_wrapper_utilization_synth.rpt -pb system_wrapper_utilization_synth.pb
+INFO: [Common 17-206] Exiting Vivado at Mon Dec 14 19:09:07 2026...

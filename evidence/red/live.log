@@ -1,0 +1,7 @@
+connecting 192.168.2.99 46140
+connected ('192.168.2.99', 46140)
+display 1 0.0 {'id': 209, 'stamp_ns': 1699694567068, 'status': 6, 'preset': 0, 'override': 0, 'hits': 119, 'x': 70, 'y': 80, 'x0': 63, 'y0': 77, 'x1': 79, 'y1': 85, 'cycles': 19380, 'elapsed': 21351, 'crc': 4020450745}
+display 100 5.006 {'id': 309, 'stamp_ns': 1704723109519, 'status': 6, 'preset': 0, 'override': 0, 'hits': 122, 'x': 70, 'y': 80, 'x0': 63, 'y0': 77, 'x1': 79, 'y1': 85, 'cycles': 19380, 'elapsed': 21382, 'crc': 3295493578}
+display 200 9.966 {'id': 409, 'stamp_ns': 1709685926934, 'status': 6, 'preset': 0, 'override': 0, 'hits': 307, 'x': 27, 'y': 75, 'x0': 14, 'y0': 65, 'x1': 43, 'y1': 85, 'cycles': 19380, 'elapsed': 21409, 'crc': 3544430400}
+display 300 14.197 {'id': 509, 'stamp_ns': 1713906254373, 'status': 6, 'preset': 0, 'override': 0, 'hits': 334, 'x': 79, 'y': 59, 'x0': 67, 'y0': 47, 'x1': 94, 'y1': 72, 'cycles': 19380, 'elapsed': 21410, 'crc': 2592918570}
+viewer frames 382 seconds 18 fps 21.22222222222222

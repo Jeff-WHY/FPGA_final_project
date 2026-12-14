@@ -1,0 +1,9 @@
+connected ('192.168.2.99', 46140)
+connecting 192.168.2.99 46140
+display 1 0.0 {'id': 65, 'stamp_ns': 10558495014155, 'status': 86, 'preset': 1, 'override': 0, 'hits': 27, 'x': 70, 'y': 72, 'x0': 65, 'y0': 70, 'x1': 77, 'y1': 75, 'cycles': 19218, 'elapsed': 21253, 'crc': 2806906130}
+display 100 5.028 {'id': 166, 'stamp_ns': 10563571797911, 'status': 86, 'preset': 1, 'override': 0, 'hits': 26, 'x': 70, 'y': 72, 'x0': 65, 'y0': 70, 'x1': 77, 'y1': 75, 'cycles': 19218, 'elapsed': 21366, 'crc': 148528337}
+display 200 10.066 {'id': 266, 'stamp_ns': 10568612728906, 'status': 86, 'preset': 1, 'override': 0, 'hits': 27, 'x': 72, 'y': 70, 'x0': 65, 'y0': 14, 'x1': 116, 'y1': 75, 'cycles': 19218, 'elapsed': 21187, 'crc': 913730247}
+display 300 15.083 {'id': 366, 'stamp_ns': 10573627895837, 'status': 86, 'preset': 1, 'override': 0, 'hits': 28, 'x': 71, 'y': 72, 'x0': 65, 'y0': 70, 'x1': 77, 'y1': 75, 'cycles': 19218, 'elapsed': 21103, 'crc': 3891966854}
+display 400 20.114 {'id': 466, 'stamp_ns': 10578656066340, 'status': 86, 'preset': 1, 'override': 0, 'hits': 27, 'x': 70, 'y': 72, 'x0': 65, 'y0': 70, 'x1': 77, 'y1': 75, 'cycles': 19231, 'elapsed': 21183, 'crc': 3808478912}
+display 500 25.141 {'id': 566, 'stamp_ns': 10583683920881, 'status': 86, 'preset': 1, 'override': 0, 'hits': 29, 'x': 69, 'y': 71, 'x0': 54, 'y0': 67, 'x1': 77, 'y1': 75, 'cycles': 19220, 'elapsed': 21227, 'crc': 2408110109}
+viewer frames 537 seconds 27 fps 19.88888888888889

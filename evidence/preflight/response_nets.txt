@@ -1,0 +1,8 @@
+  wire [1:1]ctrl_M01_AXI_BRESP;
+  wire [1:1]ctrl_M01_AXI_RRESP;
+        .M01_AXI_bresp({ctrl_M01_AXI_BRESP,NLW_ctrl_M01_AXI_bresp_UNCONNECTED[0]}),
+        .M01_AXI_rresp({ctrl_M01_AXI_RRESP,NLW_ctrl_M01_AXI_rresp_UNCONNECTED[0]}),
+        .s_axi_bresp({ctrl_M01_AXI_BRESP,NLW_tracker_0_s_axi_bresp_UNCONNECTED[0]}),
+        .s_axi_rresp({ctrl_M01_AXI_RRESP,NLW_tracker_0_s_axi_rresp_UNCONNECTED[0]}),
+        .s_axi_bresp(s_axi_bresp[1]),
+        .s_axi_rresp(s_axi_rresp[1]),

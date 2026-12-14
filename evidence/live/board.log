@@ -1,0 +1,22 @@
+Camera 640.0 480.0 b'YUYV' Namespace(area=20, bind='192.168.2.99', device=0, laptop='192.168.2.1', red=True, red_max=11490638, red_min=9845820, seconds=70)
+Connected ('192.168.2.1', 59353)
+time=0.109 id=1 valid=1 status=0xf6 n=90 center=0x4c4a box=0x58882745 work=19218 elapsed=21273
+Reconnecting [Errno 32] Broken pipe
+Connected ('192.168.2.1', 46573)
+time=5.067 id=100 valid=100 status=0xf6 n=86 center=0x4b4a box=0x58882745 work=19218 elapsed=21273
+time=10.095 id=200 valid=200 status=0xf6 n=83 center=0x4d49 box=0x73644546 work=19219 elapsed=21169
+time=15.123 id=300 valid=300 status=0xf6 n=94 center=0x4d48 box=0x58504545 work=19218 elapsed=21223
+time=20.151 id=400 valid=400 status=0xf6 n=89 center=0x4c4a box=0x58882745 work=19218 elapsed=21206
+time=25.179 id=500 valid=500 status=0xf6 n=86 center=0x4b4a box=0x58882745 work=19218 elapsed=21174
+time=30.265 id=600 valid=600 status=0xf6 n=94 center=0x4d49 box=0x74664545 work=19218 elapsed=21163
+time=35.235 id=700 valid=699 status=0xf6 n=34 center=0x4e4f box=0x5557434a work=19218 elapsed=21185
+time=40.264 id=800 valid=738 status=0xf2 n=0 center=0x0 box=0x0 work=19202 elapsed=21225
+time=44.752 id=900 valid=738 status=0xf2 n=3 center=0x0 box=0x0 work=19202 elapsed=21229
+time=48.957 id=1000 valid=738 status=0xf2 n=0 center=0x0 box=0x0 work=19202 elapsed=21090
+time=53.151 id=1100 valid=739 status=0xf2 n=0 center=0x0 box=0x0 work=19202 elapsed=21218
+time=57.692 id=1200 valid=739 status=0xf2 n=5 center=0x0 box=0x0 work=19202 elapsed=21125
+Reconnecting [Errno 104] Connection reset by peer
+time=61.941 id=1300 valid=767 status=0xf6 n=351 center=0x2f6c box=0x43811e5b work=19218 elapsed=21189
+time=66.969 id=1400 valid=867 status=0xf6 n=263 center=0x2b60 box=0x3f74184f work=19220 elapsed=21136
+complete 1461 valid 925 seconds 70.03505039399988
+sent 1261

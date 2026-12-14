@@ -1,0 +1,94 @@
+connected ('192.168.2.99', 46140)
+connecting 192.168.2.99 46140
+display 1 0.0 {'id': 15194, 'stamp_ns': 9836535660191, 'status': 86, 'preset': 1, 'override': 0, 'hits': 34, 'x': 80, 'y': 66, 'x0': 50, 'y0': 9, 'x1': 157, 'y1': 117, 'cycles': 19235, 'elapsed': 21277, 'crc': 1490012810}
+display 100 5.019 {'id': 15294, 'stamp_ns': 9841564172663, 'status': 86, 'preset': 1, 'override': 0, 'hits': 34, 'x': 81, 'y': 57, 'x0': 51, 'y0': 6, 'x1': 152, 'y1': 85, 'cycles': 19218, 'elapsed': 21454, 'crc': 2692616761}
+display 200 10.09 {'id': 15394, 'stamp_ns': 9846640602650, 'status': 86, 'preset': 1, 'override': 0, 'hits': 43, 'x': 73, 'y': 66, 'x0': 50, 'y0': 17, 'x1': 152, 'y1': 95, 'cycles': 19218, 'elapsed': 21199, 'crc': 3159614371}
+display 300 15.127 {'id': 15494, 'stamp_ns': 9851668392710, 'status': 86, 'preset': 1, 'override': 0, 'hits': 41, 'x': 77, 'y': 60, 'x0': 49, 'y0': 9, 'x1': 158, 'y1': 78, 'cycles': 19218, 'elapsed': 21166, 'crc': 1665647583}
+display 400 20.154 {'id': 15594, 'stamp_ns': 9856696605410, 'status': 86, 'preset': 1, 'override': 0, 'hits': 41, 'x': 78, 'y': 64, 'x0': 50, 'y0': 8, 'x1': 156, 'y1': 107, 'cycles': 19218, 'elapsed': 21255, 'crc': 1579254245}
+display 500 25.175 {'id': 15694, 'stamp_ns': 9861724577424, 'status': 86, 'preset': 1, 'override': 0, 'hits': 39, 'x': 74, 'y': 59, 'x0': 6, 'y0': 9, 'x1': 158, 'y1': 86, 'cycles': 19218, 'elapsed': 21222, 'crc': 2922051008}
+display 600 30.204 {'id': 15794, 'stamp_ns': 9866752835207, 'status': 86, 'preset': 1, 'override': 0, 'hits': 46, 'x': 72, 'y': 66, 'x0': 37, 'y0': 18, 'x1': 152, 'y1': 117, 'cycles': 19218, 'elapsed': 21356, 'crc': 473638443}
+display 700 35.25 {'id': 15894, 'stamp_ns': 9871800298935, 'status': 86, 'preset': 1, 'override': 0, 'hits': 42, 'x': 74, 'y': 63, 'x0': 49, 'y0': 8, 'x1': 156, 'y1': 116, 'cycles': 19218, 'elapsed': 21142, 'crc': 1645641229}
+display 800 40.261 {'id': 15994, 'stamp_ns': 9876808453980, 'status': 86, 'preset': 1, 'override': 0, 'hits': 38, 'x': 85, 'y': 56, 'x0': 51, 'y0': 9, 'x1': 152, 'y1': 85, 'cycles': 19218, 'elapsed': 21229, 'crc': 203740552}
+display 900 45.294 {'id': 16094, 'stamp_ns': 9881836623729, 'status': 86, 'preset': 1, 'override': 0, 'hits': 37, 'x': 75, 'y': 65, 'x0': 51, 'y0': 12, 'x1': 152, 'y1': 88, 'cycles': 19218, 'elapsed': 21339, 'crc': 2644646045}
+display 1000 50.325 {'id': 16194, 'stamp_ns': 9886870086414, 'status': 86, 'preset': 1, 'override': 0, 'hits': 26, 'x': 73, 'y': 70, 'x0': 50, 'y0': 64, 'x1': 155, 'y1': 116, 'cycles': 19218, 'elapsed': 21247, 'crc': 953178338}
+display 1100 55.35 {'id': 16294, 'stamp_ns': 9891897965736, 'status': 86, 'preset': 1, 'override': 0, 'hits': 36, 'x': 76, 'y': 67, 'x0': 52, 'y0': 17, 'x1': 141, 'y1': 116, 'cycles': 19218, 'elapsed': 21207, 'crc': 1335112571}
+display 1200 60.459 {'id': 16394, 'stamp_ns': 9896992101987, 'status': 86, 'preset': 1, 'override': 0, 'hits': 36, 'x': 79, 'y': 59, 'x0': 51, 'y0': 9, 'x1': 156, 'y1': 95, 'cycles': 19218, 'elapsed': 21505, 'crc': 4119191247}
+display 1300 65.407 {'id': 16494, 'stamp_ns': 9901954255992, 'status': 86, 'preset': 1, 'override': 0, 'hits': 42, 'x': 69, 'y': 70, 'x0': 50, 'y0': 17, 'x1': 152, 'y1': 117, 'cycles': 19218, 'elapsed': 21349, 'crc': 2674097306}
+display 1400 70.43 {'id': 16594, 'stamp_ns': 9906982347630, 'status': 86, 'preset': 1, 'override': 0, 'hits': 52, 'x': 78, 'y': 64, 'x0': 51, 'y0': 12, 'x1': 156, 'y1': 117, 'cycles': 19218, 'elapsed': 21143, 'crc': 984480318}
+display 1500 75.463 {'id': 16694, 'stamp_ns': 9912010104651, 'status': 86, 'preset': 1, 'override': 0, 'hits': 30, 'x': 84, 'y': 66, 'x0': 51, 'y0': 12, 'x1': 156, 'y1': 117, 'cycles': 19218, 'elapsed': 21305, 'crc': 3394476459}
+display 1600 80.488 {'id': 16794, 'stamp_ns': 9917038394674, 'status': 86, 'preset': 1, 'override': 0, 'hits': 38, 'x': 82, 'y': 60, 'x0': 36, 'y0': 6, 'x1': 152, 'y1': 88, 'cycles': 19218, 'elapsed': 21242, 'crc': 2483601033}
+display 1700 85.515 {'id': 16894, 'stamp_ns': 9922066189783, 'status': 86, 'preset': 1, 'override': 0, 'hits': 42, 'x': 75, 'y': 63, 'x0': 36, 'y0': 6, 'x1': 156, 'y1': 85, 'cycles': 19218, 'elapsed': 21172, 'crc': 4021291532}
+display 1800 90.542 {'id': 16994, 'stamp_ns': 9927094386711, 'status': 86, 'preset': 1, 'override': 0, 'hits': 39, 'x': 81, 'y': 59, 'x0': 50, 'y0': 9, 'x1': 158, 'y1': 117, 'cycles': 19218, 'elapsed': 21268, 'crc': 1142681774}
+display 1900 95.575 {'id': 17094, 'stamp_ns': 9932122274615, 'status': 86, 'preset': 1, 'override': 0, 'hits': 45, 'x': 75, 'y': 68, 'x0': 50, 'y0': 21, 'x1': 156, 'y1': 117, 'cycles': 19218, 'elapsed': 21264, 'crc': 4225842172}
+display 2000 100.651 {'id': 17194, 'stamp_ns': 9937189318582, 'status': 86, 'preset': 1, 'override': 0, 'hits': 55, 'x': 75, 'y': 66, 'x0': 49, 'y0': 9, 'x1': 158, 'y1': 117, 'cycles': 19218, 'elapsed': 21259, 'crc': 1972472428}
+display 2100 105.632 {'id': 17294, 'stamp_ns': 9942178329766, 'status': 86, 'preset': 1, 'override': 0, 'hits': 41, 'x': 76, 'y': 62, 'x0': 6, 'y0': 8, 'x1': 152, 'y1': 86, 'cycles': 19218, 'elapsed': 21301, 'crc': 1052452798}
+display 2200 110.658 {'id': 17394, 'stamp_ns': 9947206350894, 'status': 86, 'preset': 1, 'override': 0, 'hits': 45, 'x': 79, 'y': 64, 'x0': 51, 'y0': 11, 'x1': 155, 'y1': 85, 'cycles': 19218, 'elapsed': 21192, 'crc': 666046398}
+display 2300 115.685 {'id': 17494, 'stamp_ns': 9952234259720, 'status': 86, 'preset': 1, 'override': 0, 'hits': 52, 'x': 76, 'y': 61, 'x0': 37, 'y0': 6, 'x1': 152, 'y1': 107, 'cycles': 19218, 'elapsed': 21265, 'crc': 2532508594}
+display 2400 120.72 {'id': 17594, 'stamp_ns': 9957262518657, 'status': 86, 'preset': 1, 'override': 0, 'hits': 48, 'x': 73, 'y': 64, 'x0': 36, 'y0': 6, 'x1': 152, 'y1': 117, 'cycles': 19218, 'elapsed': 21171, 'crc': 1016144753}
+display 2500 125.744 {'id': 17694, 'stamp_ns': 9962290586299, 'status': 86, 'preset': 1, 'override': 0, 'hits': 40, 'x': 75, 'y': 62, 'x0': 49, 'y0': 11, 'x1': 152, 'y1': 85, 'cycles': 19218, 'elapsed': 21260, 'crc': 1821443973}
+display 2600 130.775 {'id': 17794, 'stamp_ns': 9967318388516, 'status': 86, 'preset': 1, 'override': 0, 'hits': 45, 'x': 73, 'y': 64, 'x0': 7, 'y0': 9, 'x1': 158, 'y1': 117, 'cycles': 19218, 'elapsed': 21235, 'crc': 2041128594}
+display 2700 135.802 {'id': 17894, 'stamp_ns': 9972346732536, 'status': 86, 'preset': 1, 'override': 0, 'hits': 53, 'x': 74, 'y': 64, 'x0': 50, 'y0': 6, 'x1': 152, 'y1': 107, 'cycles': 19218, 'elapsed': 21165, 'crc': 2623887430}
+display 2800 140.897 {'id': 17994, 'stamp_ns': 9977434582541, 'status': 86, 'preset': 1, 'override': 0, 'hits': 46, 'x': 74, 'y': 64, 'x0': 6, 'y0': 12, 'x1': 152, 'y1': 117, 'cycles': 19218, 'elapsed': 21216, 'crc': 3193944263}
+display 2900 145.852 {'id': 18094, 'stamp_ns': 9982402596644, 'status': 86, 'preset': 1, 'override': 0, 'hits': 41, 'x': 73, 'y': 69, 'x0': 6, 'y0': 11, 'x1': 152, 'y1': 116, 'cycles': 19222, 'elapsed': 21241, 'crc': 1807361635}
+display 3000 150.888 {'id': 18194, 'stamp_ns': 9987430611837, 'status': 86, 'preset': 1, 'override': 0, 'hits': 35, 'x': 81, 'y': 68, 'x0': 37, 'y0': 17, 'x1': 156, 'y1': 117, 'cycles': 19227, 'elapsed': 21196, 'crc': 3924095946}
+display 3100 155.912 {'id': 18294, 'stamp_ns': 9992458547805, 'status': 86, 'preset': 1, 'override': 0, 'hits': 46, 'x': 71, 'y': 65, 'x0': 37, 'y0': 11, 'x1': 152, 'y1': 116, 'cycles': 19219, 'elapsed': 21172, 'crc': 736839921}
+display 3200 160.937 {'id': 18394, 'stamp_ns': 9997486570803, 'status': 86, 'preset': 1, 'override': 0, 'hits': 35, 'x': 71, 'y': 66, 'x0': 50, 'y0': 12, 'x1': 140, 'y1': 117, 'cycles': 19218, 'elapsed': 21143, 'crc': 4032072360}
+display 3300 165.972 {'id': 18494, 'stamp_ns': 10002514445608, 'status': 86, 'preset': 1, 'override': 0, 'hits': 46, 'x': 76, 'y': 61, 'x0': 36, 'y0': 9, 'x1': 152, 'y1': 116, 'cycles': 19218, 'elapsed': 21321, 'crc': 3135897798}
+display 3400 170.997 {'id': 18594, 'stamp_ns': 10007542658413, 'status': 86, 'preset': 1, 'override': 0, 'hits': 36, 'x': 75, 'y': 67, 'x0': 51, 'y0': 12, 'x1': 152, 'y1': 116, 'cycles': 19218, 'elapsed': 21242, 'crc': 4186376001}
+display 3500 176.03 {'id': 18694, 'stamp_ns': 10012576143941, 'status': 86, 'preset': 1, 'override': 0, 'hits': 31, 'x': 82, 'y': 69, 'x0': 50, 'y0': 8, 'x1': 156, 'y1': 95, 'cycles': 19218, 'elapsed': 21274, 'crc': 2551340062}
+display 3600 181.062 {'id': 18794, 'stamp_ns': 10017604118044, 'status': 86, 'preset': 1, 'override': 0, 'hits': 47, 'x': 82, 'y': 64, 'x0': 49, 'y0': 6, 'x1': 155, 'y1': 117, 'cycles': 19218, 'elapsed': 21157, 'crc': 4060456679}
+display 3700 186.084 {'id': 18894, 'stamp_ns': 10022632199058, 'status': 86, 'preset': 1, 'override': 0, 'hits': 43, 'x': 70, 'y': 68, 'x0': 50, 'y0': 12, 'x1': 152, 'y1': 116, 'cycles': 19218, 'elapsed': 21281, 'crc': 3528659607}
+display 3800 191.115 {'id': 18994, 'stamp_ns': 10027660187017, 'status': 86, 'preset': 1, 'override': 0, 'hits': 33, 'x': 86, 'y': 62, 'x0': 50, 'y0': 9, 'x1': 156, 'y1': 83, 'cycles': 19218, 'elapsed': 21184, 'crc': 391407320}
+display 3900 196.14 {'id': 19094, 'stamp_ns': 10032688124212, 'status': 86, 'preset': 1, 'override': 0, 'hits': 30, 'x': 86, 'y': 63, 'x0': 51, 'y0': 9, 'x1': 155, 'y1': 116, 'cycles': 19218, 'elapsed': 21314, 'crc': 2222543351}
+display 4000 201.168 {'id': 19194, 'stamp_ns': 10037716133553, 'status': 86, 'preset': 1, 'override': 0, 'hits': 45, 'x': 72, 'y': 65, 'x0': 49, 'y0': 17, 'x1': 141, 'y1': 116, 'cycles': 19218, 'elapsed': 21290, 'crc': 1847475188}
+display 4100 206.195 {'id': 19294, 'stamp_ns': 10042744155665, 'status': 86, 'preset': 1, 'override': 0, 'hits': 51, 'x': 77, 'y': 61, 'x0': 50, 'y0': 6, 'x1': 152, 'y1': 116, 'cycles': 19218, 'elapsed': 21286, 'crc': 3740138043}
+display 4200 211.222 {'id': 19394, 'stamp_ns': 10047772292538, 'status': 86, 'preset': 1, 'override': 0, 'hits': 35, 'x': 78, 'y': 68, 'x0': 53, 'y0': 8, 'x1': 152, 'y1': 117, 'cycles': 19218, 'elapsed': 21226, 'crc': 2707452338}
+display 4300 216.253 {'id': 19494, 'stamp_ns': 10052800327502, 'status': 86, 'preset': 1, 'override': 0, 'hits': 33, 'x': 81, 'y': 61, 'x0': 36, 'y0': 6, 'x1': 152, 'y1': 107, 'cycles': 19218, 'elapsed': 21242, 'crc': 2126064796}
+display 4400 221.409 {'id': 19594, 'stamp_ns': 10057944468726, 'status': 86, 'preset': 1, 'override': 0, 'hits': 38, 'x': 72, 'y': 67, 'x0': 36, 'y0': 12, 'x1': 140, 'y1': 107, 'cycles': 19218, 'elapsed': 21269, 'crc': 1135685148}
+display 4500 226.315 {'id': 19694, 'stamp_ns': 10062856468198, 'status': 86, 'preset': 1, 'override': 0, 'hits': 41, 'x': 78, 'y': 59, 'x0': 37, 'y0': 9, 'x1': 156, 'y1': 95, 'cycles': 19218, 'elapsed': 21251, 'crc': 2997396433}
+display 4600 231.338 {'id': 19794, 'stamp_ns': 10067884385812, 'status': 86, 'preset': 1, 'override': 0, 'hits': 49, 'x': 82, 'y': 61, 'x0': 54, 'y0': 9, 'x1': 159, 'y1': 107, 'cycles': 19218, 'elapsed': 21254, 'crc': 1570002613}
+display 4700 236.363 {'id': 19894, 'stamp_ns': 10072912276220, 'status': 86, 'preset': 1, 'override': 0, 'hits': 39, 'x': 72, 'y': 67, 'x0': 51, 'y0': 21, 'x1': 155, 'y1': 85, 'cycles': 19218, 'elapsed': 21217, 'crc': 744304937}
+display 4800 241.397 {'id': 19994, 'stamp_ns': 10077940421176, 'status': 86, 'preset': 1, 'override': 0, 'hits': 44, 'x': 66, 'y': 67, 'x0': 49, 'y0': 8, 'x1': 152, 'y1': 95, 'cycles': 19218, 'elapsed': 21242, 'crc': 1409923635}
+display 4900 246.425 {'id': 20094, 'stamp_ns': 10082968317030, 'status': 86, 'preset': 1, 'override': 0, 'hits': 50, 'x': 81, 'y': 61, 'x0': 50, 'y0': 9, 'x1': 152, 'y1': 117, 'cycles': 19218, 'elapsed': 21228, 'crc': 1851976603}
+display 5000 251.448 {'id': 20194, 'stamp_ns': 10087997720684, 'status': 86, 'preset': 1, 'override': 0, 'hits': 37, 'x': 75, 'y': 65, 'x0': 49, 'y0': 9, 'x1': 158, 'y1': 117, 'cycles': 19218, 'elapsed': 21230, 'crc': 3818850743}
+display 5100 256.475 {'id': 20294, 'stamp_ns': 10093024419815, 'status': 86, 'preset': 1, 'override': 0, 'hits': 40, 'x': 72, 'y': 65, 'x0': 50, 'y0': 8, 'x1': 152, 'y1': 116, 'cycles': 19218, 'elapsed': 21206, 'crc': 1733957932}
+display 5200 261.608 {'id': 20394, 'stamp_ns': 10098142391241, 'status': 86, 'preset': 1, 'override': 0, 'hits': 43, 'x': 77, 'y': 64, 'x0': 50, 'y0': 11, 'x1': 156, 'y1': 83, 'cycles': 19218, 'elapsed': 21389, 'crc': 2674610450}
+display 5300 266.583 {'id': 20495, 'stamp_ns': 10103134259135, 'status': 86, 'preset': 1, 'override': 0, 'hits': 33, 'x': 71, 'y': 69, 'x0': 37, 'y0': 32, 'x1': 152, 'y1': 116, 'cycles': 19218, 'elapsed': 21272, 'crc': 1131257283}
+display 5400 271.614 {'id': 20595, 'stamp_ns': 10108162269140, 'status': 86, 'preset': 1, 'override': 0, 'hits': 41, 'x': 86, 'y': 60, 'x0': 53, 'y0': 9, 'x1': 156, 'y1': 107, 'cycles': 19218, 'elapsed': 21342, 'crc': 3393360262}
+display 5500 276.645 {'id': 20695, 'stamp_ns': 10113190266711, 'status': 86, 'preset': 1, 'override': 0, 'hits': 48, 'x': 71, 'y': 69, 'x0': 37, 'y0': 11, 'x1': 156, 'y1': 117, 'cycles': 19218, 'elapsed': 21224, 'crc': 3656861070}
+display 5600 281.675 {'id': 20795, 'stamp_ns': 10118218096783, 'status': 86, 'preset': 1, 'override': 0, 'hits': 47, 'x': 75, 'y': 63, 'x0': 37, 'y0': 6, 'x1': 156, 'y1': 116, 'cycles': 19218, 'elapsed': 21334, 'crc': 2621189599}
+display 5700 286.704 {'id': 20895, 'stamp_ns': 10123246276961, 'status': 86, 'preset': 1, 'override': 0, 'hits': 48, 'x': 71, 'y': 64, 'x0': 6, 'y0': 11, 'x1': 152, 'y1': 86, 'cycles': 19218, 'elapsed': 21237, 'crc': 3762406936}
+display 5800 291.729 {'id': 20995, 'stamp_ns': 10128276128205, 'status': 86, 'preset': 1, 'override': 0, 'hits': 54, 'x': 71, 'y': 63, 'x0': 50, 'y0': 9, 'x1': 152, 'y1': 117, 'cycles': 19218, 'elapsed': 21341, 'crc': 746574574}
+display 5900 296.76 {'id': 21095, 'stamp_ns': 10133302332007, 'status': 86, 'preset': 1, 'override': 0, 'hits': 47, 'x': 81, 'y': 59, 'x0': 37, 'y0': 6, 'x1': 158, 'y1': 85, 'cycles': 19218, 'elapsed': 21212, 'crc': 617815055}
+display 6000 301.785 {'id': 21195, 'stamp_ns': 10138333846267, 'status': 86, 'preset': 1, 'override': 0, 'hits': 42, 'x': 74, 'y': 63, 'x0': 49, 'y0': 6, 'x1': 155, 'y1': 83, 'cycles': 19218, 'elapsed': 21284, 'crc': 4063885213}
+display 6100 306.808 {'id': 21295, 'stamp_ns': 10143358394589, 'status': 86, 'preset': 1, 'override': 0, 'hits': 40, 'x': 74, 'y': 65, 'x0': 50, 'y0': 15, 'x1': 156, 'y1': 79, 'cycles': 19218, 'elapsed': 21174, 'crc': 3743322987}
+display 6200 311.84 {'id': 21395, 'stamp_ns': 10148386286782, 'status': 86, 'preset': 1, 'override': 0, 'hits': 38, 'x': 82, 'y': 64, 'x0': 50, 'y0': 9, 'x1': 158, 'y1': 117, 'cycles': 19218, 'elapsed': 21191, 'crc': 593096285}
+display 6300 316.864 {'id': 21495, 'stamp_ns': 10153414398156, 'status': 86, 'preset': 1, 'override': 0, 'hits': 41, 'x': 73, 'y': 65, 'x0': 51, 'y0': 6, 'x1': 152, 'y1': 116, 'cycles': 19218, 'elapsed': 21210, 'crc': 1985649973}
+display 6400 321.9 {'id': 21595, 'stamp_ns': 10158442385262, 'status': 86, 'preset': 1, 'override': 0, 'hits': 41, 'x': 83, 'y': 59, 'x0': 49, 'y0': 9, 'x1': 156, 'y1': 85, 'cycles': 19218, 'elapsed': 21247, 'crc': 3186187076}
+display 6500 326.951 {'id': 21695, 'stamp_ns': 10163497894454, 'status': 86, 'preset': 1, 'override': 0, 'hits': 40, 'x': 79, 'y': 65, 'x0': 50, 'y0': 6, 'x1': 157, 'y1': 117, 'cycles': 19218, 'elapsed': 21154, 'crc': 2140780002}
+display 6600 331.956 {'id': 21795, 'stamp_ns': 10168498278718, 'status': 86, 'preset': 1, 'override': 0, 'hits': 55, 'x': 73, 'y': 62, 'x0': 36, 'y0': 9, 'x1': 155, 'y1': 85, 'cycles': 19218, 'elapsed': 21250, 'crc': 4043504114}
+display 6700 336.977 {'id': 21895, 'stamp_ns': 10173526219738, 'status': 86, 'preset': 1, 'override': 0, 'hits': 31, 'x': 76, 'y': 69, 'x0': 50, 'y0': 32, 'x1': 152, 'y1': 117, 'cycles': 19218, 'elapsed': 21200, 'crc': 702451915}
+display 6800 342.008 {'id': 21995, 'stamp_ns': 10178554445057, 'status': 86, 'preset': 1, 'override': 0, 'hits': 39, 'x': 79, 'y': 63, 'x0': 50, 'y0': 9, 'x1': 158, 'y1': 117, 'cycles': 19218, 'elapsed': 21256, 'crc': 261608128}
+display 6900 347.039 {'id': 22095, 'stamp_ns': 10183582466744, 'status': 86, 'preset': 1, 'override': 0, 'hits': 38, 'x': 72, 'y': 61, 'x0': 50, 'y0': 6, 'x1': 152, 'y1': 83, 'cycles': 19218, 'elapsed': 21180, 'crc': 1349977277}
+display 7000 352.066 {'id': 22195, 'stamp_ns': 10188610500620, 'status': 86, 'preset': 1, 'override': 0, 'hits': 33, 'x': 74, 'y': 69, 'x0': 50, 'y0': 11, 'x1': 153, 'y1': 117, 'cycles': 19218, 'elapsed': 21215, 'crc': 1278550081}
+display 7100 357.147 {'id': 22296, 'stamp_ns': 10193692283231, 'status': 86, 'preset': 1, 'override': 0, 'hits': 50, 'x': 80, 'y': 62, 'x0': 50, 'y0': 9, 'x1': 156, 'y1': 83, 'cycles': 19218, 'elapsed': 21140, 'crc': 4195802693}
+display 7200 362.175 {'id': 22396, 'stamp_ns': 10198720358103, 'status': 86, 'preset': 1, 'override': 0, 'hits': 30, 'x': 83, 'y': 61, 'x0': 36, 'y0': 6, 'x1': 153, 'y1': 107, 'cycles': 19218, 'elapsed': 21153, 'crc': 2967883620}
+display 7300 367.327 {'id': 22497, 'stamp_ns': 10203864412111, 'status': 86, 'preset': 1, 'override': 0, 'hits': 49, 'x': 75, 'y': 59, 'x0': 6, 'y0': 6, 'x1': 141, 'y1': 86, 'cycles': 19218, 'elapsed': 21184, 'crc': 296000103}
+display 7400 372.279 {'id': 22597, 'stamp_ns': 10208824436928, 'status': 86, 'preset': 1, 'override': 0, 'hits': 50, 'x': 77, 'y': 63, 'x0': 36, 'y0': 11, 'x1': 154, 'y1': 97, 'cycles': 19218, 'elapsed': 21214, 'crc': 2993946658}
+display 7500 377.358 {'id': 22698, 'stamp_ns': 10213906145607, 'status': 86, 'preset': 1, 'override': 0, 'hits': 40, 'x': 68, 'y': 64, 'x0': 37, 'y0': 6, 'x1': 131, 'y1': 117, 'cycles': 19218, 'elapsed': 21174, 'crc': 1100566347}
+display 7600 382.391 {'id': 22798, 'stamp_ns': 10218934122473, 'status': 86, 'preset': 1, 'override': 0, 'hits': 36, 'x': 76, 'y': 66, 'x0': 49, 'y0': 18, 'x1': 152, 'y1': 117, 'cycles': 19218, 'elapsed': 21243, 'crc': 545511907}
+display 7700 387.42 {'id': 22898, 'stamp_ns': 10223962232109, 'status': 86, 'preset': 1, 'override': 0, 'hits': 38, 'x': 75, 'y': 67, 'x0': 50, 'y0': 9, 'x1': 158, 'y1': 95, 'cycles': 19218, 'elapsed': 21164, 'crc': 2726485831}
+display 7800 392.443 {'id': 22998, 'stamp_ns': 10228990470363, 'status': 86, 'preset': 1, 'override': 0, 'hits': 42, 'x': 79, 'y': 62, 'x0': 50, 'y0': 8, 'x1': 153, 'y1': 88, 'cycles': 19218, 'elapsed': 21173, 'crc': 2109483416}
+Traceback (most recent call last):
+  File "/home/j3ff/UST/FPGA_final_project/software/laptop/viewer.py", line 134, in <module>
+    main()
+  File "/home/j3ff/UST/FPGA_final_project/software/laptop/viewer.py", line 129, in main
+    print('connecting',args.board,PORT); Gtk.main()
+                                         ^^^^^^^^^^
+  File "/usr/lib/python3/dist-packages/gi/overrides/Gtk.py", line 1692, in main
+    with register_sigint_fallback(Gtk.main_quit):
+  File "/usr/lib/python3.12/contextlib.py", line 144, in __exit__
+    next(self.gen)
+  File "/usr/lib/python3/dist-packages/gi/_ossighelper.py", line 237, in register_sigint_fallback
+    signal.default_int_handler(signal.SIGINT, None)
+KeyboardInterrupt

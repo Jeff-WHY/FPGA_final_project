@@ -1,0 +1,11 @@
+scene.png
+filtered 0 count 84 center (68, 76) box [58, 43, 141, 84] cycles 19218
+filtered 1 count 93 center (65, 78) box [58, 75, 74, 84] cycles 19380
+bright.png
+filtered 0 count 1 center (0, 0) box [0, 0, 0, 0] cycles 19202
+filtered 1 count 108 center (70, 80) box [63, 77, 79, 85] cycles 19380
+filtered 0 count 1 center (0, 0) box [0, 0, 0, 0] cycles 19202
+filtered 1 count 122 center (70, 80) box [63, 77, 79, 85] cycles 19380
+filtered 0 valid 0 median width height cycles [    0.     0. 19202.] boxes over half width or height 0
+filtered 1 valid 120 median width height cycles [1.700e+01 9.000e+00 1.938e+04] boxes over half width or height 0
+PASS 120 paired frames vs pixel reference

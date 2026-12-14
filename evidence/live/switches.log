@@ -1,0 +1,6 @@
+connecting 192.168.2.99 46140
+connected ('192.168.2.99', 46140)
+display 1 0.0 {'id': 35, 'stamp_ns': 8034515419805, 'status': 242, 'preset': 3, 'override': 0, 'hits': 3, 'x': 0, 'y': 0, 'x0': 0, 'y0': 0, 'x1': 0, 'y1': 0, 'cycles': 19202, 'elapsed': 21450, 'crc': 3572251767}
+display 100 5.064 {'id': 135, 'stamp_ns': 8039580428469, 'status': 242, 'preset': 3, 'override': 0, 'hits': 1, 'x': 0, 'y': 0, 'x0': 0, 'y0': 0, 'x1': 0, 'y1': 0, 'cycles': 19202, 'elapsed': 21513, 'crc': 737150875}
+display 200 10.038 {'id': 235, 'stamp_ns': 8044572245593, 'status': 242, 'preset': 3, 'override': 0, 'hits': 0, 'x': 0, 'y': 0, 'x0': 0, 'y0': 0, 'x1': 0, 'y1': 0, 'cycles': 19202, 'elapsed': 21203, 'crc': 2941707905}
+viewer frames 238 seconds 12 fps 19.833333333333332

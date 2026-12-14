@@ -1,0 +1,183 @@
+
+****** Vivado v2025.2 (64-bit)
+  **** SW Build 6299465 on Fri Nov 14 12:34:56 MST 2025
+  **** IP Build 6300035 on Fri Nov 14 10:48:45 MST 2025
+  **** SharedData Build 6298862 on Thu Nov 13 04:50:51 MST 2025
+  **** Start of session at: Mon Dec 14 02:35:56 2026
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+
+source /tmp/tmp.g0QUDJDATI/sim/mapped_tracker.tcl
+# set here [file dirname [file normalize [info script]]]
+# open_checkpoint $here/../vivado/build_counter/tracker.runs/impl_1/system_wrapper_routed.dcp
+Command: open_checkpoint /tmp/tmp.g0QUDJDATI/sim/../vivado/build_counter/tracker.runs/impl_1/system_wrapper_routed.dcp
+
+Starting open_checkpoint Task
+
+Time (s): cpu = 00:00:00.03 ; elapsed = 00:00:00.04 . Memory (MB): peak = 1550.043 ; gain = 0.000 ; free physical = 2889 ; free virtual = 8160
+INFO: [Device 21-403] Loading part xc7z020clg400-1
+Netlist sorting complete. Time (s): cpu = 00:00:00.06 ; elapsed = 00:00:00.07 . Memory (MB): peak = 1777.812 ; gain = 0.000 ; free physical = 2657 ; free virtual = 7939
+INFO: [Netlist 29-17] Analyzing 144 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-479] Netlist was created with Vivado 2025.2
+INFO: [Project 1-570] Preparing netlist for logic optimization
+Read ShapeDB Complete: Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00.01 . Memory (MB): peak = 1862.594 ; gain = 1.000 ; free physical = 2567 ; free virtual = 7850
+INFO: [Timing 38-478] Restoring timing data from binary archive.
+INFO: [Timing 38-479] Binary timing data restore complete.
+INFO: [Project 1-856] Restoring constraints from binary archive.
+INFO: [Project 1-853] Binary constraint restore complete.
+INFO: [Designutils 20-5722] Start Reading Physical Databases.
+Reading placement.
+Read Netlist Cache: Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00.01 . Memory (MB): peak = 2445.125 ; gain = 0.000 ; free physical = 2071 ; free virtual = 7354
+Reading placer database...
+Read Device Cache: Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00.01 . Memory (MB): peak = 2445.125 ; gain = 0.000 ; free physical = 2071 ; free virtual = 7354
+Read PlaceDB: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2445.125 ; gain = 0.000 ; free physical = 2071 ; free virtual = 7354
+Read placeStorage: Time (s): cpu = 00:00:00.18 ; elapsed = 00:00:00.18 . Memory (MB): peak = 2445.125 ; gain = 0.000 ; free physical = 2071 ; free virtual = 7354
+Read PulsedLatchDB: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2445.125 ; gain = 0.000 ; free physical = 2071 ; free virtual = 7354
+Reading routing.
+Read RouteStorage: Time (s): cpu = 00:00:00.11 ; elapsed = 00:00:00.04 . Memory (MB): peak = 2445.125 ; gain = 0.000 ; free physical = 2071 ; free virtual = 7354
+Read Physdb Files: Time (s): cpu = 00:00:00.32 ; elapsed = 00:00:00.25 . Memory (MB): peak = 2445.125 ; gain = 0.000 ; free physical = 2071 ; free virtual = 7354
+Restored from archive | CPU: 0.370000 secs | Memory: 4.946335 MB |
+Finished XDEF File Restore: Time (s): cpu = 00:00:00.36 ; elapsed = 00:00:00.29 . Memory (MB): peak = 2445.125 ; gain = 5.938 ; free physical = 2071 ; free virtual = 7354
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2445.125 ; gain = 0.000 ; free physical = 2071 ; free virtual = 7354
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+INFO: [Project 1-604] Checkpoint was created with Vivado v2025.2 (64-bit) build 6299465
+open_checkpoint: Time (s): cpu = 00:00:25 ; elapsed = 00:00:13 . Memory (MB): peak = 2445.160 ; gain = 895.117 ; free physical = 2070 ; free virtual = 7354
+# write_verilog -mode funcsim -cell system_i/tracker_0 -force mapped.v
+INFO: [Common 17-206] Exiting Vivado at Mon Dec 14 02:36:11 2026...
+INFO: [VRFC 10-2263] Analyzing Verilog file "/tmp/tmp.n2m2bKzMLl/mapped.v" into library work
+INFO: [VRFC 10-311] analyzing module system_tracker_0_0
+INFO: [VRFC 10-311] analyzing module tracker
+INFO: [VRFC 10-311] analyzing module tracker_axi
+INFO: [VRFC 10-311] analyzing module glbl
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/tmp/tmp.g0QUDJDATI/sim/tb_dma_path.sv" into library work
+INFO: [VRFC 10-311] analyzing module tb_dma_path
+INFO: [VRFC 10-163] Analyzing VHDL file "/tmp/tmp.g0QUDJDATI/vivado/build_counter/tracker.gen/sources_1/bd/system/ip/system_dma_0/sim/system_dma_0.vhd" into library work
+INFO: [VRFC 10-3107] analyzing entity 'system_dma_0'
+INFO: [VRFC 10-2263] Analyzing Verilog file "/tmp/tmp.g0QUDJDATI/vivado/build_counter/tracker.gen/sources_1/bd/system/ip/system_fifo_0/sim/system_fifo_0.v" into library work
+INFO: [VRFC 10-311] analyzing module system_fifo_0
+Vivado Simulator v2025.2
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+Running: /home/j3ff/AMD_FPGA/2025.2/Vivado/bin/unwrapped/lnx64.o/xelab -debug typical -L axi_dma_v7_1_37 -L axis_data_fifo_v2_0_17 -L axis_infrastructure_v1_1_1 -L xpm -L unisims_ver -L secureip tb_dma_path glbl -s dma_sim 
+Multi-threading is on. Using 10 slave threads.
+WARNING: [XSIM 43-3431] One or more environment variables have been detected which affect the operation of the C compiler. These are typically not set in standard installations and are not tested by AMD, however they may be appropriate for your system, so the flow will attempt to continue.  If errors occur, try running xelab with the "-mt off -v 1" switches to see more information from the C compiler. The following environment variables have been detected:
+    LIBRARY_PATH
+Starting static elaboration
+Pass Through NonSizing Optimizer
+WARNING: [VRFC 10-5021] port 'm_axi_mm2s_arprot' is not connected on this instance [/tmp/tmp.g0QUDJDATI/sim/tb_dma_path.sv:31]
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling package std.standard
+Compiling package std.textio
+Compiling package ieee.std_logic_1164
+Compiling package ieee.numeric_std
+Compiling package synopsys.attributes
+Compiling package ieee.std_logic_misc
+Compiling package unisim.vcomponents
+Compiling package axi_dma_v7_1_37.axi_dma_pkg
+Compiling package xpm.vcomponents
+Compiling package ieee.std_logic_arith
+Compiling package ieee.std_logic_unsigned
+Compiling package axi_datamover_v5_1_37.axi_datamover_pkg
+Compiling architecture implementation of entity axi_dma_v7_1_37.axi_dma_smple_sm [\axi_dma_smple_sm(c_sg_length_wi...]
+Compiling architecture implementation of entity axi_dma_v7_1_37.axi_dma_mm2s_cmdsts_if [\axi_dma_mm2s_cmdsts_if(c_extra=...]
+Compiling architecture implementation of entity axi_dma_v7_1_37.axi_dma_mm2s_sts_mngr [axi_dma_mm2s_sts_mngr_default]
+Compiling architecture implementation of entity axi_dma_v7_1_37.axi_dma_mm2s_mngr [\axi_dma_mm2s_mngr(c_prmy_cmdfif...]
+Compiling architecture implementation of entity axi_dma_v7_1_37.axi_dma_sofeof_gen [axi_dma_sofeof_gen_default]
+Compiling architecture implementation of entity axi_dma_v7_1_37.axi_dma_reset [\axi_dma_reset(c_include_sg=0,c_...]
+Compiling module xpm.xpm_cdc_sync_rst(DEST_SYNC_FF=4,...
+Compiling architecture implementation of entity axi_dma_v7_1_37.axi_dma_rst_module [\axi_dma_rst_module(c_include_s2...]
+Compiling architecture implementation of entity axi_dma_v7_1_37.axi_dma_lite_if [\axi_dma_lite_if(c_num_ce=23,c_s...]
+Compiling architecture implementation of entity axi_dma_v7_1_37.axi_dma_register [\axi_dma_register(c_num_register...]
+Compiling architecture implementation of entity axi_dma_v7_1_37.axi_dma_reg_module [\axi_dma_reg_module(c_include_s2...]
+Compiling architecture imp of entity axi_datamover_v5_1_37.srl_fifo [\srl_fifo(c_dwidth=8,c_depth=4)\]
+Compiling architecture imp of entity axi_datamover_v5_1_37.axi_datamover_fifo [\axi_datamover_fifo(c_dwidth=8,c...]
+Compiling module xpm.xpm_fifo_rst_default
+Compiling module xpm.xpm_fifo_reg_bit
+Compiling module xpm.xpm_counter_updn(COUNTER_WIDTH=8...
+Compiling module xpm.xpm_counter_updn(COUNTER_WIDTH=7...
+Compiling module xpm.xpm_memory_base(MEMORY_TYPE=1,ME...
+Compiling module xpm.xpm_counter_updn(COUNTER_WIDTH=2...
+Compiling module xpm.xpm_fifo_base(FIFO_MEMORY_TYPE=2...
+Compiling module xpm.xpm_fifo_sync(FIFO_MEMORY_TYPE="...
+Compiling architecture imp of entity axi_datamover_v5_1_37.axi_datamover_sfifo_autord [\axi_datamover_sfifo_autord(c_dw...]
+Compiling architecture implementation of entity axi_datamover_v5_1_37.axi_datamover_rd_sf [\axi_datamover_rd_sf(c_sf_fifo_d...]
+Compiling architecture implementation of entity axi_datamover_v5_1_37.axi_datamover_skid_buf [axi_datamover_skid_buf_default]
+Compiling architecture implementation of entity axi_datamover_v5_1_37.axi_datamover_reset [axi_datamover_reset_default]
+Compiling architecture imp of entity axi_datamover_v5_1_37.axi_datamover_fifo [\axi_datamover_fifo(c_dwidth=8,c...]
+Compiling architecture imp of entity axi_datamover_v5_1_37.axi_datamover_fifo [\axi_datamover_fifo(c_dwidth=71,...]
+Compiling architecture implementation of entity axi_datamover_v5_1_37.axi_datamover_cmd_status [\axi_datamover_cmd_status(c_stsc...]
+Compiling architecture implementation of entity axi_datamover_v5_1_37.axi_datamover_rd_status_cntl [axi_datamover_rd_status_cntl_def...]
+Compiling architecture implementation of entity axi_datamover_v5_1_37.axi_datamover_strb_gen2 [\axi_datamover_strb_gen2(c_strb_...]
+Compiling architecture implementation of entity axi_datamover_v5_1_37.axi_datamover_strb_gen2 [\axi_datamover_strb_gen2(c_op_mo...]
+Compiling architecture implementation of entity axi_datamover_v5_1_37.axi_datamover_pcc [\axi_datamover_pcc(c_is_mm2s=1,c...]
+Compiling architecture imp of entity axi_datamover_v5_1_37.srl_fifo [\srl_fifo(c_dwidth=59,c_depth=4)...]
+Compiling architecture imp of entity axi_datamover_v5_1_37.axi_datamover_fifo [\axi_datamover_fifo(c_dwidth=59,...]
+Compiling architecture implementation of entity axi_datamover_v5_1_37.axi_datamover_addr_cntl [\axi_datamover_addr_cntl(c_famil...]
+Compiling architecture imp of entity axi_datamover_v5_1_37.srl_fifo [\srl_fifo(c_dwidth=29,c_depth=4)...]
+Compiling architecture imp of entity axi_datamover_v5_1_37.axi_datamover_fifo [\axi_datamover_fifo(c_dwidth=29,...]
+Compiling architecture implementation of entity axi_datamover_v5_1_37.axi_datamover_rdmux [\axi_datamover_rdmux(c_sel_addr_...]
+Compiling architecture implementation of entity axi_datamover_v5_1_37.axi_datamover_rddata_cntl [\axi_datamover_rddata_cntl(c_ali...]
+Compiling architecture implementation of entity axi_datamover_v5_1_37.axi_datamover_mm2s_full_wrap [\axi_datamover_mm2s_full_wrap(c_...]
+Compiling architecture implementation of entity axi_datamover_v5_1_37.axi_datamover_s2mm_omit_wrap [\axi_datamover_s2mm_omit_wrap(c_...]
+Compiling architecture implementation of entity axi_datamover_v5_1_37.axi_datamover [\axi_datamover(c_include_mm2s=1,...]
+Compiling architecture implementation of entity axi_dma_v7_1_37.axi_dma [\axi_dma(c_include_sg=0,c_sg_inc...]
+Compiling architecture system_dma_0_arch of entity work.system_dma_0 [system_dma_0_default]
+Compiling module axis_infrastructure_v1_1_1.axis_infrastructure_v1_1_1_util_...
+Compiling module axis_infrastructure_v1_1_1.axis_infrastructure_v1_1_1_util_...
+Compiling module axis_infrastructure_v1_1_1.axis_infrastructure_v1_1_1_util_...
+Compiling module xpm.xpm_cdc_sync_rst(INIT=0,INIT_SYN...
+Compiling module xpm.xpm_fifo_rst(CDC_DEST_SYNC_FF=3)
+Compiling module xpm.xpm_counter_updn(COUNTER_WIDTH=1...
+Compiling module xpm.xpm_counter_updn(COUNTER_WIDTH=9...
+Compiling module xpm.xpm_memory_base(MEMORY_TYPE=1,ME...
+Compiling module xpm.xpm_fifo_base(FIFO_MEMORY_TYPE=2...
+Compiling module xpm.xpm_fifo_axis(FIFO_MEMORY_TYPE="...
+Compiling module axis_data_fifo_v2_0_17.axis_data_fifo_v2_0_17_top(C_FAM...
+Compiling module work.system_fifo_0
+Compiling module unisims_ver.LUT4
+Compiling module unisims_ver.FDRE_default
+Compiling module unisims_ver.LUT6
+Compiling module unisims_ver.FDSE_default
+Compiling module unisims_ver.x_lut2_mux4
+Compiling module unisims_ver.LUT2
+Compiling module unisims_ver.LUT5
+Compiling module unisims_ver.x_lut3_mux8
+Compiling module unisims_ver.LUT3
+Compiling module unisims_ver.CARRY4
+Compiling module unisims_ver.x_lut1_mux2
+Compiling module unisims_ver.LUT1
+Compiling module unisims_ver.MUXF7
+Compiling module work.tracker
+Compiling module work.tracker_axi
+Compiling module work.system_tracker_0_0
+Compiling module work.tb_dma_path
+Compiling module work.glbl
+Built simulation snapshot dma_sim
+
+****** xsim v2025.2 (64-bit)
+  **** SW Build 6299465 on Fri Nov 14 12:34:56 MST 2025
+  **** IP Build 6300035 on Fri Nov 14 10:48:45 MST 2025
+  **** SharedData Build 6298862 on Thu Nov 13 04:50:51 MST 2025
+  **** Start of session at: Mon Dec 14 02:36:30 2026
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+
+source xsim.dir/dma_sim/xsim_script.tcl
+# xsim {dma_sim} -wdb {/tmp/tmp.g0QUDJDATI/test/dma_mapped.wdb} -autoloadwcfg -tclbatch {dma.tcl}
+Time resolution is 1 ps
+source dma.tcl
+## log_wave /tb_dma_path/*
+## run all
+PASS frame=1 bursts=1200 words=19200 status=00000006 count=100 center=0000180e box=1d13140a processing=20417 elapsed=20446
+PASS frame=2 bursts=1200 words=19200 status=00000002 count=0 center=00000000 box=00000000 processing=20401 elapsed=20430
+DMA FIFO TESTS PASSED
+$finish called at time : 410760 ns : File "/tmp/tmp.g0QUDJDATI/sim/tb_dma_path.sv" Line 117
+## quit
+INFO: xsimkernel Simulation Memory Usage: 298228 KB (Peak: 346244 KB), Simulation CPU Usage: 4920 ms
+INFO: [Common 17-206] Exiting xsim at Mon Dec 14 02:36:37 2026...

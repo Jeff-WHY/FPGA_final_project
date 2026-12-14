@@ -1,36 +1,47 @@
 # Group 25 · PYNQ-Z2 color tracker
 
-The board captures a USB webcam frame, resizes it to 160×120 and sends its pixels through the FPGA tracker. The intended laptop viewer displays the image and its matching tracking result over Ethernet. The stock-overlay webcam-to-HDMI diagnostic has passed on hardware. [Recorded hardware results](camera_hdmi_test/HARDWARE_TEST_RESULTS.md)
+**14 December update** · [Red cover in two lighting conditions](evidence/red/README.md) · [Latest FPGA project](PYNQ_Z2_Tracker_RED.zip) · [Current runtime](PYNQ_Z2_Tracker_runtime.zip)
 
-**Start with one frame.** Use the board sender and laptop viewer templates to bring up the Ethernet path with tracking marked invalid. The starter source files contain prompts for your implementation. Follow step 2 of the [build guide](Project_Steps.md) and record progress in the [project checklist](Project_TODO.md).
+**Earlier COL2 release** — [Green and blue results](evidence/colors/README.md) · [Run switch mode](RUN_MANUAL.md#live-tracker) · [Updated Vivado archive](PYNQ_Z2_Tracker_COL2.zip) · [Updated runtime](PYNQ_Z2_Tracker_runtime.zip)
+
+**14 December 2026 · Physical tracking verified.** The PYNQ-Z2 processed the webcam feed and the Ethernet viewer displayed 1,257 unique frames in 60 seconds. [Start the live tracker](RUN_MANUAL.md#live-tracker) · [See the results](evidence/live/README.md) · [FIFO comparison](tracker_optimization/01_ip_catalog/README.md)
+
+The [standalone Vivado project](PYNQ_Z2_Tracker/README.md) generated the deployed [bitstream and HWH](software/board/overlay/README.md). The [runtime ZIP](PYNQ_Z2_Tracker_runtime.zip) contains the tested software and overlay. The earlier `PYNQ_Z2_Tracker.zip` contains the design backup.
+
+| Goal | Start here |
+|---|---|
+| Check priorities and deadlines | [TODO](Project_TODO.md) · [Integration steps](Project_Steps.md) |
+| Reproduce a preview or simulation | [Running manual](RUN_MANUAL.md) · [Run log](evidence/RUN_LOG.md) |
+| Inspect the design | [Counter build](tracker_optimization/counter/README.md) · [Earlier Vivado screenshots](evidence/prebit/README.md) · [Register map](tracker_optimization/vivado/README.md#tracker-register-map) |
+| Understand the tracker | [Technical pipeline](Technical_Pipeline.md) · [Course map](Course_Map.md) |
+
+The stock [HDMI preview](camera_hdmi_test/HARDWARE_TEST_RESULTS.md) and Ethernet camera diagnostic both ran on the board. The custom tracker uses Ethernet. The stock HDMI overlay is a separate camera test.
+
+The RTL and testbenches include AI-assisted reference work. Check the course authorship requirements before preparing a submission.
 
 ## Where files go
 
 ```text
 tracker_optimization/
-  rtl/tracker.v         Tracker RTL entry point
-  sim/tb_tracker.sv     Simulation entry point
+  rtl/                  tracker.v core and tracker_axi.v register wrapper
+  sim/                  Core and AXI testbenches, camera replay and runners
   vivado/               Vivado project, constraints and block design
-  00_baseline/          Reference build measurements
+  00_baseline/          Original measurements before counter integration
+  counter/              Current simulation logs, waveforms and implementation reports
   01_ip_catalog/        FIFO comparison
   02_synthesis/         Synthesis comparison
   03_implementation/    Implementation comparison
 software/
-  board/sender.py       PYNQ capture, DMA, register reads and TCP sender
-  board/overlay/        Matching tracker.bit and tracker.hwh after export
-  laptop/viewer.py      TCP receiver and annotated display
-  protocol.md           Shared message format
+  board/sender.py       USB capture, FPGA DMA and TCP service
+  board/overlay/        Tested tracker.bit and tracker.hwh
+  laptop/viewer.py      GTK live viewer and recorder
+  protocol.md           CTRK v1 protocol
 camera_hdmi_test/       Known working webcam and HDMI setup
 diagnostics/            Standalone display and JTAG checks
 evidence/               End-to-end measurements and demo captures
 submission/             Final report and verified submission archive
 ```
 
-## How to use the template
+## Remaining checks
 
-1. Agree on the wire format before implementing either end. Record field widths and order in the [protocol worksheet](software/protocol.md).
-2. Develop RTL and its testbench in `rtl/` and `sim/` under `tracker_optimization/`. Add these files to Vivado by reference so edits and simulations use the same source. Begin with the known rectangle in the [optimization guide](tracker_optimization/README.md).
-3. Create the Vivado project under `tracker_optimization/vivado/`. Export the `.bit` and `.hwh` from the same build into `software/board/overlay/`. Copy the `board/` folder to the PYNQ and run the viewer on the laptop. Fill in the tested startup commands in the [demo run record](evidence/RUN_LOG.md).
-4. Save routed timing and utilization reports with their optimization run. Save live measurements and captures beside the run record. Link evidence to completed items in the checklist.
-5. Assemble the final course deliverables using the [packing list](submission/README.md). Keep the proposal, course brief and planning documents at the project root so their existing links continue to work.
-# FPGA_final_project
+Verify each preset with a physical target, demonstrate loss and reacquisition, measure external latency and rehearse three cold starts. Use the [checklist](Project_TODO.md) and [packing list](submission/README.md).

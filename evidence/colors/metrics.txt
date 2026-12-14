@@ -1,0 +1,11 @@
+before 7894 valid 7894 preset {1} median width/height 107.0 96.0 localized 0
+after 537 valid 537 preset {1} median width/height 14 6 localized 391
+verified 498 valid 498 preset {1} median width/height 13.0 5.0 localized 498
+rgb-423.png green [26, 71, 72, 65, 71, 77, 75]
+rgb-423.png blue replay [30, 83, 60, 79, 55, 90, 64]
+rgb-462.png green [24, 71, 72, 65, 71, 77, 75]
+rgb-462.png blue replay [30, 83, 60, 79, 57, 87, 64]
+rgb-622.png green [24, 71, 72, 65, 71, 77, 75]
+rgb-622.png blue replay [29, 83, 60, 79, 57, 87, 64]
+rgb-822.png green [24, 71, 72, 65, 71, 77, 75]
+rgb-822.png blue replay [31, 83, 60, 79, 57, 87, 64]

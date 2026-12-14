@@ -1,0 +1,5 @@
+FCLK0 MHz 100.0 buffer bytes 76800
+reset ['0xc0', '0x0', '0x1', '0xc00000', '0xff3030']
+frame=1 status=0xf6 hits=100 center=0x180e box=0x1d13140a work=19218 elapsed=21377 DMASR=0x1002
+frame=2 status=0xf2 hits=0 center=0x0 box=0x0 work=19202 elapsed=21365 DMASR=0x1002
+PASS physical MMIO readback, rectangle, empty, ID, ACK

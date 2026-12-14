@@ -1,0 +1,8 @@
+connecting 192.168.2.99 46140
+connected ('192.168.2.99', 46140)
+display 1 0.0 {'id': 423, 'stamp_ns': 10823901400963, 'status': 86, 'preset': 1, 'override': 0, 'hits': 26, 'x': 71, 'y': 72, 'x0': 65, 'y0': 71, 'x1': 77, 'y1': 75, 'cycles': 19218, 'elapsed': 21185, 'crc': 1621838374}
+display 100 4.969 {'id': 522, 'stamp_ns': 10828881604241, 'status': 86, 'preset': 1, 'override': 0, 'hits': 26, 'x': 71, 'y': 72, 'x0': 65, 'y0': 71, 'x1': 77, 'y1': 75, 'cycles': 19218, 'elapsed': 21286, 'crc': 3578245415}
+display 200 9.999 {'id': 622, 'stamp_ns': 10833909573591, 'status': 86, 'preset': 1, 'override': 0, 'hits': 24, 'x': 71, 'y': 72, 'x0': 65, 'y0': 71, 'x1': 77, 'y1': 75, 'cycles': 19218, 'elapsed': 21182, 'crc': 2054005745}
+display 300 15.021 {'id': 722, 'stamp_ns': 10838937639506, 'status': 86, 'preset': 1, 'override': 0, 'hits': 28, 'x': 71, 'y': 72, 'x0': 65, 'y0': 71, 'x1': 77, 'y1': 75, 'cycles': 19218, 'elapsed': 21213, 'crc': 2355385104}
+display 400 20.056 {'id': 822, 'stamp_ns': 10843965704397, 'status': 86, 'preset': 1, 'override': 0, 'hits': 24, 'x': 71, 'y': 72, 'x0': 65, 'y0': 71, 'x1': 77, 'y1': 75, 'cycles': 19218, 'elapsed': 21215, 'crc': 2359316199}
+viewer frames 498 seconds 25 fps 19.92

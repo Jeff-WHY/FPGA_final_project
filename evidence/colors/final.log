@@ -1,0 +1,12 @@
+connecting 192.168.2.99 46140
+connected ('192.168.2.99', 46140)
+display 1 0.0 {'id': 3414, 'stamp_ns': 10726905504116, 'status': 86, 'preset': 1, 'override': 0, 'hits': 27, 'x': 70, 'y': 72, 'x0': 65, 'y0': 70, 'x1': 77, 'y1': 75, 'cycles': 19218, 'elapsed': 21294, 'crc': 1522209566}
+display 100 4.945 {'id': 3513, 'stamp_ns': 10731865833300, 'status': 86, 'preset': 1, 'override': 0, 'hits': 31, 'x': 72, 'y': 70, 'x0': 64, 'y0': 14, 'x1': 116, 'y1': 75, 'cycles': 19218, 'elapsed': 21095, 'crc': 3933024332}
+display 200 9.967 {'id': 3613, 'stamp_ns': 10736893801018, 'status': 86, 'preset': 1, 'override': 0, 'hits': 28, 'x': 72, 'y': 70, 'x0': 64, 'y0': 14, 'x1': 116, 'y1': 75, 'cycles': 19218, 'elapsed': 21173, 'crc': 2534408462}
+display 300 14.994 {'id': 3713, 'stamp_ns': 10741921954983, 'status': 86, 'preset': 1, 'override': 0, 'hits': 30, 'x': 72, 'y': 70, 'x0': 65, 'y0': 14, 'x1': 116, 'y1': 75, 'cycles': 19218, 'elapsed': 21253, 'crc': 3175722626}
+display 400 20.023 {'id': 3813, 'stamp_ns': 10746949916736, 'status': 86, 'preset': 1, 'override': 0, 'hits': 28, 'x': 69, 'y': 72, 'x0': 54, 'y0': 67, 'x1': 77, 'y1': 75, 'cycles': 19218, 'elapsed': 21143, 'crc': 1677394125}
+display 500 25.054 {'id': 3913, 'stamp_ns': 10751983420014, 'status': 86, 'preset': 1, 'override': 0, 'hits': 30, 'x': 70, 'y': 71, 'x0': 57, 'y0': 67, 'x1': 77, 'y1': 75, 'cycles': 19218, 'elapsed': 21170, 'crc': 2726712192}
+disconnected Stream closed
+connected ('192.168.2.99', 46140)
+disconnected [Errno 104] Connection reset by peer
+viewer frames 587 seconds 30 fps 19.566666666666666

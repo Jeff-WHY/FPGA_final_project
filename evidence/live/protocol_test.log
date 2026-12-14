@@ -1,0 +1,8 @@
+test_corruption (__main__.ProtocolTest.test_corruption) ... ok
+test_fragmented_pair (__main__.ProtocolTest.test_fragmented_pair) ... ok
+test_truncated (__main__.ProtocolTest.test_truncated) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.010s
+
+OK

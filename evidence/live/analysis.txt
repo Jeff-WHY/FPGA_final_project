@@ -1,0 +1,13 @@
+Displayed 1257 in 60s; fps 20.95 payload Mbps 9.65376
+ID range 12 1270 missing [13, 1213]
+Ten-second counts [199, 199, 198, 200, 232, 229]
+valid True 727 processing min/median/max 19218 19218 19246
+valid False 530 processing min/median/max 19202 19202.0 19233
+PASS rgb-1012.png 22 [80, 113, 77, 103, 84, 119]
+PASS rgb-12.png 73 [73, 78, 69, 69, 102, 116]
+PASS rgb-1212.png 5 [0, 0, 0, 0, 0, 0]
+PASS rgb-212.png 89 [73, 78, 69, 69, 102, 116]
+PASS rgb-412.png 87 [73, 78, 70, 69, 102, 116]
+PASS rgb-52.png 83 [72, 76, 69, 69, 80, 88]
+PASS rgb-612.png 87 [74, 76, 69, 39, 136, 88]
+PASS rgb-812.png 2 [0, 0, 0, 0, 0, 0]

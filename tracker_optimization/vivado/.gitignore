@@ -1,0 +1,4 @@
+/build/
+/build_counter/
+*.backup.log
+*.jou
