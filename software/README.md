@@ -1,17 +1,20 @@
-# PYNQ-Z2 live demo
+# PYNQ-Z2 live tracker · RED v2
 
-For the tested setup, use the Realtek webcam in the board USB host port and a direct Ethernet cable. Use board address `192.168.2.99/24` and laptop `192.168.2.1/24`. The Python 3.8 board environment has PYNQ 2.7.0, NumPy and OpenCV 4.2.0. The Ubuntu laptop uses Python 3, Pillow, PyGObject, GTK 3 and DejaVu fonts. The viewer uses the adjacent `board/wire.py`. Keep both folders together on the laptop.
+The [board sender](board/sender.py) runs in `~/tracker_red`. It loads the [matched FPGA files](board/overlay/README.md) automatically. The [viewer](laptop/viewer.py) connects to TCP port 46140. Keep the `board/` and `laptop/` folders together on the laptop because the viewer imports `board/wire.py`.
 
-From this directory on the laptop, deploy if the board files are missing or changed. The tested board already has these files.
+## Start the demo
+
+Use the board USB host for the Realtek camera and connect Ethernet directly. The tested setup uses `192.168.2.99/24` on the board and `192.168.2.1/24` on the laptop. The board environment includes PYNQ 2.7.0, Python 3.8, NumPy and OpenCV 4.2.0. The laptop uses Python 3, Pillow, PyGObject, GTK 3 and DejaVu fonts.
+
+For a fresh installation, open a laptop terminal in `software/` and copy the files. Skip these commands if the current release is installed.
 
 ```bash
 ssh xilinx@192.168.2.99 'mkdir -p ~/tracker_red/overlay'
 scp board/{tracker,sender,wire,check_red}.py xilinx@192.168.2.99:tracker_red/
 scp board/overlay/tracker.{bit,hwh} xilinx@192.168.2.99:tracker_red/overlay/
-ssh xilinx@192.168.2.99
 ```
 
-In the board shell, stop any webcam preview. The following commands load the PL and run a synthetic test followed by the live camera.
+Connect with `ssh xilinx@192.168.2.99`. Stop any existing sender or camera preview first. In the board shell, run the synthetic DMA check and start the camera.
 
 ```bash
 cd ~/tracker_red
@@ -20,28 +23,30 @@ sudo -E "$PY" -u tracker.py
 sudo -E "$PY" -u sender.py
 ```
 
-After the camera opens, use a second laptop terminal in this directory.
+In a second laptop terminal, from `software/`, run `python3 laptop/viewer.py`. Closing the viewer leaves the sender running. Press Ctrl+C on the board to stop it.
 
-```bash
-python3 laptop/viewer.py
-```
+## Color presets
 
-Close the window and press Ctrl+C in the board terminal to stop. Omit `--red` for switch control, with SW1:SW0 00 red, 01 green, 10 blue or 11 yellow. The measured red-cover settings were `--red-min 963c3c --red-max af554e --area 20`. Adjust them for new lighting. Add `--seconds 70` on the sender and `--seconds 60 --record demo1` on the viewer for a timed recording. Use a new directory name each time. See [the protocol](protocol.md) for message layout.
+The sender programs these inclusive hexadecimal `RRGGBB` limits after loading the overlay. Each valid detection needs at least 20 retained pixels by default. For each frame, the FPGA returns one box and one centroid across all retained pixels.
 
-## Green and blue controls
+| SW1/SW0 | Color | Minimum | Maximum | Extra tests |
+|---|---|---|---|---|
+| `00` | Red | `8C3737` | `D77875` | R−G ≥ 80 and R−B ≥ 78. A matching center needs at least seven matching neighbors. |
+| `01` | Green | `006437` | `5FD291` | G−R ≥ 26 and G−B ≥ 13 |
+| `10` | Cyan-blue | `00A5C8` | `78CDFF` | B−R ≥ 130 and B−G ≥ 38 |
+| `11` | Yellow | `969600` | `FFFF64` | RGB limits only |
 
-The COL2 overlay uses calibrated RGB limits and FPGA channel comparisons by default. In the board terminal run `cd ~/tracker_red` and then `sudo -E /usr/local/share/pynq-venv/bin/python3 -u sender.py`. The switches select 00 red, 01 green, 10 blue or 11 yellow. The viewer reconnects after a sender restart. Only one sender can use the camera at a time.
+## Comparison tests
 
-Use `--rgb-only` to disable dominance. The adjustable arguments below show the defaults. Limits use hexadecimal RRGGBB and margins use decimal channel differences.
+Start `sender.py` without flags for switch control. Append options to its command to isolate a change.
 
-```bash
-sudo -E /usr/local/share/pynq-venv/bin/python3 -u sender.py \
-  --green-min 006437 --green-max 5fd291 --green-margin 26 13 \
-  --blue-min 00a5c8 --blue-max 78cdff --blue-margin 130 38
-```
+| Option | Effect |
+|---|---|
+| `--red` | Applies red settings at all four switch positions. |
+| `--no-red-filter` | Disables both red margins and the red spatial filter. The RGB limits stay the same. |
+| `--rgb-only` | Disables all channel margins and FPGA spatial filtering. The ARM median filter still runs. |
+| `--red --no-red-filter --red-min 963c3c --red-max af554e --area 20` | Recreates the first live red preset. |
 
-The green margins are G−R and G−B. The blue margins are B−R and B−G. Blue is tuned for a bright cyan-blue object. Recheck under your demonstration lighting. Yellow retains its previous settings. For rollback, stop the current sender and start the earlier version from `~/tracker_colors`.
+Stop the sender and run `sudo -E "$PY" -u check_red.py` on the board for a [paired test](board/check_red.py) of the earlier and current red settings on 120 identical input pairs. Restart the sender afterward.
 
-## Red cover under changing light
-
-Use `cd ~/tracker_red` and `sudo -E /usr/local/share/pynq-venv/bin/python3 -u sender.py`. Select SW1/SW0 = 00. The new defaults are `--red-min 8c3737 --red-max d77875 --red-margin 80 78 --area 20`. The FPGA requires R to exceed G by at least 80 and B by at least 78. A matching pixel needs seven matching neighbors in its 3×3 window. Thin edges can shrink. Use `--no-red-filter` to disable the red neighborhood and margin checks. `--red` maps every switch position to red. Stop the current sender before using `check_red.py` for the paired DMA test.
+To record a timed run, add `--seconds 70` to the sender and `--seconds 60 --record demo1` to the viewer. Choose a fresh output directory. Check `frames.csv` for unique IDs, preset, validity and coordinates. See the [CTRK v1 protocol](protocol.md) for the fields.

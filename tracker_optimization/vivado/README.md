@@ -1,14 +1,14 @@
-# PYNQ-Z2 tracker | 14 December 2026
+# Counter revision · Vivado 2025.2 · 14 December 2026
 
-[Local Vivado project](build_counter/tracker.xpr) · [Earlier baseline screenshots](../../evidence/prebit/README.md) · [Routed checkpoint](../counter/implementation/routed.dcp)
+[Build script](build.tcl) · [Earlier baseline screenshots](../../evidence/prebit/README.md) · [Routed checkpoint](../counter/implementation/routed.dcp)
 
 Vivado 2025.2 targets `xc7z020clg400-1`. The `system` block design has top `system_wrapper`. The board reported PYNQ Python 2.7.0 over UART, with a warning that `xbutil` could not identify the XRT version. The project uses PYNQ Linux for capture and display. The custom PL design contains no HDMI controller.
 
-Use `build_counter/tracker.xpr` for the overlay. The older project in `build/` and the `00_baseline/` reports predate the counters. Both projects reference the working RTL. The original routed checkpoint preserves the earlier implementation.
+Use `build_counter/tracker.xpr` only for the earlier counter experiments. The [RED v2 project](../../PYNQ_Z2_Tracker/README.md#color-controls) adds registers at `0x48`–`0x58` for the later presets. The [timeline](../../COLOR_TRACKING_TIMELINE.md) records the change. The older project in `build/` and the `00_baseline/` reports predate the counters. Both projects reference the working RTL. The original routed checkpoint preserves the earlier implementation.
 
 ## Reopen or rebuild
 
-From a fresh Vivado Tcl console in the repository root run
+If the local build exists, open it from a fresh Vivado Tcl console at the repository root. On a fresh checkout, run the rebuild commands below first.
 
 ```tcl
 set_param board.repoPaths [list [file normalize tracker_optimization/vivado/board]]

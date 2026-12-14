@@ -1,4 +1,8 @@
-# Live PYNQ-Z2 test · 14 December 2026
+# First live PYNQ-Z2 tracker · 14 December 2026
+
+**Original RGB reference.** This 60-second run used red override. Its wide boxes motivated the [green and blue calibration](../colors/README.md) and [red filter](../red/README.md). See the [timeline](../../COLOR_TRACKING_TIMELINE.md) for the separate test intervals. The recorded rate belongs to the original build.
+
+To reproduce the earlier limits with the current sender, append `--red --no-red-filter --red-min 963c3c --red-max af554e --area 20`. The current default red configuration enables both margins and spatial filtering.
 
 [Run instructions](../../RUN_MANUAL.md#live-tracker) · [Vivado export](bitstream.log) · [File hashes](overlay.sha256) · [Physical DMA log](dma.log) · [Optimization](../../tracker_optimization/01_ip_catalog/README.md)
 
@@ -17,7 +21,7 @@ The initial board-initiated connection timed out. With the laptop initiating TCP
 
 [Per-frame CSV](run2/frames.csv) · [Independent RGB checks](analysis.txt) · [Actual window capture](window.png) · [Protocol tests](protocol_test.log)
 
-The Realtek camera supplied 640×480 YUYV. The ARM resized to 160×120 and applied a 3×3 median filter. FPGA comparisons used R 150–175, G 60–85 and B 60–78 inclusive, minimum area 20. The `--red` override selected these limits for all positions. Of 1,257 updates, 727 met the threshold and 530 cleared the marker. These counts describe detector output. There were no ground-truth labels for accuracy. Median valid-frame processing was 19,218 cycles. All eight saved RGB samples matched CRC, pixel count, validity, centroid and box in `python3 evidence/live/analyze.py`.
+The Realtek camera supplied 640×480 YUYV. The ARM resized to 160×120 and applied a 3×3 median filter. FPGA comparisons used R 150–175, G 60–85 and B 60–78 inclusive, minimum area 20. In that release `--red` selected these limits for all positions. Of 1,257 updates, 727 met the threshold and 530 cleared the marker. These counts describe detector output. There were no ground-truth labels for accuracy. Median valid-frame processing was 19,218 cycles. All eight saved RGB samples matched CRC, pixel count, validity, centroid and box in `python3 evidence/live/analyze.py`.
 
 ### Frame 52 · 83 matches and center (72,76)
 

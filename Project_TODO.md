@@ -1,5 +1,7 @@
 # Group 25 · PYNQ-Z2 color tracker checklist
 
+- [x] **14 December 2026** — Updated all 16 READMEs and added the [color tracking improvement timeline](COLOR_TRACKING_TIMELINE.md). Cross-checked the live CSV counts, paired red results and runtime hashes. See [next tests](COLOR_TRACKING_TIMELINE.md#next-tests) for the proposed demo schedule.
+
 - [x] **14 December 2026** — Added red-only dominance and a 3×3 FPGA noise filter. [Replayed both lighting conditions and tested 120 paired frames and 382 live updates](evidence/red/README.md). Green, blue and yellow settings preserved.
 
 - [x] **14 December 2026** — Implemented calibrated RGB limits and programmable green/blue dominance in the standalone project. [Green hardware run and blue XSim replay](evidence/colors/README.md) passed. Updated the manual and runtime package.
@@ -11,7 +13,7 @@
 
 - [x] **14 December 2026** — Generated and deployed the matched overlay, tested MMIO and DMA, recorded the live viewer, compared FIFO variants and updated the manual, protocol and evidence with measured results.
 
-- [x] **14 December 2026** — Packaged the [standalone Vivado project](PYNQ_Z2_Tracker/README.md) and [ZIP](PYNQ_Z2_Tracker.zip). Verified local RTL and XDC paths, reran synthesis and routing, and opened an extracted copy using `open.tcl`. Vivado flagged the relocated runs for refresh. Use `rebuild.tcl` in a fresh session after relocation.
+- [x] **14 December 2026** — Packaged the [standalone Vivado project](PYNQ_Z2_Tracker/README.md) and [original ZIP](PYNQ_Z2_Tracker.zip). The [RED v2 archive](PYNQ_Z2_Tracker_RED.zip) supersedes this build. Verified local RTL and XDC paths, reran synthesis and routing, and opened an extracted copy using `open.tcl`. Vivado flagged the relocated runs for refresh. Use `rebuild.tcl` in a fresh session after relocation.
 
 **Next actions** — Sweep all four physical presets under demo lighting, record LED and BTN0 behavior, measure external latency and rehearse three cold starts.
 
@@ -33,7 +35,7 @@
 - [x] Board selected. In Vivado's **Parts** search, enter **`xc7z020clg400`** and select **`xc7z020clg400-1`**. The full AMD device number is **`XC7Z020-1CLG400C`** (Zynq-7020). [TUL board specifications](https://www.tul.com.tw/images/PYNQ-Z2_PA_v2_pp_20201209_STD.pdf) · [Xilinx Vivado part selection](https://github.com/Xilinx/PYNQ/blob/v2.7.0/boards/Pynq-Z2/base/base.tcl)
 - [x] The Realtek webcam (`0bda:5844`) streamed 30 frames on the Ubuntu laptop. The active format and resolution were unrecorded. The working baseline uses one USB camera on the board, FPGA tracking and an Ethernet laptop viewer. [Camera and design notes](Project_Discussion_and_Decisions.md)
 - [x] Laptop PROG/UART cable exposed FTDI `0403:6010`, the Linux console at 115200 baud and the Vivado JTAG target `xc7z020_1`. The board enumerated the Realtek webcam and OpenCV read `/dev/video0`. [Hardware results](camera_hdmi_test/HARDWARE_TEST_RESULTS.md)
-- [x] Stock `base.bit` drove 1280×720 color bars on **J11 / HDMI OUT** and displayed a live webcam image. The enlarged 160×120 preview reported 16.6 camera fps. Native 640×480 capture and output measured 20.6 camera fps in the first five seconds. The integrated tracking and display rate still needs measurement. [Hardware results](camera_hdmi_test/HARDWARE_TEST_RESULTS.md)
+- [x] Stock `base.bit` drove 1280×720 color bars on **J11 / HDMI OUT** and displayed a live webcam image. The enlarged 160×120 preview reported 16.6 camera fps. Native 640×480 capture and output measured 20.6 camera fps in the first five seconds. The [first integrated viewer run](evidence/live/README.md) later recorded 20.95 updates/s. [Hardware results](camera_hdmi_test/HARDWARE_TEST_RESULTS.md)
 - [x] Project workspace created with starter files for board software, laptop software, tracker RTL and simulation. The run log and submission packing list are ready to use. [Folder map](README.md) · [Run log](evidence/RUN_LOG.md) · [Packing list](submission/README.md)
 
 ## Course and Canvas checks

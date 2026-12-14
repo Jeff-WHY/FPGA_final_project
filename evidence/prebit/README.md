@@ -1,4 +1,6 @@
-# 14 December 2026 | PYNQ-Z2 implementation evidence
+# First routed tracker and camera replay · 14 December 2026
+
+This record covers the initial build before the cycle counters. The first replay showed why a correct centroid could still produce an oversized box. Follow the [timeline](../../COLOR_TRACKING_TIMELINE.md) to the [paired red-cover test](../red/README.md). The screenshots and resource counts below belong to this early build.
 
 [Project and register map](../../tracker_optimization/vivado/README.md) · [Build log](../../tracker_optimization/00_baseline/implementation/build.log) · [Capture log](capture.log)
 
@@ -28,7 +30,7 @@
 
 - [DRC](../../tracker_optimization/00_baseline/implementation/drc.rpt) reports zero errors, ten warnings and one advisory. Review eight DMA RAMB36 asynchronous control checks, an interconnect LUT equation and unused loads. [Methodology](../../tracker_optimization/00_baseline/implementation/methodology.rpt) flags a LUT-driven asynchronous reset in the memory interconnect.
 - Vivado flags all four negative DQS-to-clock values from the unmodified TUL DDR preset. No board DDR test was performed. Verify the intended PS configuration and test DMA on hardware before relying on it. The read-only reset configuration warning was checked against the generated reset IP, which propagated active-low correctly. FCLK0 timing is confirmed in the routed report despite GP0 frequency metadata warnings.
-- Only the generated PL design was routed. The physical controls, DDR transfer, DMA, sustained tracking and display path remain unverified. No bitstream was created or loaded.
+- Only the generated PL design was routed. At this stage no bitstream had been generated. Later [physical DMA and Ethernet tests](../live/README.md) used the counter revision.
 
 ## Camera replay
 

@@ -1,11 +1,12 @@
 # Tracker behavioral simulation | 13 December 2026
 
-Vivado XSim 2025.2: **11 frames and one reset check passed**. See the
+This is the first synthetic RGB test in the [tracking timeline](../../../COLOR_TRACKING_TIMELINE.md). Later [counter tests](../../counter/README.md) verified the same processing time in hardware registers during simulation. The [current AXI test](../../../PYNQ_Z2_Tracker/results/axi/console.log) also exercises the red filter.
+
+**All 11 frames and the reset check passed** in Vivado XSim 2025.2. See the
 [console transcript](console.log) and [native waveform](tracker.wdb).
 The elaborator warned about LIBRARY_PATH but built the snapshot successfully.
 
-From the repository root, rerun with `PATH=/home/j3ff/AMD_FPGA/2025.2/Vivado/bin:$PATH bash tracker_optimization/sim/run.sh`.
-This replaces the log and WDB. The script compiles Verilog and SystemVerilog
+For the counter revision, put Vivado 2025.2 on PATH and run `bash tracker_optimization/sim/run.sh` from the repository root. It writes to `tracker_optimization/counter/xsim/` and leaves this archived run intact. The script compiles Verilog and SystemVerilog
 with xvlog, elaborates tb_tracker with xelab, then records the DUT with xsim.
 
 ## Inspect the first frame
@@ -27,8 +28,7 @@ The console TRACE samples falling edges, 5 ns after each rising edge.
 The internal quotient is unused until CHECK initializes it.
 The start-to-done interval is 19,218 cycles (192.18 us at the simulated
 10 ns period). The same rectangle with 4,781 valid gaps and changed live
-configuration took 23,999 cycles with unchanged results. This is core latency,
-not routed timing, DMA performance or camera throughput.
+configuration took 23,999 cycles with unchanged results. This measures core latency only. The [DMA test](../../../evidence/preflight/README.md#dma-integration-test) measures the effect of stream gaps.
 
 ## Integration contract
 

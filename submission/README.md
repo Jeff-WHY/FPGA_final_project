@@ -1,12 +1,16 @@
 # Final submission packing list
 
-**14 December 2026** — The [reference project](../tracker_optimization/vivado/README.md) reached routing. Its generated `build/` directory is ignored by Git. Check the actual ZIP for the Vivado project and externally referenced sources. Keep the [review notes](../evidence/prebit/README.md) with the development records. The [tested runtime](../PYNQ_Z2_Tracker_runtime.zip) is separate from the earlier design archive. Review authorship requirements before submission.
+The [project checklist](../Project_TODO.md#report-zip-and-live-demo) records the submission deadline of **16 December 2026 at 23:59 HKT** and demo window of 17–18 December. Check the official course brief and authorship guidance before packaging.
 
-- [ ] Final independently authored report PDF.
-- [ ] Complete Vivado project including referenced RTL, constraints, IP and simulation sources. Check that the archived project opens from a fresh extraction.
-- [ ] Additional `.txt` copies of the submitted Verilog sources.
-- [x] Tested `.bit` and matching `.hwh`, board sender and laptop viewer.
-- [x] Startup instructions with tested commands and Ethernet settings.
-- [ ] Open the final ZIP, check its contents, and record the Canvas receipt.
+## Release to package
 
-Use this directory to stage the final deliverables. The [project checklist](../Project_TODO.md) carries the submission deadline and demo requirements.
+Use the [RED v2 Vivado archive](../PYNQ_Z2_Tracker_RED.zip) and [matching runtime](../PYNQ_Z2_Tracker_runtime.zip). The original and COL2 archives document earlier experiments. The [timeline](../COLOR_TRACKING_TIMELINE.md) links the measurements to the release that produced them.
+
+- [x] Working `tracker.bit` and `tracker.hwh`, board sender and laptop viewer are in the runtime package.
+- [x] [Startup instructions](../software/README.md) and [hardware evidence](../evidence/red/README.md) are available.
+- [ ] Include the independently authored report PDF and required attribution.
+- [ ] Include the complete Vivado project with RTL, XDC, IP, block design and simulation sources. Add the required `.txt` copies of submitted Verilog.
+- [ ] Open the final ZIP in a fresh directory. Check `open.tcl`, the project sources, the paired overlay hashes and the two-terminal startup steps.
+- [ ] Record the Canvas receipt and assigned demo time.
+
+Use the [FIFO study](../tracker_optimization/01_ip_catalog/README.md) for the controlled resource comparison. Keep the RED v2 timing results separate from that earlier experiment.

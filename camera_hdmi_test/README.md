@@ -1,5 +1,9 @@
 # PYNQ-Z2 USB webcam to HDMI OUT
 
+**11 December 2026 · Camera diagnostic.** The [hardware test](HARDWARE_TEST_RESULTS.md) established a working webcam and J11 output before color classification. The marker below draws a fixed rectangle. For a box computed from camera pixels, follow the [live tracker manual](../RUN_MANUAL.md#live-tracker) and [development timeline](../COLOR_TRACKING_TIMELINE.md).
+
+Stop `sender.py` before opening the camera here. This preview loads `base.bit` in place of the tracker. Close the preview and restart the sender to restore RED v2.
+
 ## Run the live test first
 
 1. Boot the PYNQ-Z2 from its PYNQ SD image. Plug the Realtek webcam into the USB-A host port and the monitor into **HDMI OUT**. Select that HDMI input on the monitor.

@@ -1,8 +1,8 @@
 # PYNQ-Z2 color tracker optimization workspace
 
-Use `rtl/` for your independently authored Verilog and `sim/` for your testbench. See the [course map](../Course_Map.md) for the brief versions and authorship guidance. The existing camera marker and HDMI diagnostics are separate experiments.
+This directory preserves the RGB baseline, hardware counters and controlled FIFO comparison. For current FPGA edits use the [standalone RED v2 project](../PYNQ_Z2_Tracker/README.md). The [timeline](../COLOR_TRACKING_TIMELINE.md) links changes in detection quality to the corresponding test data. See the [course map](../Course_Map.md) for authorship guidance.
 
-Use the [counter build](counter/README.md) for current measurements. The saved `00_baseline` reports below predate the two cycle registers. Use the same counter RTL in both builds for a new optimization comparison.
+Use the [counter build](counter/README.md) to reproduce the FIFO comparison. The saved `00_baseline` reports below predate the two cycle registers. Use the same counter RTL in both builds for a new optimization comparison.
 
 ## Routed baseline · 14 December 2026
 
@@ -22,12 +22,12 @@ Select `xc7z020clg400-1` and constrain the processing clock to 100 MHz (10 ns). 
 
 ## Vivado experiments
 
-These directories hold settings and reports for four runs. Compare each new variation to `counter/` using the same RTL revision, top, target part, tool version, clock constraints, and input frame.
+The baseline and FIFO comparison are recorded below. The two strategy changes are optional future experiments. Compare each new variation to `counter/` using the same RTL revision, top, target part, tool version, clock constraints, and input frame.
 
 | Directory | Setting to investigate | What to compare |
 |---|---|---|
 | `00_baseline/` | Routed with a 1,024-word FIFO in block RAM. | [Waveform](00_baseline/axi/axi.wdb), [utilization](00_baseline/implementation/hierarchy.rpt) and [timing](00_baseline/implementation/timing.rpt). |
-| `01_ip_catalog/` | In the AXI4-Stream Data FIFO customization dialog, compare block RAM with distributed RAM at the same supported depth, data width, and TLAST setting. Regenerate output products and rebuild with baseline strategies. | Check exact frame results and compare FIFO LUT and BRAM usage. Keep the BRAM build for the proposed BRAM FIFO requirement. |
+| `01_ip_catalog/` | [Reduced depth from 1,024 to 512 words](01_ip_catalog/README.md) with both FIFOs in BRAM. | Saved 0.5 BRAM tile at a cost of nine LUTs. DMA simulation gave identical results. The deployed demo kept 1,024 words. |
 | `02_synthesis/` | Create a synthesis run with the baseline IP and try the area-optimized strategy offered by your Vivado version. Implement with the baseline implementation strategy. | Record the strategy name, LUT and FF usage, and routed timing slack. |
 | `03_implementation/` | Create another implementation run from the **baseline synthesis run** and select `Performance_Explore` if available. | Compare post-route setup and hold slack and run time from the same synthesized netlist. |
 

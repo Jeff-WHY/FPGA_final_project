@@ -1,6 +1,6 @@
 # PYNQ-Z2 counter build verification · 14 December 2026
 
-**Recommendation: generate a test bitstream from the [counter project](../../tracker_optimization/vivado/build_counter/tracker.xpr).** The design passed the checks below. Board qualification remains open. No bitstream was generated or loaded during verification.
+**Counter revision, before COL2 and RED v2.** These checks preceded the [first live hardware run](../live/README.md). They apply to the [counter sources](../../tracker_optimization/vivado/README.md). The [timeline](../../COLOR_TRACKING_TIMELINE.md) separates these results from the later color filters. See the [RED v2 build](../red/README.md#implementation) for the deployed design.
 
 ## Verification results
 
@@ -31,11 +31,11 @@ The functional simulation of the extracted routed tracker cell matched RTL for b
 
 - [Bitstream rule deck](bitstream_checks.rpt) found zero errors, ten warnings and one advisory. Eight REQP-1839 warnings and the write-first advisory involve DMA BRAM. PDCN-1569 concerns an interconnect LUT. RTSTAT-10 includes unused FIFO and interconnect outputs. Use complete 32-bit `0x00RRGGBB` words. The tracker ignores the high byte and has no TKEEP port. The [methodology report](project_methodology.rpt) flags a LUT-driven asynchronous reset in the memory interconnect.
 - The [build log](rebuild.log) contains four critical DDR skew warnings, PSU-1 through PSU-4. [Comparison with the board preset](handoff.log) confirms the four negative values come from the TUL XML. That establishes provenance only. No DDR training or physical timing was tested. The GP0 metadata warning also persists. The actual routed PL clock is 100 MHz.
-- After export, use the [matched overlay pair](../../software/board/overlay/README.md) and the [two-frame board check](../../RUN_MANUAL.md#8-first-board-test-after-export). Record DMA status, result ID, counters and readback on cold startup. Keep a timeout. Missing TLAST can stall the core indefinitely and BTN0 waits until idle. The custom overlay has no HDMI path. Physical switches, camera calibration and integrated Ethernet display remain to be verified.
+- After export, use the [matched overlay pair](../../software/board/overlay/README.md) and the [two-frame board check](../../RUN_MANUAL.md#8-first-board-test-after-export). Record DMA status, result ID, counters and readback on cold startup. Keep a timeout. Missing TLAST can stall the core indefinitely and BTN0 waits until idle. The custom overlay has no HDMI path. Later runs recorded [Ethernet display](../live/README.md), [green calibration](../colors/README.md) and [red calibration](../red/README.md).
 
 ## Repeat from the repository root
 
-The following commands use Vivado 2025.2 and the generated IP in `build_counter`. Repeating the simulations replaces their evidence logs and waveforms. The [manual](../../RUN_MANUAL.md#5-vivado-behavioral-simulations) covers the core and AXI tests. Rebuild in a fresh copy to preserve the existing project.
+The following commands use Vivado 2025.2 and generated IP in `tracker_optimization/vivado/build_counter/`. A fresh clone must first [rebuild the counter project](../../tracker_optimization/vivado/README.md#reopen-or-rebuild). Repeating the simulations replaces their evidence logs and waveforms. The [manual](../../RUN_MANUAL.md#5-vivado-behavioral-simulations) covers the core and AXI tests. Rebuild in a fresh copy to preserve the existing project.
 
 ```bash
 export PATH=/home/j3ff/AMD_FPGA/2025.2/Vivado/bin:$PATH

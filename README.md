@@ -1,47 +1,38 @@
 # Group 25 · PYNQ-Z2 color tracker
 
-**14 December update** · [Red cover in two lighting conditions](evidence/red/README.md) · [Latest FPGA project](PYNQ_Z2_Tracker_RED.zip) · [Current runtime](PYNQ_Z2_Tracker_runtime.zip)
+**Current build · RED v2, 14 December 2026**
 
-**Earlier COL2 release** — [Green and blue results](evidence/colors/README.md) · [Run switch mode](RUN_MANUAL.md#live-tracker) · [Updated Vivado archive](PYNQ_Z2_Tracker_COL2.zip) · [Updated runtime](PYNQ_Z2_Tracker_runtime.zip)
+[Start the live demo](RUN_MANUAL.md#live-tracker) · [Color tracking timeline](COLOR_TRACKING_TIMELINE.md) · [Project checklist](Project_TODO.md)
 
-**14 December 2026 · Physical tracking verified.** The PYNQ-Z2 processed the webcam feed and the Ethernet viewer displayed 1,257 unique frames in 60 seconds. [Start the live tracker](RUN_MANUAL.md#live-tracker) · [See the results](evidence/live/README.md) · [FIFO comparison](tracker_optimization/01_ip_catalog/README.md)
+A Realtek USB camera supplies 640×480 frames to the PYNQ-Z2. The ARM resizes them to 160×120, applies a median filter and streams pixels through DMA. The FPGA reports a count, centroid, bounding box and cycle counts. The laptop draws the matching result over Ethernet.
 
-The [standalone Vivado project](PYNQ_Z2_Tracker/README.md) generated the deployed [bitstream and HWH](software/board/overlay/README.md). The [runtime ZIP](PYNQ_Z2_Tracker_runtime.zip) contains the tested software and overlay. The earlier `PYNQ_Z2_Tracker.zip` contains the design backup.
+## Which files should I use?
 
-| Goal | Start here |
+| Goal | Open or download |
 |---|---|
-| Check priorities and deadlines | [TODO](Project_TODO.md) · [Integration steps](Project_Steps.md) |
-| Reproduce a preview or simulation | [Running manual](RUN_MANUAL.md) · [Run log](evidence/RUN_LOG.md) |
-| Inspect the design | [Counter build](tracker_optimization/counter/README.md) · [Earlier Vivado screenshots](evidence/prebit/README.md) · [Register map](tracker_optimization/vivado/README.md#tracker-register-map) |
-| Understand the tracker | [Technical pipeline](Technical_Pipeline.md) · [Course map](Course_Map.md) |
+| Run the demo | [Runtime ZIP](PYNQ_Z2_Tracker_runtime.zip) · [Software setup](software/README.md) · [Tested overlay pair](software/board/overlay/README.md) |
+| Edit the FPGA design | [Standalone project](PYNQ_Z2_Tracker/README.md) · [Vivado 2025.2 RED archive](PYNQ_Z2_Tracker_RED.zip) |
+| Inspect the design | [Tracker RTL](PYNQ_Z2_Tracker/rtl/tracker.v) · [AXI wrapper](PYNQ_Z2_Tracker/rtl/tracker_axi.v) · [Pin constraints](PYNQ_Z2_Tracker/constraints/pynq.xdc) |
+| Trace the experiments | [Color improvement timeline](COLOR_TRACKING_TIMELINE.md) · [Run log](evidence/RUN_LOG.md) · [FIFO comparison](tracker_optimization/01_ip_catalog/README.md) |
+| Prepare for assessment | [Course map](Course_Map.md) · [Packing list](submission/README.md) |
 
-The stock [HDMI preview](camera_hdmi_test/HARDWARE_TEST_RESULTS.md) and Ethernet camera diagnostic both ran on the board. The custom tracker uses Ethernet. The stock HDMI overlay is a separate camera test.
+Use `~/tracker_red` on the board and omit `--red` to select colors with the switches. The custom design displays tracked frames over Ethernet. The [stock HDMI test](camera_hdmi_test/README.md) loads a different overlay.
 
-The RTL and testbenches include AI-assisted reference work. Check the course authorship requirements before preparing a submission.
+## What has been tested?
 
-## Where files go
+| SW1/SW0 | Color | Strongest recorded evidence | Next check |
+|---|---|---|---|
+| `00` | Red | [RED v2 hardware](evidence/red/README.md) detected the bright cover in 120/120 paired frames. | Thin objects and multiple red objects |
+| `01` | Green | [COL2 board trial](evidence/colors/README.md) placed 498/498 boxes inside the stationary reference region. | Motion, removal and changed lighting on RED v2 |
+| `10` | Blue | [Four XSim replays](evidence/colors/replay.log) found the bright cyan-blue object. | Moving physical target on the board |
+| `11` | Yellow | [Switch log](evidence/live/switches.log) recorded position `11`. | Confirm localization and loss with a yellow target |
 
-```text
-tracker_optimization/
-  rtl/                  tracker.v core and tracker_axi.v register wrapper
-  sim/                  Core and AXI testbenches, camera replay and runners
-  vivado/               Vivado project, constraints and block design
-  00_baseline/          Original measurements before counter integration
-  counter/              Current simulation logs, waveforms and implementation reports
-  01_ip_catalog/        FIFO comparison
-  02_synthesis/         Synthesis comparison
-  03_implementation/    Implementation comparison
-software/
-  board/sender.py       USB capture, FPGA DMA and TCP service
-  board/overlay/        Tested tracker.bit and tracker.hwh
-  laptop/viewer.py      GTK live viewer and recorder
-  protocol.md           CTRK v1 protocol
-camera_hdmi_test/       Known working webcam and HDMI setup
-diagnostics/            Standalone display and JTAG checks
-evidence/               End-to-end measurements and demo captures
-submission/             Final report and verified submission archive
-```
+![RED v2 live viewer showing the tracked cover](evidence/red/live/view-249.png)
 
-## Remaining checks
+The [RED v2 viewer](evidence/red/live.log) logged 382 updates in 18 s (21.22 fps). The [first live build](evidence/live/README.md) logged 1,257 in 60 s (20.95 fps). End-to-end latency and a full RED v2 four-color sweep remain open.
 
-Verify each preset with a physical target, demonstrate loss and reacquisition, measure external latency and rehearse three cold starts. Use the [checklist](Project_TODO.md) and [packing list](submission/README.md).
+## Earlier versions
+
+`PYNQ_Z2_Tracker.zip` preserves the original counter project. `PYNQ_Z2_Tracker_COL2.zip` adds green and blue channel comparisons. `PYNQ_Z2_Tracker_RED.zip` also includes the red spatial filter. The [optimization workspace](tracker_optimization/README.md) preserves earlier experiments. For current settings use the [sender defaults](software/README.md#color-presets).
+
+The RTL and testbenches include AI-assisted reference work. Check course authorship requirements before submission.
